@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T18:20:11Z",
+  "generated_at": "2026-11-29T06:20:11Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -10407,7 +10407,7 @@
     {
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
       "from_date": "2026-11-17T06:20:55Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 0.0000005,
       "completion_price": 0.0000022
     },
@@ -11324,7 +11324,7 @@
     {
       "model_id": "openai/gpt-oss-20b",
       "from_date": "2026-11-22T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 3e-8,
       "completion_price": 0.00000013
     },
@@ -11345,7 +11345,7 @@
     {
       "model_id": "moonshotai/kimi-k3.1-pro",
       "from_date": "2026-11-22T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 0.0000002403,
       "completion_price": 0.0000084023
     },
@@ -12059,7 +12059,7 @@
     {
       "model_id": "moonshotai/kimi-k2",
       "from_date": "2026-11-26T18:20:24Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 0.00000057,
       "completion_price": 0.0000023
     },
@@ -12290,7 +12290,7 @@
     {
       "model_id": "qwen/qwen3.5-9b",
       "from_date": "2026-11-28T06:20:50Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 8.5e-8,
       "completion_price": 0.000000125
     },
@@ -12346,7 +12346,7 @@
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-11-28T18:20:11Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
@@ -12360,7 +12360,7 @@
     {
       "model_id": "tencent/hy3",
       "from_date": "2026-11-28T18:20:11Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 8.25e-8,
       "completion_price": 0.00000033
     },
@@ -12374,7 +12374,7 @@
     {
       "model_id": "tencent/hy4-preview",
       "from_date": "2026-11-28T18:20:11Z",
-      "to_date": null,
+      "to_date": "2026-11-29T06:20:11Z",
       "prompt_price": 0.0000007506,
       "completion_price": 0.0000022509
     },
@@ -12398,6 +12398,55 @@
       "to_date": null,
       "prompt_price": 0.0000005,
       "completion_price": 0.00000218
+    },
+    {
+      "model_id": "qwen/qwen3.5-9b",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 7.5e-8,
+      "completion_price": 0.00000011
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "tencent/hy3",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 0.000000132,
+      "completion_price": 0.000000528
+    },
+    {
+      "model_id": "openai/gpt-oss-20b",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 7.5e-8,
+      "completion_price": 0.0000003
+    },
+    {
+      "model_id": "tencent/hy4-preview",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 0.000000834,
+      "completion_price": 0.000002501
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 0.000000253,
+      "completion_price": 0.0000088
+    },
+    {
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "from_date": "2026-11-29T06:20:11Z",
+      "to_date": null,
+      "prompt_price": 0.0000005,
+      "completion_price": 0.00000215
     }
   ]
 }
