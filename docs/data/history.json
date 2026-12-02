@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T18:20:19Z",
+  "generated_at": "2026-12-02T06:20:19Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -75,7 +75,7 @@
     {
       "model_id": "qwen/qwen3.6-27b",
       "from_date": "2026-11-08T04:56:22Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 0.00000032,
       "completion_price": 0.0000032
     },
@@ -9273,7 +9273,7 @@
     {
       "model_id": "deepseek/deepseek-v4-flash",
       "from_date": "2026-11-11T03:36:05Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 9e-8,
       "completion_price": 0.00000018
     },
@@ -9637,7 +9637,7 @@
     {
       "model_id": "particle-ai/particle-1:free",
       "from_date": "2026-11-13T06:20:45Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 0.0,
       "completion_price": 0.0
     },
@@ -11415,7 +11415,7 @@
     {
       "model_id": "openai/gpt-oss-120b",
       "from_date": "2026-11-23T06:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 5e-8,
       "completion_price": 0.00000025
     },
@@ -12220,7 +12220,7 @@
     {
       "model_id": "inclusionai/ling-3.2-flash",
       "from_date": "2026-11-27T18:20:50Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 0.0000003,
       "completion_price": 0.0000009
     },
@@ -12479,7 +12479,7 @@
     {
       "model_id": "nvidia/nemotron-3.5-lightning",
       "from_date": "2026-11-30T06:20:45Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 7e-8,
       "completion_price": 0.0000002
     },
@@ -12514,7 +12514,7 @@
     {
       "model_id": "~z-ai/glm-latest",
       "from_date": "2026-11-30T06:20:45Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 6.98e-8,
       "completion_price": 0.00000132
     },
@@ -12563,7 +12563,7 @@
     {
       "model_id": "z-ai/glm-5.3-flash",
       "from_date": "2026-11-30T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 3.56e-8,
       "completion_price": 8.15e-8
     },
@@ -12794,35 +12794,35 @@
     {
       "model_id": "~deepseek/deepseek-v4-flash-latest",
       "from_date": "2026-12-01T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 4.532e-8,
       "completion_price": 0.00000013596
     },
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-01T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
     {
       "model_id": "tencent/hy3",
       "from_date": "2026-12-01T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 8.25e-8,
       "completion_price": 0.00000033
     },
     {
       "model_id": "deepseek/deepseek-v4-pro",
       "from_date": "2026-12-01T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 0.00000084683,
       "completion_price": 0.0000015228
     },
     {
       "model_id": "tencent/hy4-preview",
       "from_date": "2026-12-01T18:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-02T06:20:19Z",
       "prompt_price": 0.0000007506,
       "completion_price": 0.0000022509
     },
@@ -12909,6 +12909,90 @@
       "to_date": null,
       "prompt_price": 0.000005,
       "completion_price": 0.00003
+    },
+    {
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 5e-8,
+      "completion_price": 0.00000016
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-flash",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.00000012,
+      "completion_price": 0.00000017
+    },
+    {
+      "model_id": "~deepseek/deepseek-v4-flash-latest",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 4.56e-8,
+      "completion_price": 0.00000027
+    },
+    {
+      "model_id": "z-ai/glm-5.3-flash",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000005
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "openai/gpt-oss-120b",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 3e-8,
+      "completion_price": 0.000000187
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.000000888188,
+      "completion_price": 0.0000015082
+    },
+    {
+      "model_id": "tencent/hy3",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.000000132,
+      "completion_price": 0.000000528
+    },
+    {
+      "model_id": "~z-ai/glm-latest",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.0000004,
+      "completion_price": 0.000002464
+    },
+    {
+      "model_id": "tencent/hy4-preview",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.000000834,
+      "completion_price": 0.000002501
+    },
+    {
+      "model_id": "z-ai/glm-5.4",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.0000014,
+      "completion_price": 0.0000044
+    },
+    {
+      "model_id": "qwen/qwen3.6-27b",
+      "from_date": "2026-12-02T06:20:19Z",
+      "to_date": null,
+      "prompt_price": 0.00000025,
+      "completion_price": 0.000002
     }
   ]
 }
