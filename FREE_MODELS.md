@@ -6,6 +6,7 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | --- | --- | ---: | ---: | ---: | ---: | :---: | ---: |
 | google/lyria-3-clip-preview | Google: Lyria 3 Clip Preview | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | google/lyria-3-pro-preview | Google: Lyria 3 Pro Preview | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
+| particle-ai/particle-1:free | Particle AI: Particle-1 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | baidu/ernie-5.5-flash-preview:free | Baidu: ERNIE-5.5-Flash-Preview (free) | 1,024,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | nvidia/nemotron-3-ultra-550b-a55b:free | NVIDIA: Nemotron 3 Ultra (free) | 1,000,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | nvidia/nemotron-3.5-lightning:free | NVIDIA: Nemotron 3.5 Lightning (free) | 1,000,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
@@ -14,7 +15,8 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | google/gemma-4-26b-a4b-it:free | Google: Gemma 4 26B A4B  (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | google/gemma-4-31b-it:free | Google: Gemma 4 31B (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | liquid/lfm-3-1.7b:free | LiquidAI: LFM3-1.7B (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
-| recursive/flint-v1.0:free | Recursive: Flint (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
+| recursive/flint-v1.1:free | Recursive: Flint 1.1 (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
+| ~recursive/flint-latest:free | Recursive: Flint Latest (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | NVIDIA: Nemotron 3 Nano Omni (free) | 256,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | openrouter/free | Free Models Router | 200,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 
