@@ -20,8 +20,8 @@
   --surface-2: #171c27;
   --surface-hover: #1c2230;
   --fg: #e8edf4;
-  --fg-muted: #8b95a5;
-  --fg-faint: #5b6472;
+  --fg-muted: #97a2b3;
+  --fg-faint: #737e91;
   --border: #232b38;
   --border-strong: #303a4b;
   --accent: #5b9dff;
@@ -57,7 +57,7 @@
   --surface-hover: #eef2f8;
   --fg: #1b2028;
   --fg-muted: #5a6473;
-  --fg-faint: #8b95a5;
+  --fg-faint: #6b7684;
   --border: #e2e6ee;
   --border-strong: #cfd6e2;
   --accent: #2563eb;
@@ -87,7 +87,7 @@
     --surface-hover: #eef2f8;
     --fg: #1b2028;
     --fg-muted: #5a6473;
-    --fg-faint: #8b95a5;
+    --fg-faint: #6b7684;
     --border: #e2e6ee;
     --border-strong: #cfd6e2;
     --accent: #2563eb;
@@ -307,7 +307,7 @@ select:hover {
 }
 
 input::placeholder {
-  color: var(--fg-faint);
+  color: var(--fg-muted);
 }
 
 input:focus,
