@@ -54,6 +54,10 @@
             return '<th data-col="' + AIMT.escHtml(col) + '" class="sortable' + (st.sortCol === col ? ' sorted' : '') + '">' + AIMT.escHtml(label) + AIMT.getSortArrow(col, st.sortCol, st.sortDir) + '</th>';
         };
 
+        // The moderation column is empty for most models; drop it entirely
+        // rather than ship a column of blanks.
+        var showMod = rows.some(function(m) { return m.is_moderated; });
+
         var html = '<table class="model-table"><thead><tr>';
         html += th('name', 'Model');
         html += th('provider', 'Provider');
@@ -62,18 +66,19 @@
         html += th('completion_price', 'Completion$/M');
         html += th('delta', '\u039430d');
         html += th('contextPerCent', 'Ctx/Cent');
-        html += '<th>Mod.</th></tr></thead><tbody>';
+        if (showMod) html += '<th>Mod.</th>';
+        html += '</tr></thead><tbody>';
         rows.forEach(function(m) {
             var isSelected = st.selectedModel === m.id;
             html += '<tr class="model-row' + (isSelected ? ' selected' : '') + '" data-id="' + AIMT.escHtml(m.id || '') + '">';
-            html += '<td class="model-name">' + AIMT.escHtml(m.name || m.id || '') + '</td>';
-            html += '<td class="model-provider">' + AIMT.escHtml(m.provider || '') + '</td>';
+            html += '<td class="model-name">' + AIMT.escHtml(AIMT.prettyName(m.name || m.id || '')) + '</td>';
+            html += '<td class="model-provider">' + AIMT.escHtml(AIMT.prettyProvider(m.provider || '')) + '</td>';
             html += '<td class="model-context" data-sort="' + (AIMT.toNumber(m.context_length) || 0) + '">' + AIMT.formatCtx(m.context_length) + '</td>';
             html += '<td class="model-prompt" data-sort="' + (AIMT.toNumber(m.pricing && m.pricing.prompt) || -1) + '">' + AIMT.formatPrice(m.pricing && m.pricing.prompt) + '</td>';
             html += '<td class="model-completion" data-sort="' + (AIMT.toNumber(m.pricing && m.pricing.completion) || -1) + '">' + AIMT.formatPrice(m.pricing && m.pricing.completion) + '</td>';
             html += '<td class="model-delta">' + AIMT.formatDelta(m.priceChange) + '</td>';
             html += '<td class="model-cpc" data-sort="' + (m.contextPerCent !== undefined ? m.contextPerCent : -Infinity) + '">' + AIMT.formatCtxPerCent(m.contextPerCent) + '</td>';
-            html += '<td class="model-mod">' + (m.is_moderated ? '✓' : '') + '</td>';
+            if (showMod) html += '<td class="model-mod">' + (m.is_moderated ? '✓' : '') + '</td>';
             html += '</tr>';
         });
         html += '</tbody></table>';

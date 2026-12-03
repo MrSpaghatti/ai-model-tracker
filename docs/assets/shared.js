@@ -78,7 +78,36 @@
         const n = Number(v);
         if (!Number.isFinite(n)) return 'N/A';
         if (n === 0) return 'Free';
-        return '$' + (n * 1e6).toFixed(4) + '/M';
+        // The column headers already carry the "$/M" unit; repeating it in every
+        // cell just adds noise.
+        return '$' + (n * 1e6).toFixed(4);
+    }
+
+    // Provider ids from the registry are lowercase slugs (z-ai, particle-ai) and
+    // sometimes carry a routing prefix (~recursive). Map the common ones to their
+    // real brand casing and title-case the rest for display only — filtering
+    // still keys off the raw value.
+    var PROVIDER_LABELS = {
+        'nvidia': 'NVIDIA', 'openai': 'OpenAI', 'x-ai': 'xAI', 'z-ai': 'Z.ai',
+        'ai21': 'AI21', 'deepseek': 'DeepSeek', 'mistralai': 'Mistral',
+        'meta-llama': 'Meta', 'liquid': 'Liquid AI', 'liquidai': 'Liquid AI',
+        'nousresearch': 'Nous Research', 'nous-research': 'Nous Research',
+        'perplexity': 'Perplexity', 'scaledown': 'ScaleDown'
+    };
+
+    function prettyProvider(p) {
+        if (!p) return '';
+        var key = String(p).replace(/^~/, '').toLowerCase();
+        if (PROVIDER_LABELS[key]) return PROVIDER_LABELS[key];
+        return key.split(/[-_ ]+/).filter(Boolean).map(function(w) {
+            return w.charAt(0).toUpperCase() + w.slice(1);
+        }).join(' ').replace(/\bAi\b/g, 'AI');
+    }
+
+    // Names arrive as "Baidu: ERNIE-5.5-Flash-Preview (free)"; the pricing
+    // columns already say it is free.
+    function prettyName(n) {
+        return String(n == null ? '' : n).replace(/\s*\(free\)\s*$/i, '');
     }
 
     function formatCtx(n) {
@@ -710,6 +739,8 @@
         
         // Formatting
         formatPrice: formatPrice,
+        prettyProvider: prettyProvider,
+        prettyName: prettyName,
         formatCtx: formatCtx,
         formatCtxPerCent: formatCtxPerCent,
         formatTimestamp: formatTimestamp,
