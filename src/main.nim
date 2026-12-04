@@ -1,5 +1,6 @@
 import std/[algorithm, json, math, options, os, sequtils, strutils, tables, times]
 
+import benchmarks
 import fetcher
 import formatter
 import parser
@@ -377,6 +378,7 @@ proc main() =
     createDir("docs/data")
     writeFile("docs/data/local-models.json", generateLocalModelsJson())
     writeOutputFile(CategoriesOutputPath, generateCategoryPages(rows), "CATEGORIES.md")
+    writeBenchmarks(rows)
 
     # Last, so it only records runs that actually completed.
     writeHeartbeat(rows.len)

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Model Rankings - AI Model Price Tracker</title>
+    <link rel="stylesheet" href="assets/style.css?v=75cc149a60">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Model Rankings</h1>
+            <div id="nav-container"></div>
+            <div class="controls">
+                <button id="theme-toggle" aria-label="Toggle dark/light theme">Theme</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h2>Measured quality, not price</h2>
+            <p>Every board below is rebuilt automatically from a public leaderboard on each
+               refresh: crowd preferencing for vision, word error rate for speech recognition,
+               error rate for speech synthesis. No hand-picked entries, no manual scoring.</p>
+            <p class="board-note">Prices and availability come from OpenRouter; quality comes from the
+               benchmarks. A model missing from OpenRouter still ranks — it just has no price row.</p>
+        </div>
+
+        <div id="rankings"></div>
+    </main>
+
+    <footer>
+        <p>Last updated: <span id="last-updated">&hellip;</span></p>
+        <p>Sources are linked per board. Scores are the leaderboards' own metrics, shown unmodified.</p>
+        <p><a href="https://github.com/MrSpaghatti/ai-model-tracker" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </footer>
+
+    <script src="assets/shared.js?v=75cc149a60" defer></script>
+    <script src="assets/nav.js?v=75cc149a60" defer></script>
+    <script src="assets/rankings.js?v=75cc149a60" defer></script>
+    <script src="assets/boot.js?v=75cc149a60" defer></script>
+</body>
+</html>

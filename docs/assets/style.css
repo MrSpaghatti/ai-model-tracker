@@ -1211,3 +1211,136 @@ footer a:hover {
     min-width: 11rem;
   }
 }
+
+/* ============ Rankings page ============ */
+
+.board {
+    margin: 0 0 3rem;
+}
+
+.board-head h2 {
+    margin: 0 0 0.35rem;
+    font-size: 1.25rem;
+}
+
+.board-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5rem 1rem;
+    font-size: 0.85rem;
+    color: var(--fg-muted);
+    margin-bottom: 0.9rem;
+}
+
+.board-source {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.board-source:hover {
+    text-decoration: underline;
+}
+
+.board-groups {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 0.75rem;
+}
+
+.group-chip {
+    font: inherit;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--fg-muted);
+    cursor: pointer;
+}
+
+.group-chip:hover {
+    border-color: var(--border-strong);
+    color: var(--fg);
+}
+
+.group-chip.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--fg);
+}
+
+.group-panel {
+    display: none;
+}
+
+.group-panel.active {
+    display: block;
+}
+
+.rankings-table .col-rank {
+    width: 3rem;
+    text-align: right;
+    color: var(--fg-muted);
+    font-variant-numeric: tabular-nums;
+}
+
+.rankings-table .col-model {
+    font-weight: 500;
+}
+
+.rankings-table .col-model a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted var(--border-strong);
+}
+
+.rankings-table .col-model a:hover {
+    color: var(--accent);
+}
+
+.rankings-table .col-detail,
+.rankings-table .col-license {
+    color: var(--fg-muted);
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.rankings-table td[data-col="score"] {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.board-note {
+    color: var(--fg-muted);
+    font-size: 0.85rem;
+}
+
+/* Rankings: override the shared header alignment rules where the columns
+   differ from the price tables (score is numeric, license is text). */
+.rankings-table th[data-col="score"] {
+    text-align: right;
+}
+
+.rankings-table th:last-child {
+    text-align: left;
+    width: 1%;
+    white-space: nowrap;
+}
+
+.rankings-table .col-detail {
+    width: 1%;
+}
+
+.rankings-table .col-org {
+    width: 1%;
+    white-space: nowrap;
+}
+
+.rankings-table th[data-col="votes"],
+.rankings-table td[data-col="votes"] {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}

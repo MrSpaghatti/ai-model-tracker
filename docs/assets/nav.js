@@ -6,6 +6,7 @@
         { href: 'free.html', label: 'Free' },
         { href: 'paid.html', label: 'Paid' },
         { href: 'local.html', label: 'Local' },
+        { href: 'rankings.html', label: 'Rankings' },
         { href: 'compare.html', label: 'Compare' }
     ];
 
