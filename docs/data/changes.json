@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:17:30Z",
+  "generated_at": "2026-12-04T06:20:25Z",
   "window_days": 30,
   "changes": {
     "baidu/ernie-5.5-flash-preview:free": {
@@ -377,17 +377,6 @@
       "compareDate": "2026-11-04",
       "fromDate": "2026-08-02T01:59:59Z"
     },
-    "deepseek/deepseek-v4-flash-0731": {
-      "pct": -49.111111111111114,
-      "pctCompletion": 50.000000000000014,
-      "from": 0.09,
-      "to": 0.0458,
-      "fromCompletion": 0.18,
-      "toCompletion": 0.27,
-      "spanDays": 30,
-      "compareDate": "2026-11-04",
-      "fromDate": "2026-08-02T01:59:59Z"
-    },
     "meta-llama/llama-4-scout": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -431,6 +420,17 @@
       "spanDays": 18,
       "compareDate": "2026-11-16",
       "fromDate": "2026-11-16T18:20:56Z"
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "pct": 44.44444444444445,
+      "pctCompletion": 27.777777777777775,
+      "from": 0.09,
+      "to": 0.13,
+      "fromCompletion": 0.18,
+      "toCompletion": 0.22999999999999998,
+      "spanDays": 30,
+      "compareDate": "2026-11-04",
+      "fromDate": "2026-08-02T01:59:59Z"
     },
     "xiaomi/mimo-v2.6-flash": {
       "pct": 0.0,
@@ -1785,6 +1785,17 @@
       "compareDate": "2026-11-04",
       "fromDate": "2026-05-01T04:56:56Z"
     },
+    "qwen/qwen3.6-35b-a3b": {
+      "pct": -17.142857142857146,
+      "pctCompletion": -13.3,
+      "from": 0.14,
+      "to": 0.116,
+      "fromCompletion": 1.0,
+      "toCompletion": 0.867,
+      "spanDays": 30,
+      "compareDate": "2026-11-04",
+      "fromDate": "2026-06-18T14:52:18Z"
+    },
     "x-ai/grok-4.3": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -1839,17 +1850,6 @@
       "spanDays": 23,
       "compareDate": "2026-11-11",
       "fromDate": "2026-11-11T03:36:05Z"
-    },
-    "qwen/qwen3.6-35b-a3b": {
-      "pct": -14.285714285714295,
-      "pctCompletion": -10.000000000000009,
-      "from": 0.14,
-      "to": 0.12,
-      "fromCompletion": 1.0,
-      "toCompletion": 0.8999999999999999,
-      "spanDays": 30,
-      "compareDate": "2026-11-04",
-      "fromDate": "2026-06-18T14:52:18Z"
     },
     "minimax/minimax-m4": {
       "pct": 0.0,

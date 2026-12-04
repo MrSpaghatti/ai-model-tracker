@@ -425,6 +425,25 @@ proc ttsBoard(c: HttpClient, index: OrIndex): JsonNode =
 # Assembly
 # --------------------------------------------------------------------------
 
+# Benchmark order, shared with CATEGORIES.md so a task list can lead with
+# models that actually have a measured score instead of the cheapest context.
+var boardOrder = initTable[string, seq[string]]()
+
+proc rememberOrder(board: JsonNode, task: string) =
+  let groups = board["groups"]
+  if groups.kind != JArray or groups.len == 0: return
+  var group = groups[0]
+  for g in groups.elems:
+    if g["id"].getStr == "overall": group = g
+  var ids: seq[string] = @[]
+  for r in group["rows"].elems:
+    let id = r["or_id"].getStr
+    if id.len > 0 and id notin ids: ids.add(id)
+  if ids.len > 0: boardOrder[task] = ids
+
+proc benchmarkOrder*(task: string): seq[string] =
+  if boardOrder.hasKey(task): boardOrder[task] else: @[]
+
 proc writeBenchmarks*(models: seq[ModelRow]) =
   let index = buildIndex(models)
   let c = newClient()
@@ -460,6 +479,9 @@ proc writeBenchmarks*(models: seq[ModelRow]) =
 
   for w in warnings:
     stderr.writeLine("Warning: benchmark fetch failed — " & w)
+
+  for board in boards.elems:
+    rememberOrder(board, board["id"].getStr)
 
   if boards.len == 0:
     stderr.writeLine("Warning: no benchmark boards fetched; leaving " & BenchmarksPath & " untouched.")

@@ -1,6 +1,6 @@
 import std/[algorithm, math, strutils, tables]
 
-import types
+import benchmarks, types
 
 proc hasModality(row: ModelRow; target: string): bool =
   for modality in row.modalities:
@@ -112,8 +112,15 @@ proc getBestModelsForTask*(rows: seq[ModelRow]; task: string): seq[ModelRow] =
         searchable.contains("encoder") or searchable.contains("encode") or
         searchable.contains("retrieval") or searchable.contains("rerank")
     of "tts":
-      matchesTask = row.hasModality("audio") or searchable.contains("tts") or searchable.contains("speech") or
-        searchable.contains("voice") or searchable.contains("lyria") or searchable.contains("audio")
+      # Audio OUTPUT only: an audio-input model transcribes, it does not speak.
+      # Lyria is a music generator, not a speech synthesiser, so it is excluded
+      # even though its modality is audio-out.
+      var audioOut = false
+      for m in row.output_modalities:
+        if m.toLowerAscii() == "audio":
+          audioOut = true
+      matchesTask = (audioOut or searchable.contains("tts") or searchable.contains("speech")) and
+        not searchable.contains("lyria")
     else:
       matchesTask = searchable.contains(taskName)
 
@@ -121,6 +128,18 @@ proc getBestModelsForTask*(rows: seq[ModelRow]; task: string): seq[ModelRow] =
       result.add(row)
 
   sortRows(result)
+
+  # Models with a measured leaderboard score lead the list; the rest keep the
+  # price/value order so the section is never short.
+  let order = benchmarkOrder(taskName)
+  if order.len > 0:
+    var pos = initTable[string, int]()
+    for i, id in order:
+      pos[id] = i
+    result.sort(proc(a, b: ModelRow): int =
+      let pa = if pos.hasKey(a.id): pos[a.id] else: high(int)
+      let pb = if pos.hasKey(b.id): pos[b.id] else: high(int)
+      if pa != pb: cmp(pa, pb) else: cmp(a.contextPerCent, b.contextPerCent))
 
 proc categorizeByModality*(rows: seq[ModelRow]): Table[string, seq[ModelRow]] =
   for row in rows:

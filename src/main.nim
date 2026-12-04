@@ -377,8 +377,10 @@ proc main() =
     writeOutputFile(LocalModelsOutputPath, generateLocalModelsTable(), "LOCAL_MODELS.md")
     createDir("docs/data")
     writeFile("docs/data/local-models.json", generateLocalModelsJson())
-    writeOutputFile(CategoriesOutputPath, generateCategoryPages(rows), "CATEGORIES.md")
+    # Benchmarks first: CATEGORIES.md orders its vision/speech lists by the
+    # public leaderboards when a benchmark is available for the task.
     writeBenchmarks(rows)
+    writeOutputFile(CategoriesOutputPath, generateCategoryPages(rows), "CATEGORIES.md")
 
     # Last, so it only records runs that actually completed.
     writeHeartbeat(rows.len)
