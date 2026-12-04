@@ -116,7 +116,7 @@ proc getBestModelsForTask*(rows: seq[ModelRow]; task: string): seq[ModelRow] =
       # Lyria is a music generator, not a speech synthesiser, so it is excluded
       # even though its modality is audio-out.
       var audioOut = false
-      for m in row.output_modalities:
+      for m in row.outputModalities:
         if m.toLowerAscii() == "audio":
           audioOut = true
       matchesTask = (audioOut or searchable.contains("tts") or searchable.contains("speech")) and

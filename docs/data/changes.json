@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:20:25Z",
+  "generated_at": "2026-12-04T06:37:47Z",
   "window_days": 30,
   "changes": {
     "baidu/ernie-5.5-flash-preview:free": {
@@ -1785,17 +1785,6 @@
       "compareDate": "2026-11-04",
       "fromDate": "2026-05-01T04:56:56Z"
     },
-    "qwen/qwen3.6-35b-a3b": {
-      "pct": -17.142857142857146,
-      "pctCompletion": -13.3,
-      "from": 0.14,
-      "to": 0.116,
-      "fromCompletion": 1.0,
-      "toCompletion": 0.867,
-      "spanDays": 30,
-      "compareDate": "2026-11-04",
-      "fromDate": "2026-06-18T14:52:18Z"
-    },
     "x-ai/grok-4.3": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -1850,6 +1839,17 @@
       "spanDays": 23,
       "compareDate": "2026-11-11",
       "fromDate": "2026-11-11T03:36:05Z"
+    },
+    "qwen/qwen3.6-35b-a3b": {
+      "pct": -14.285714285714295,
+      "pctCompletion": -10.000000000000009,
+      "from": 0.14,
+      "to": 0.12,
+      "fromCompletion": 1.0,
+      "toCompletion": 0.8999999999999999,
+      "spanDays": 30,
+      "compareDate": "2026-11-04",
+      "fromDate": "2026-06-18T14:52:18Z"
     },
     "minimax/minimax-m4": {
       "pct": 0.0,

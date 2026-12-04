@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T06:20:25Z",
+  "generated_at": "2026-12-04T06:37:47Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -13424,9 +13424,16 @@
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
       "from_date": "2026-12-04T06:20:07Z",
-      "to_date": null,
+      "to_date": "2026-12-04T06:37:47Z",
       "prompt_price": 0.000000116,
       "completion_price": 0.000000867
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "from_date": "2026-12-04T06:37:47Z",
+      "to_date": null,
+      "prompt_price": 0.00000012,
+      "completion_price": 0.0000009
     }
   ]
 }

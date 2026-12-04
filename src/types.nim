@@ -47,6 +47,7 @@ type
     isFree*: bool
     isModerated*: bool
     modalities*: seq[string]
+    outputModalities*: seq[string]
 
   JsonModel* = object
     id*: string

@@ -46,6 +46,15 @@ proc collectModalities(model: OpenRouterModel): seq[string] =
     if normalized notin result:
       result.add(normalized)
 
+proc collectOutputModalities(model: OpenRouterModel): seq[string] =
+  for modality in model.architecture.output_modalities:
+    if modality.len == 0:
+      continue
+
+    let normalized = modality.toLowerAscii()
+    if normalized notin result:
+      result.add(normalized)
+
 proc toModelRow(model: OpenRouterModel): ModelRow =
   let promptPrice = parsePrice(model.pricing.prompt, "prompt", model.id)
   let completionPrice = parsePrice(model.pricing.completion, "completion", model.id)
@@ -77,7 +86,8 @@ proc toModelRow(model: OpenRouterModel): ModelRow =
     contextPerCent: contextPerCent,
     isFree: promptPrice == 0.0 and completionPrice == 0.0,
     isModerated: model.top_provider.is_moderated,
-    modalities: collectModalities(model)
+    modalities: collectModalities(model),
+    outputModalities: collectOutputModalities(model)
   )
 
 proc toOpenRouterModel(node: JsonNode): OpenRouterModel =

@@ -444,8 +444,20 @@ proc rememberOrder(board: JsonNode, task: string) =
 proc benchmarkOrder*(task: string): seq[string] =
   if boardOrder.hasKey(task): boardOrder[task] else: @[]
 
+proc hydrateOrder() =
+  ## Seed the order tables from the last run's file, so a transient upstream
+  ## failure (429, timeout) cannot drop CATEGORIES.md back to price order.
+  if not fileExists(BenchmarksPath): return
+  try:
+    let root = parseFile(BenchmarksPath)
+    for board in root["boards"].elems:
+      rememberOrder(board, board["id"].getStr)
+  except CatchableError as exc:
+    stderr.writeLine("Warning: could not read existing " & BenchmarksPath & ": " & exc.msg)
+
 proc writeBenchmarks*(models: seq[ModelRow]) =
   let index = buildIndex(models)
+  hydrateOrder()
   let c = newClient()
   var boards = newJArray()
   var warnings: seq[string]
