@@ -131,7 +131,7 @@
     function updateThemeIcon() {
         var btn = document.getElementById('theme-toggle');
         if (!btn) return;
-        btn.textContent = (document.documentElement.dataset.theme === 'light') ? '☀️' : '🌙';
+        btn.innerHTML = AIMT.themeIcon(document.documentElement.dataset.theme);
     }
 
     function init() {
