@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-06T06:20:21Z",
+  "generated_at": "2026-12-06T18:20:12Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -13655,7 +13655,7 @@
     {
       "model_id": "qwen/qwen3.5-9b",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 8.5e-8,
       "completion_price": 0.000000125
     },
@@ -13711,49 +13711,49 @@
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.00000015,
       "completion_price": 0.0000006
     },
     {
       "model_id": "z-ai/glm-5.3-flash",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.000000225,
       "completion_price": 0.00000075
     },
     {
       "model_id": "tencent/hy3",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.000000132,
       "completion_price": 0.000000528
     },
     {
       "model_id": "tencent/hy4-preview",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.000000834,
       "completion_price": 0.000002501
     },
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.00000012,
       "completion_price": 0.0000009
     },
     {
       "model_id": "deepseek/deepseek-v3.2",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.000000259,
       "completion_price": 0.0000008
     },
     {
       "model_id": "deepseek/deepseek-chat",
       "from_date": "2026-12-06T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T18:20:12Z",
       "prompt_price": 0.00000032,
       "completion_price": 0.00000089
     },
@@ -13763,6 +13763,62 @@
       "to_date": null,
       "prompt_price": 0.000000253,
       "completion_price": 0.0000081
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 7.5e-8,
+      "completion_price": 0.0000003
+    },
+    {
+      "model_id": "z-ai/glm-5.3-flash",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000005
+    },
+    {
+      "model_id": "qwen/qwen3.5-9b",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 8.3e-8,
+      "completion_price": 0.000000122
+    },
+    {
+      "model_id": "tencent/hy3",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 8.25e-8,
+      "completion_price": 0.00000033
+    },
+    {
+      "model_id": "tencent/hy4-preview",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 0.0000007506,
+      "completion_price": 0.0000022509
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 0.000000117,
+      "completion_price": 0.000000875
+    },
+    {
+      "model_id": "deepseek/deepseek-v3.2",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 0.00000028,
+      "completion_price": 0.00000042
+    },
+    {
+      "model_id": "deepseek/deepseek-chat",
+      "from_date": "2026-12-06T18:20:12Z",
+      "to_date": null,
+      "prompt_price": 0.0000002574,
+      "completion_price": 0.0000010287
     }
   ]
 }
