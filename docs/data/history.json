@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T18:20:21Z",
+  "generated_at": "2026-12-06T06:20:21Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -936,7 +936,7 @@
     {
       "model_id": "mistralai/devstral-2512",
       "from_date": "2026-11-07T18:45:35Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.0000004,
       "completion_price": 0.000002
     },
@@ -7201,14 +7201,14 @@
     {
       "model_id": "mistralai/mistral-large",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000002,
       "completion_price": 0.000006
     },
     {
       "model_id": "mistralai/mistral-large-2407",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000002,
       "completion_price": 0.000006
     },
@@ -7250,7 +7250,7 @@
     {
       "model_id": "mistralai/mistral-saba",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.0000002,
       "completion_price": 0.0000006
     },
@@ -7285,7 +7285,7 @@
     {
       "model_id": "mistralai/mixtral-8x22b-instruct",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000002,
       "completion_price": 0.000006
     },
@@ -7495,14 +7495,14 @@
     {
       "model_id": "openai/gpt-3.5-turbo-0613",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000001,
       "completion_price": 0.000002
     },
     {
       "model_id": "openai/gpt-3.5-turbo-16k",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000003,
       "completion_price": 0.000004
     },
@@ -7516,7 +7516,7 @@
     {
       "model_id": "openai/gpt-4",
       "from_date": "2026-05-01T04:56:56Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.00003,
       "completion_price": 0.00006
     },
@@ -9882,7 +9882,7 @@
     {
       "model_id": "deepseek/deepseek-chat",
       "from_date": "2026-11-14T06:20:02Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.0000002574,
       "completion_price": 0.0000010287
     },
@@ -12437,7 +12437,7 @@
     {
       "model_id": "moonshotai/kimi-k3.1-pro",
       "from_date": "2026-11-29T06:20:11Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000000253,
       "completion_price": 0.0000088
     },
@@ -12934,7 +12934,7 @@
     {
       "model_id": "z-ai/glm-5.3-flash",
       "from_date": "2026-12-02T06:20:19Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.00000015,
       "completion_price": 0.0000005
     },
@@ -13438,7 +13438,7 @@
     {
       "model_id": "deepseek/deepseek-v4-flash-0731",
       "from_date": "2026-12-04T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 4.58e-8,
       "completion_price": 0.00000027
     },
@@ -13648,7 +13648,7 @@
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
@@ -13669,7 +13669,7 @@
     {
       "model_id": "tencent/hy3",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 8.25e-8,
       "completion_price": 0.00000033
     },
@@ -13683,23 +13683,86 @@
     {
       "model_id": "tencent/hy4-preview",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.0000007506,
       "completion_price": 0.0000022509
     },
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.000000106,
       "completion_price": 0.000000794
     },
     {
       "model_id": "deepseek/deepseek-v3.2",
       "from_date": "2026-12-05T18:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-06T06:20:21Z",
       "prompt_price": 0.00000028,
       "completion_price": 0.00000042
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-flash-0731",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 6e-8,
+      "completion_price": 0.00000018
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "z-ai/glm-5.3-flash",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.000000225,
+      "completion_price": 0.00000075
+    },
+    {
+      "model_id": "tencent/hy3",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.000000132,
+      "completion_price": 0.000000528
+    },
+    {
+      "model_id": "tencent/hy4-preview",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.000000834,
+      "completion_price": 0.000002501
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.00000012,
+      "completion_price": 0.0000009
+    },
+    {
+      "model_id": "deepseek/deepseek-v3.2",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.000000259,
+      "completion_price": 0.0000008
+    },
+    {
+      "model_id": "deepseek/deepseek-chat",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.00000032,
+      "completion_price": 0.00000089
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "from_date": "2026-12-06T06:20:21Z",
+      "to_date": null,
+      "prompt_price": 0.000000253,
+      "completion_price": 0.0000081
     }
   ]
 }
