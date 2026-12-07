@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T06:20:20Z",
+  "generated_at": "2026-12-07T18:20:29Z",
   "boards": [
     {
       "id": "vision",
@@ -10682,7 +10682,18 @@
           "rows": [
             {
               "rank": 1,
-              "model": "oruk/oruk-fourier-2b",
+              "model": "CohereLabs/cohere-transcribe-2.0 PARETO",
+              "org": "CohereLabs",
+              "score": 4.97,
+              "detail": "RTFx 8717.57",
+              "license": "apache-2.0",
+              "size": "2.15",
+              "or_id": "",
+              "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+            },
+            {
+              "rank": 2,
+              "model": "oruk/oruk-fourier-2b PARETO",
               "org": "oruk",
               "score": 5.52,
               "detail": "RTFx 254.07",
@@ -10692,8 +10703,8 @@
               "link": "https://huggingface.co/oruk/oruk-fourier-2b"
             },
             {
-              "rank": 2,
-              "model": "TheStageAI/thewhisper-large-v3-turbo",
+              "rank": 3,
+              "model": "TheStageAI/thewhisper-large-v3-turbo PARETO",
               "org": "TheStageAI",
               "score": 5.65,
               "detail": "RTFx 1210.76",
@@ -10703,7 +10714,7 @@
               "link": "https://huggingface.co/TheStageAI/thewhisper-large-v3-turbo"
             },
             {
-              "rank": 3,
+              "rank": 4,
               "model": "Musci-research/Musci-ASR-qwen-1019-hf",
               "org": "Musci-research",
               "score": 5.7,
@@ -10714,7 +10725,18 @@
               "link": "https://huggingface.co/Musci-research/Musci-ASR-qwen-1019-hf"
             },
             {
-              "rank": 4,
+              "rank": 5,
+              "model": "CohereLabs/cohere-transcribe-2.0-nano PARETO",
+              "org": "CohereLabs",
+              "score": 5.77,
+              "detail": "RTFx 20471.62",
+              "license": "apache-2.0",
+              "size": "0.46",
+              "or_id": "",
+              "link": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+            },
+            {
+              "rank": 6,
               "model": "salesforce-sovereign-intelligence/SOV-Transcribe-1",
               "org": "salesforce-sovereign-intelligence",
               "score": 5.96,
@@ -10725,7 +10747,7 @@
               "link": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Transcribe-1"
             },
             {
-              "rank": 5,
+              "rank": 7,
               "model": "HojoAI/Hojo-ASR-V1.5",
               "org": "HojoAI",
               "score": 5.97,
@@ -10736,7 +10758,7 @@
               "link": "https://huggingface.co/HojoAI/Hojo-ASR-V1.5"
             },
             {
-              "rank": 6,
+              "rank": 8,
               "model": "oruk/orukqwen-asr-1.7b",
               "org": "oruk",
               "score": 5.97,
@@ -10747,7 +10769,7 @@
               "link": "https://huggingface.co/oruk/orukqwen-asr-1.7b"
             },
             {
-              "rank": 7,
+              "rank": 9,
               "model": "FluidVoice-Labs/fluid-speech-pro",
               "org": "FluidVoice-Labs",
               "score": 6.06,
@@ -10758,7 +10780,7 @@
               "link": "https://huggingface.co/FluidVoice-Labs/fluid-speech-pro"
             },
             {
-              "rank": 8,
+              "rank": 10,
               "model": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8",
               "org": "nvidia",
               "score": 6.12,
@@ -10769,7 +10791,7 @@
               "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8"
             },
             {
-              "rank": 9,
+              "rank": 11,
               "model": "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B",
               "org": "nvidia",
               "score": 6.13,
@@ -10780,7 +10802,7 @@
               "link": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
             },
             {
-              "rank": 10,
+              "rank": 12,
               "model": "Qwen/Qwen3-ASR-1.7B-hf",
               "org": "Qwen",
               "score": 6.15,
@@ -10791,7 +10813,7 @@
               "link": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B-hf"
             },
             {
-              "rank": 11,
+              "rank": 13,
               "model": "moondream/parakeet-ultra",
               "org": "moondream",
               "score": 6.56,
@@ -10802,8 +10824,8 @@
               "link": "https://huggingface.co/moondream/parakeet-ultra"
             },
             {
-              "rank": 12,
-              "model": "Banafo/Kroko-ASR-XL-EN-Offline (fast-gpu-asr)",
+              "rank": 14,
+              "model": "Banafo/Kroko-ASR-XL-EN-Offline (fast-gpu-asr) PARETO",
               "org": "Banafo",
               "score": 6.59,
               "detail": "RTFx 27988.46",
@@ -10813,7 +10835,7 @@
               "link": "https://huggingface.co/Banafo/Kroko-ASR-XL-EN-Offline"
             },
             {
-              "rank": 13,
+              "rank": 15,
               "model": "Reson8/Rumble-2-Flash",
               "org": "Reson8",
               "score": 6.6,
@@ -10824,7 +10846,7 @@
               "link": "https://huggingface.co/Reson8/Rumble-2-Flash"
             },
             {
-              "rank": 14,
+              "rank": 16,
               "model": "ibm-granite/granite-speech-5.0-2b",
               "org": "ibm-granite",
               "score": 6.68,
@@ -10835,7 +10857,7 @@
               "link": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
             },
             {
-              "rank": 15,
+              "rank": 17,
               "model": "CohereLabs/cohere-transcribe-03-2026",
               "org": "CohereLabs",
               "score": 6.72,
@@ -10846,7 +10868,7 @@
               "link": "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
             },
             {
-              "rank": 16,
+              "rank": 18,
               "model": "Edge0/ARK-ASR-0.6B",
               "org": "Edge0",
               "score": 6.75,
@@ -10857,7 +10879,7 @@
               "link": "https://huggingface.co/Edge0/ARK-ASR-0.6B"
             },
             {
-              "rank": 17,
+              "rank": 19,
               "model": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
               "org": "OpenMOSS-Team",
               "score": 6.91,
@@ -10868,7 +10890,7 @@
               "link": "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
             },
             {
-              "rank": 18,
+              "rank": 20,
               "model": "nvidia/parakeet-tdt-0.6b-v2 (fast-gpu-asr)",
               "org": "nvidia",
               "score": 6.91,
@@ -10879,7 +10901,7 @@
               "link": "https://github.com/SoundsGoodAI/fast-gpu-asr"
             },
             {
-              "rank": 19,
+              "rank": 21,
               "model": "nvidia/canary-qwen-2.5b",
               "org": "nvidia",
               "score": 6.92,
@@ -10890,7 +10912,7 @@
               "link": "https://huggingface.co/nvidia/canary-qwen-2.5b"
             },
             {
-              "rank": 20,
+              "rank": 22,
               "model": "nvidia/parakeet-tdt-0.6b-v2",
               "org": "nvidia",
               "score": 6.93,
@@ -10901,7 +10923,7 @@
               "link": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
             },
             {
-              "rank": 21,
+              "rank": 23,
               "model": "nvidia/parakeet-tdt-0.6b-v3 (fast-gpu-asr)",
               "org": "nvidia",
               "score": 6.95,
@@ -10912,7 +10934,7 @@
               "link": "https://github.com/SoundsGoodAI/fast-gpu-asr"
             },
             {
-              "rank": 22,
+              "rank": 24,
               "model": "ibm-granite/granite-speech-5.0-470m-turboctc-nc",
               "org": "ibm-granite",
               "score": 6.98,
@@ -10923,7 +10945,7 @@
               "link": "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc-nc"
             },
             {
-              "rank": 23,
+              "rank": 25,
               "model": "ibm-granite/granite-speech-4.1-2b",
               "org": "ibm-granite",
               "score": 7.03,
@@ -10934,7 +10956,7 @@
               "link": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
             },
             {
-              "rank": 24,
+              "rank": 26,
               "model": "nvidia/parakeet-tdt-0.6b-v3",
               "org": "nvidia",
               "score": 7.04,
@@ -10945,8 +10967,8 @@
               "link": "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
             },
             {
-              "rank": 25,
-              "model": "FermionResearch/Phonon-2.5-English",
+              "rank": 27,
+              "model": "FermionResearch/Phonon-2.5-English PARETO",
               "org": "FermionResearch",
               "score": 7.05,
               "detail": "RTFx 2110.51",
@@ -10956,7 +10978,7 @@
               "link": "https://huggingface.co/FermionResearch/Phonon-2.5-English"
             },
             {
-              "rank": 26,
+              "rank": 28,
               "model": "Qwen/Qwen3-ASR-0.6B-hf",
               "org": "Qwen",
               "score": 7.07,
@@ -10967,7 +10989,7 @@
               "link": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf"
             },
             {
-              "rank": 27,
+              "rank": 29,
               "model": "ibm-granite/granite-speech-4.1-2b-nar",
               "org": "ibm-granite",
               "score": 7.16,
@@ -10978,8 +11000,8 @@
               "link": "https://huggingface.co/ibm-granite/granite-speech-4.1-2b-nar"
             },
             {
-              "rank": 28,
-              "model": "FermionResearch/Phonon-2.5",
+              "rank": 30,
+              "model": "FermionResearch/Phonon-2.5 PARETO",
               "org": "FermionResearch",
               "score": 7.16,
               "detail": "RTFx 1898.26",
@@ -10989,8 +11011,8 @@
               "link": "https://huggingface.co/FermionResearch/Phonon-2.5"
             },
             {
-              "rank": 29,
-              "model": "SpeedAudio261119/SpeedASR-v1-65M",
+              "rank": 31,
+              "model": "SpeedAudio261119/SpeedASR-v1-65M PARETO",
               "org": "SpeedAudio261119",
               "score": 7.38,
               "detail": "RTFx 202.82",
@@ -11000,7 +11022,7 @@
               "link": "https://huggingface.co/SpeedAudio261119/SpeedASR-v1-65M"
             },
             {
-              "rank": 30,
+              "rank": 32,
               "model": "ibm-granite/granite-speech-5.0-470m-turboctc",
               "org": "ibm-granite",
               "score": 7.41,
@@ -11011,7 +11033,7 @@
               "link": "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
             },
             {
-              "rank": 31,
+              "rank": 33,
               "model": "mistralai/Voxtral-Small-24B-2507",
               "org": "mistralai",
               "score": 7.44,
@@ -11022,7 +11044,7 @@
               "link": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
             },
             {
-              "rank": 32,
+              "rank": 34,
               "model": "nvidia/nemotron-speech-streaming-en-0.6b",
               "org": "nvidia",
               "score": 7.47,
@@ -11033,7 +11055,7 @@
               "link": "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
             },
             {
-              "rank": 33,
+              "rank": 35,
               "model": "ibm-granite/granite-4.0-1b-speech",
               "org": "ibm-granite",
               "score": 7.69,
@@ -11044,7 +11066,7 @@
               "link": "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
             },
             {
-              "rank": 34,
+              "rank": 36,
               "model": "soundsgoodai/Zipformer-cr-ctc-transducer-XL-290M (fast-gpu-asr, transducer_modified_beam_search)",
               "org": "soundsgoodai",
               "score": 8.07,
@@ -11055,7 +11077,7 @@
               "link": "https://github.com/SoundsGoodAI/fast-gpu-asr"
             },
             {
-              "rank": 35,
+              "rank": 37,
               "model": "openai/whisper-large-v3",
               "org": "openai",
               "score": 8.24,
@@ -11066,7 +11088,7 @@
               "link": "https://huggingface.co/openai/whisper-large-v3"
             },
             {
-              "rank": 36,
+              "rank": 38,
               "model": "mistralai/Voxtral-Mini-3B-2507",
               "org": "mistralai",
               "score": 8.32,
@@ -11077,7 +11099,7 @@
               "link": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
             },
             {
-              "rank": 37,
+              "rank": 39,
               "model": "nvidia/canary-1b-v2",
               "org": "nvidia",
               "score": 8.43,
@@ -11088,7 +11110,7 @@
               "link": "https://huggingface.co/nvidia/canary-1b-v2"
             },
             {
-              "rank": 38,
+              "rank": 40,
               "model": "FunAudioLLM/Fun-ASR-Nano-2512-hf",
               "org": "FunAudioLLM",
               "score": 8.54,
@@ -11099,7 +11121,7 @@
               "link": "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512-hf"
             },
             {
-              "rank": 39,
+              "rank": 41,
               "model": "OpenLLM-France/Luciole-8B-Audio-1.0",
               "org": "OpenLLM-France",
               "score": 8.73,
@@ -11110,7 +11132,7 @@
               "link": "https://huggingface.co/OpenLLM-France/Luciole-8B-Audio-1.0"
             },
             {
-              "rank": 40,
+              "rank": 42,
               "model": "openai/whisper-large-v3-turbo",
               "org": "openai",
               "score": 8.75,
@@ -11121,7 +11143,7 @@
               "link": "https://huggingface.co/openai/whisper-large-v3-turbo"
             },
             {
-              "rank": 41,
+              "rank": 43,
               "model": "espnet/owsm_ctc_v4_1B",
               "org": "espnet",
               "score": 9.26,
@@ -11132,7 +11154,7 @@
               "link": "https://huggingface.co/espnet/owsm_ctc_v4_1B"
             },
             {
-              "rank": 42,
+              "rank": 44,
               "model": "Edge0/Audio8-ASR-0.1B",
               "org": "Edge0",
               "score": 9.3,
@@ -11143,7 +11165,7 @@
               "link": "https://huggingface.co/Edge0/Audio8-ASR-0.1B"
             },
             {
-              "rank": 43,
+              "rank": 45,
               "model": "hf-audio/omniasr-llm-7b-v2",
               "org": "hf-audio",
               "score": 9.51,
@@ -11154,7 +11176,7 @@
               "link": "https://huggingface.co/hf-audio/omniasr-llm-7b-v2"
             },
             {
-              "rank": 44,
+              "rank": 46,
               "model": "microsoft/VibeVoice-ASR-HF",
               "org": "microsoft",
               "score": 9.54,
@@ -11165,7 +11187,7 @@
               "link": "https://huggingface.co/microsoft/VibeVoice-ASR-HF"
             },
             {
-              "rank": 45,
+              "rank": 47,
               "model": "mistralai/Voxtral-Mini-4B-Realtime-2602",
               "org": "mistralai",
               "score": 9.72,
@@ -11176,7 +11198,7 @@
               "link": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
             },
             {
-              "rank": 46,
+              "rank": 48,
               "model": "soundsgoodai/Zipformer-cr-ctc-transducer-XL-290M (fast-gpu-asr, ctc_greedy_search)",
               "org": "soundsgoodai",
               "score": 9.95,
@@ -11187,7 +11209,7 @@
               "link": "https://github.com/SoundsGoodAI/fast-gpu-asr"
             },
             {
-              "rank": 47,
+              "rank": 49,
               "model": "futo-org/asr4all-l",
               "org": "futo-org",
               "score": 9.97,
@@ -11198,7 +11220,7 @@
               "link": "https://huggingface.co/futo-org/asr4all-l"
             },
             {
-              "rank": 48,
+              "rank": 50,
               "model": "qvac/TranscribePsy-250M-EU-sub",
               "org": "qvac",
               "score": 10.48,
@@ -11209,7 +11231,7 @@
               "link": "https://huggingface.co/qvac/TranscribePsy-250M-EU-sub"
             },
             {
-              "rank": 49,
+              "rank": 51,
               "model": "abr-ai/niagara-84m-batch.en",
               "org": "abr-ai",
               "score": 10.9,
@@ -11220,7 +11242,7 @@
               "link": "https://huggingface.co/abr-ai/niagara-84m-batch.en"
             },
             {
-              "rank": 50,
+              "rank": 52,
               "model": "nvidia/nemotron-3.5-asr-streaming-0.6b",
               "org": "nvidia",
               "score": 11.09,
@@ -11231,7 +11253,7 @@
               "link": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
             },
             {
-              "rank": 51,
+              "rank": 53,
               "model": "google/gemma-4-E4B-it",
               "org": "google",
               "score": 13.2,
@@ -11242,7 +11264,7 @@
               "link": "https://huggingface.co/google/gemma-4-E4B-it"
             },
             {
-              "rank": 52,
+              "rank": 54,
               "model": "hf-audio/omniasr-ctc-7b-v2",
               "org": "hf-audio",
               "score": 13.28,
