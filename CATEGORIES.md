@@ -30,7 +30,7 @@
 | scaledown/summarize | ScaleDown: Summarize | 1,000,000 | $0.0400 | $0.0000 | ⚠️ | 500,000,000,000 |
 | z-ai/glm-5.3-flash:batch | Z.ai: GLM 5.3 Flash (batch) | 1,048,576 | $0.0230 | $0.0680 | ⚠️ | 230,456,263,736 |
 | upstage/solar-mini-4-5 | Upstage: Solar Mini 4.5 | 524,288 | $0.0100 | $0.0400 | ⚠️ | 209,715,200,000 |
-| nvidia/nemotron-3.5-lightning | NVIDIA: Nemotron 3.5 Lightning | 1,048,576 | $0.0200 | $0.0900 | ⚠️ | 190,650,181,818 |
+| qwen/qwen3.7-flash | Qwen: Qwen3.7 Flash | 1,000,000 | $0.0300 | $0.1300 | ⚠️ | 125,000,000,000 |
 
 ## Top 5 Largest Context Windows
 
