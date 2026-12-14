@@ -7,7 +7,8 @@
         { href: 'paid.html', label: 'Paid' },
         { href: 'local.html', label: 'Local' },
         { href: 'rankings.html', label: 'Rankings' },
-        { href: 'compare.html', label: 'Compare' }
+        { href: 'compare.html', label: 'Compare' },
+        { href: 'atlas.html', label: 'Atlas' }
     ];
 
     function createNav(currentPage) {
