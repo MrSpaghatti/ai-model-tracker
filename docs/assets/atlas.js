@@ -239,7 +239,9 @@
         initThemeButton();
         initHover();
         try {
-            var res = await fetch('./data/theta-atlas.json');
+            // no-cache => revalidate with the server, so the atlas data is never
+            // served stale to a returning visitor (asset ?v= only covers js/css).
+            var res = await fetch('./data/theta-atlas.json', { cache: 'no-cache' });
             if (!res.ok) throw new Error('HTTP ' + res.status);
             var doc = await res.json();
             state.doc = doc;
