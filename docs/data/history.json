@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T02:39:45Z",
+  "generated_at": "2026-12-14T06:20:44Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -14467,7 +14467,7 @@
     {
       "model_id": "z-ai/glm-5.1",
       "from_date": "2026-12-09T18:20:49Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 0.0000009394,
       "completion_price": 0.0000029524
     },
@@ -14726,7 +14726,7 @@
     {
       "model_id": "~deepseek/deepseek-pro-latest",
       "from_date": "2026-12-11T18:20:40Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 0.00000054912,
       "completion_price": 0.00000164736
     },
@@ -14789,7 +14789,7 @@
     {
       "model_id": "google/gemma-4-26b-a4b-it",
       "from_date": "2026-12-12T06:20:41Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 6.75e-8,
       "completion_price": 0.0000002025
     },
@@ -14859,7 +14859,7 @@
     {
       "model_id": "deepseek/deepseek-v4-pro",
       "from_date": "2026-12-12T18:20:44Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 0.00000089,
       "completion_price": 0.0000015069
     },
@@ -14985,7 +14985,7 @@
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
       "from_date": "2026-12-13T18:20:44Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 0.00000012,
       "completion_price": 0.0000009
     },
@@ -15013,7 +15013,7 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash",
       "from_date": "2026-12-14T02:38:43Z",
-      "to_date": null,
+      "to_date": "2026-12-14T06:20:44Z",
       "prompt_price": 4.98e-8,
       "completion_price": 0.0000001992
     },
@@ -15086,6 +15086,48 @@
       "to_date": null,
       "prompt_price": 0.00000032,
       "completion_price": 0.0000032
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 5e-8,
+      "completion_price": 0.00000048
+    },
+    {
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 9e-8,
+      "completion_price": 0.00000027
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 0.000000888188,
+      "completion_price": 0.0000015069
+    },
+    {
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 0.00000055,
+      "completion_price": 0.000002
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 0.000000117,
+      "completion_price": 0.000000878
+    },
+    {
+      "model_id": "z-ai/glm-5.1",
+      "from_date": "2026-12-14T06:20:44Z",
+      "to_date": null,
+      "prompt_price": 0.0000014,
+      "completion_price": 0.0000044
     }
   ]
 }
