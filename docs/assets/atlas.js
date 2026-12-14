@@ -84,6 +84,7 @@
         if (mine && mine.length) {
             ctx.font = '600 11px ui-sans-serif, system-ui, sans-serif';
             ctx.textBaseline = 'middle';
+            var placed = [];   // de-overlap labels: two models can be the same point
             for (i = 0; i < mine.length; i++) {
                 px = pad + mine[i].x * plotW;
                 py = pad + (1 - mine[i].y) * plotH;
@@ -94,12 +95,23 @@
                 ctx.lineWidth = 2.5;
                 ctx.strokeStyle = '#ff6b6b';
                 ctx.stroke();
-                ctx.fillStyle = '#ff6b6b';
                 var label = mine[i].name;
                 var lw = ctx.measureText(label).width;
                 var lx = px + 9;
                 if (lx + lw > pad + plotW) lx = px - 9 - lw;  // flip near the right edge
-                ctx.fillText(label, lx, py);
+                var ly = py, guard = 0;
+                while (guard++ < 12 && placed.some(function (p) {
+                    return Math.abs(p.ly - ly) < 12 && !(lx + lw < p.lx || lx > p.lx + p.lw);
+                })) ly += 13;
+                if (ly !== py) {   // connector back to the ring it belongs to
+                    ctx.strokeStyle = 'rgba(255,107,107,0.55)';
+                    ctx.lineWidth = 1;
+                    ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(lx, ly); ctx.stroke();
+                    ctx.lineWidth = 2.5;
+                }
+                placed.push({ lx: lx, ly: ly, lw: lw });
+                ctx.fillStyle = '#ff6b6b';
+                ctx.fillText(label, lx, ly);
             }
         }
 
