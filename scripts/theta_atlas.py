@@ -296,6 +296,10 @@ def run_embed(args) -> None:
         cmd += ["--name", args.name]
     if args.out:
         cmd += ["--out", args.out]
+    if getattr(args, "stream", False):
+        cmd += ["--stream"]
+    if getattr(args, "gguf", None):
+        cmd += ["--gguf", args.gguf]
     raise SystemExit(subprocess.call(cmd, cwd=str(THETA_HOME)))
 
 
@@ -317,10 +321,14 @@ def main() -> None:
     nn.add_argument("-k", type=int, default=20)
 
     em = sub.add_parser("embed", help="encode a HF checkpoint with Theta; list its neighbours")
-    em.add_argument("model", help="HF repo id or local path to a safetensors checkpoint")
+    em.add_argument("model", nargs="?", help="HF repo id or local path to a safetensors checkpoint")
     em.add_argument("--name", default=None, help="register under this name (theta-encoder registry)")
     em.add_argument("--out", default=None, help="where to write the 128-d .npy latent")
     em.add_argument("-k", type=int, default=10)
+    em.add_argument("--stream", action="store_true",
+                    help="stream the token grid (7B+: ~8x less peak RAM, and a 27B does not fit otherwise)")
+    em.add_argument("--gguf", default=None,
+                    help="fingerprint this GGUF file instead (no HF load; run it on the 64-core host)")
 
     args = ap.parse_args()
     if args.cmd == "map":
