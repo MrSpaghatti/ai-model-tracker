@@ -16,10 +16,15 @@ dataset carries NO model names — only an anonymous index plus coarse labels
                 docs/data/theta-atlas.json for docs/atlas.html to render.
   * `nearest` — given a 128-d latent (a .npy/.json vector, or an atlas index),
                 list its closest neighbours in the population with their labels.
+  * `embed`   — encode a checkpoint you hold with the local Theta-200M encoder
+                (torch lives in ~/hermes/theta-encoder, not here) to get that
+                128-d latent, print its neighbours, and register the name->latent
+                pair — the "named fork" that labels anonymous atlas points.
 
 Run:   uv run scripts/theta_atlas.py map            # -> docs/data/theta-atlas.json
        uv run scripts/theta_atlas.py nearest --latent vec.npy
        uv run scripts/theta_atlas.py nearest --idx 12345
+       uv run scripts/theta_atlas.py embed HuggingFaceTB/SmolLM2-135M --name smollm2-135m
 
 The embeddings are MIT-licensed (weightspacelabs/theta-embeddings).
 """
@@ -29,6 +34,7 @@ import argparse
 import datetime as _dt
 import json
 import os
+import subprocess
 import sys
 import urllib.request
 from pathlib import Path
@@ -218,6 +224,25 @@ def run_nearest(scale: str, args) -> None:
               f"domain={domains[i]:<12s} task={tasks[i]:<14s} type={types[i]}")
 
 
+THETA_HOME = Path.home() / "hermes" / "theta-encoder"
+
+
+def run_embed(args) -> None:
+    """Encode a checkpoint with the local Theta-200M encoder and look its
+    neighbours up in the population. Shells out to ~/hermes/theta-encoder so
+    this script stays dependency-light (it never imports torch)."""
+    py = THETA_HOME / ".venv" / "bin" / "python"
+    cli = THETA_HOME / "thetacli.py"
+    if not py.exists() or not cli.exists():
+        sys.exit(f"encoder not installed at {THETA_HOME} (need .venv/ and thetacli.py)")
+    cmd = [str(py), str(cli), "embed", args.model, "-k", str(args.k)]
+    if args.name:
+        cmd += ["--name", args.name]
+    if args.out:
+        cmd += ["--out", args.out]
+    raise SystemExit(subprocess.call(cmd, cwd=str(THETA_HOME)))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -235,6 +260,12 @@ def main() -> None:
     nn.add_argument("--latent", default=None, help="path to a .npy or .json 128-d vector")
     nn.add_argument("-k", type=int, default=20)
 
+    em = sub.add_parser("embed", help="encode a HF checkpoint with Theta; list its neighbours")
+    em.add_argument("model", help="HF repo id or local path to a safetensors checkpoint")
+    em.add_argument("--name", default=None, help="register under this name (theta-encoder registry)")
+    em.add_argument("--out", default=None, help="where to write the 128-d .npy latent")
+    em.add_argument("-k", type=int, default=10)
+
     args = ap.parse_args()
     if args.cmd == "map":
         build_map(args.scale, Path(args.out), args.max_points)
@@ -242,6 +273,8 @@ def main() -> None:
         if args.idx is None and args.latent is None:
             sys.exit("nearest needs --idx or --latent")
         run_nearest(args.scale, args)
+    elif args.cmd == "embed":
+        run_embed(args)
 
 
 if __name__ == "__main__":
