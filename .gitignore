@@ -4,6 +4,7 @@ src/main.exe
 main
 scripts/backfill_history
 .nimcache/
+__pycache__/
 
 # Sisyphus orchestrator
 .sisyphus/
