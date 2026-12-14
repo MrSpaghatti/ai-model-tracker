@@ -162,6 +162,8 @@ def build_overlay(fit: dict, latent: np.ndarray, domains, tasks, types) -> list[
     out: list[dict] = []
     lnorm = np.linalg.norm(latent, axis=1)
     for name, ent in reg.items():
+        if name.startswith("_") or not isinstance(ent, dict):
+            continue        # registry metadata keys (e.g. _note_*) are not models
         lp = ent.get("latent")
         if not lp or not Path(lp).exists():
             continue
