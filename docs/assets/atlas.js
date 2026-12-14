@@ -78,6 +78,31 @@
         }
         ctx.globalAlpha = 1;
 
+        // Models WE have fingerprinted (theta-encoder registry) — the "named
+        // fork" laid over the anonymous population. Red ring, name label.
+        var mine = state.mine;
+        if (mine && mine.length) {
+            ctx.font = '600 11px ui-sans-serif, system-ui, sans-serif';
+            ctx.textBaseline = 'middle';
+            for (i = 0; i < mine.length; i++) {
+                px = pad + mine[i].x * plotW;
+                py = pad + (1 - mine[i].y) * plotH;
+                ctx.beginPath();
+                ctx.arc(px, py, 5, 0, Math.PI * 2);
+                ctx.fillStyle = '#ffffff';
+                ctx.fill();
+                ctx.lineWidth = 2.5;
+                ctx.strokeStyle = '#ff6b6b';
+                ctx.stroke();
+                ctx.fillStyle = '#ff6b6b';
+                var label = mine[i].name;
+                var lw = ctx.measureText(label).width;
+                var lx = px + 9;
+                if (lx + lw > pad + plotW) lx = px - 9 - lw;  // flip near the right edge
+                ctx.fillText(label, lx, py);
+            }
+        }
+
         if (state.hover >= 0) {
             i = state.hover;
             px = pad + state.xs[i] * plotW;
@@ -180,10 +205,15 @@
                 '<div class="stat-label">' + AIMT.escHtml(label) + '</div>' +
                 (sub ? '<div class="stat-sub">' + AIMT.escHtml(sub) + '</div>' : '') + '</div>';
         }
-        el.innerHTML =
+        var cards =
             card('Models in the map', state.doc.shown.toLocaleString(), 'of ' + state.doc.total.toLocaleString() + ' in the pool') +
             card('Nearest neighbour is same domain', (s.nn_same_domain * 100).toFixed(1) + '%', 'the headline clustering result') +
             card('Same task group', (s.nn_same_task_group * 100).toFixed(1) + '%', 'generative / discriminative');
+        if (state.mine && state.mine.length) {
+            cards += card('Fingerprinted by us', String(state.mine.length),
+                'named models pinned on the anonymous map');
+        }
+        el.innerHTML = cards;
         document.getElementById('atlas-scale').textContent = 'Theta-' + state.doc.scale;
         document.getElementById('atlas-projection').textContent = state.doc.projection;
     }
@@ -227,6 +257,12 @@
                 state.task[i] = pts[i][3];
                 state.mt[i] = pts[i][4];
             }
+            state.mine = (doc.mine || []).map(function (m) {
+                return {
+                    name: m.name, x: m.x / 4095, y: m.y / 4095,
+                    domain: m.nn_domain, type: m.nn_type, cos: m.nn_cos, model: m.model
+                };
+            });
             AIMT.applyFreshness(doc.generated_at);
             renderStats();
             renderLegend();

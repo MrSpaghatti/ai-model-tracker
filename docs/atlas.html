@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Model Atlas (Theta) - AI Model Price Tracker</title>
-    <link rel="stylesheet" href="assets/style.css?v=86f95ebd63">
+    <link rel="stylesheet" href="assets/style.css?v=053e1104b1">
 </head>
 <body>
     <header>
@@ -31,7 +31,8 @@
             <p class="note">
                 The published atlas is <strong>anonymous</strong>: it carries only an index and coarse labels, no model
                 names. So this is a map of the population's shape, not a name lookup. Backbone:
-                <strong id="atlas-scale">Theta-3B</strong>.
+                <strong id="atlas-scale">Theta-200M</strong> &mdash; the same encoder we run locally, so models we
+                fingerprint land in this exact space.
             </p>
         </div>
 
@@ -39,7 +40,8 @@
 
         <div class="page-header">
             <div id="atlas-legend" class="atlas-legend"></div>
-            <p class="note">Hover a point for its labels. Click a domain to isolate it; click again to reset.</p>
+            <p class="note">Hover a point for its labels. Click a domain to isolate it; click again to reset.
+                <span class="atlas-mine-key"><span class="ring"></span>ringed = a model we fingerprinted ourselves</span></p>
         </div>
 
         <div class="atlas-wrap">
@@ -57,6 +59,9 @@
                     neighbours with their labels. Feed it a model we embed ourselves to place it on this map.</li>
                 <li><strong>Not a name lookup:</strong> there is no public mapping from a latent back to a model name,
                     so this cannot tell you "model X is a copy of model Y".</li>
+                <li><strong>Our named fork:</strong> ringed points (red) are models we embedded locally with the
+                    Theta-200M encoder. The public atlas is anonymous, so the name layer is ours &mdash; we generate
+                    the name&rarr;latent pairs and pin them on the map.</li>
             </ul>
             <p class="note">
                 Data: <a href="https://huggingface.co/datasets/weightspacelabs/theta-embeddings" target="_blank" rel="noopener noreferrer">weightspacelabs/theta-embeddings</a>
@@ -71,9 +76,9 @@
         <p><a href="https://github.com/MrSpaghatti/ai-model-tracker" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </footer>
 
-    <script src="assets/shared.js?v=86f95ebd63" defer></script>
-    <script src="assets/nav.js?v=86f95ebd63" defer></script>
-    <script src="assets/atlas.js?v=86f95ebd63" defer></script>
-    <script src="assets/boot.js?v=86f95ebd63" defer></script>
+    <script src="assets/shared.js?v=053e1104b1" defer></script>
+    <script src="assets/nav.js?v=053e1104b1" defer></script>
+    <script src="assets/atlas.js?v=053e1104b1" defer></script>
+    <script src="assets/boot.js?v=053e1104b1" defer></script>
 </body>
 </html>

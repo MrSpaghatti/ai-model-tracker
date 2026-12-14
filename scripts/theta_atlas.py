@@ -46,6 +46,8 @@ SCALES = {"200M": "theta-200M", "1B": "theta-1B", "3B": "theta-3B"}
 CACHE = Path(os.environ.get("THETA_CACHE", str(Path.home() / ".cache" / "theta-embeddings")))
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUT = REPO_ROOT / "docs" / "data" / "theta-atlas.json"
+REGISTRY = Path(os.environ.get("THETA_REGISTRY",
+                str(Path.home() / "hermes" / "theta-encoder" / "registry.json")))
 
 COLS = ["model_idx", "latent", "domain", "task_group", "model_type"]
 
@@ -100,7 +102,7 @@ def nn_agreement(latent: np.ndarray, labels: list[str]) -> float:
     return hits / total
 
 
-def pca2(latent: np.ndarray, lo_pct: float = 1.0, hi_pct: float = 99.0) -> np.ndarray:
+def pca2(latent: np.ndarray, lo_pct: float = 1.0, hi_pct: float = 99.0):
     """Top-2 principal components (deterministic), scaled into [0, 1].
 
     Raw PCA is unreadable here: a handful of models with huge latent norms own
@@ -108,17 +110,33 @@ def pca2(latent: np.ndarray, lo_pct: float = 1.0, hi_pct: float = 99.0) -> np.nd
     spans 0.02), so everything collapses into a line. L2-normalising each latent
     first keeps only the model's *direction* in weight-embedding space — that is
     what we want to cluster on — and tames the outliers. A mild percentile clip
-    then frames the population, with outliers clamped to the edges."""
+    then frames the population, with outliers clamped to the edges.
+
+    Returns (xy, fit); hand `fit` to project() to place new latents in the same
+    space."""
     x = latent.astype(np.float64)
     x /= np.clip(np.linalg.norm(x, axis=1, keepdims=True), 1e-12, None)
-    x -= x.mean(0, keepdims=True)
+    mean = x.mean(0, keepdims=True)
+    x -= mean
     # economy SVD on the (n x d) matrix; deterministic, no randomness.
-    u, s, _ = np.linalg.svd(x, full_matrices=False)
+    u, s, vt = np.linalg.svd(x, full_matrices=False)
     comps = u[:, :2] * s[:2]
     lo = np.percentile(comps, lo_pct, axis=0)
     hi = np.percentile(comps, hi_pct, axis=0)
     comps = np.clip(comps, lo, hi)
-    return (comps - lo) / np.clip(hi - lo, 1e-12, None)
+    fit = {"mean": mean[0], "vt": vt[:2], "lo": lo, "hi": hi}
+    xy = (comps - lo) / np.clip(hi - lo, 1e-12, None)
+    return xy, fit
+
+
+def project(fit: dict, latent: np.ndarray) -> np.ndarray:
+    """Project latents into the SAME 2-D space a pca2() fit defined, so models we
+    fingerprint ourselves can be overlaid on the frozen population map."""
+    x = latent.astype(np.float64).reshape(-1, len(fit["mean"]))
+    x /= np.clip(np.linalg.norm(x, axis=1, keepdims=True), 1e-12, None)
+    comps = (x - fit["mean"]) @ fit["vt"].T
+    comps = np.clip(comps, fit["lo"], fit["hi"])
+    return (comps - fit["lo"]) / np.clip(fit["hi"] - fit["lo"], 1e-12, None)
 
 
 def counts(labels: list[str]) -> dict:
@@ -133,13 +151,45 @@ def vocab(labels: list[str]) -> list[str]:
     return list(counts(labels).keys())
 
 
+def build_overlay(fit: dict, latent: np.ndarray, domains, tasks, types) -> list[dict]:
+    """Project the models WE have fingerprinted (theta-encoder registry) into the
+    atlas space and label each by its nearest population neighbour. This is the
+    'named fork': the published atlas is deliberately anonymous, so the name layer
+    comes from latents we generate ourselves."""
+    if not REGISTRY.exists():
+        return []
+    reg = json.loads(REGISTRY.read_text())
+    out: list[dict] = []
+    lnorm = np.linalg.norm(latent, axis=1)
+    for name, ent in reg.items():
+        lp = ent.get("latent")
+        if not lp or not Path(lp).exists():
+            continue
+        q = np.load(lp).astype(np.float32).reshape(-1)
+        if q.shape[0] != latent.shape[1]:
+            print(f"overlay: {name} latent has {q.shape[0]} dims, skipping", file=sys.stderr)
+            continue
+        xy = project(fit, q[None, :])[0]
+        # cosine, matching thetakit.nearest() (our latents live in the SAME scale's space)
+        sim = (latent @ q) / np.clip(lnorm * float(np.linalg.norm(q)), 1e-12, None)
+        j = int(sim.argmax())
+        out.append({
+            "name": name,
+            "model": ent.get("model", ""),
+            "x": int(round(xy[0] * 4095.0)), "y": int(round(xy[1] * 4095.0)),
+            "nn_domain": domains[j], "nn_task": tasks[j], "nn_type": types[j],
+            "nn_cos": round(float(sim[j]), 4),
+        })
+    return out
+
+
 def build_map(scale: str, out: Path, max_points: int) -> None:
     latent, idx, domains, tasks, types = load(scale)
     n = latent.shape[0]
     print(f"loaded {n} rows from Theta-{scale}", file=sys.stderr)
 
     print("computing PCA(2)…", file=sys.stderr)
-    xy = pca2(latent)
+    xy, fit = pca2(latent)
     coords = np.round(xy * 4095.0).astype(np.int32)
 
     print("scoring nearest-neighbour agreement…", file=sys.stderr)
@@ -171,6 +221,9 @@ def build_map(scale: str, out: Path, max_points: int) -> None:
         for i in order
     ]
 
+    mine = build_overlay(fit, latent, domains, tasks, types)
+    print(f"overlaid {len(mine)} of our own models", file=sys.stderr)
+
     doc = {
         "version": 1,
         "generated_at": _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -193,6 +246,7 @@ def build_map(scale: str, out: Path, max_points: int) -> None:
             "nn_same_task_group": round(nn_same_task, 4),
         },
         "points": points,
+        "mine": mine,
     }
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(doc, separators=(",", ":")))
@@ -249,13 +303,13 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     m = sub.add_parser("map", help="build docs/data/theta-atlas.json")
-    m.add_argument("--scale", choices=SCALES, default="3B")
+    m.add_argument("--scale", choices=SCALES, default="200M")
     m.add_argument("--out", default=str(DEFAULT_OUT))
     m.add_argument("--max-points", type=int, default=0,
                    help="thin the map to N points (0 = keep all 50k)")
 
     nn = sub.add_parser("nearest", help="nearest neighbours of a latent vector")
-    nn.add_argument("--scale", choices=SCALES, default="3B")
+    nn.add_argument("--scale", choices=SCALES, default="200M")
     nn.add_argument("--idx", type=int, default=None, help="atlas row index")
     nn.add_argument("--latent", default=None, help="path to a .npy or .json 128-d vector")
     nn.add_argument("-k", type=int, default=20)

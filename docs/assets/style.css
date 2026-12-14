@@ -1449,6 +1449,23 @@ footer a:hover {
   max-width: 220px;
 }
 
+.atlas-mine-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 10px;
+  white-space: nowrap;
+}
+
+.atlas-mine-key .ring {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2.5px solid var(--accent-red);
+  background: var(--surface);
+  display: inline-block;
+}
+
 .plain-list {
   color: var(--fg-muted);
 }
