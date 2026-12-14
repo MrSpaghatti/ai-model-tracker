@@ -8,6 +8,7 @@
 | Gemma 4 E4B | 4.5B | 131,072 | FP16, FP8, 4-bit | 13 GB | 8 GB | 5 GB | Small GPU, multimodal chat | 4.5B active, vision + audio + video. Great for 8 GB GPUs. |
 | Phi-4 Mini | 3.8B | 131,072 | FP16, FP8, 4-bit | 11 GB | 7 GB | 4 GB | Tiny coding assistants, local apps | MIT license, 128K context, punches above its weight on coding. |
 | Llama 3.2 | 3B | 131,072 | FP16, FP8, 4-bit | 9 GB | 5 GB | 4 GB | Light chat, summarization | Solid small model with 128K context. Great for cheap VPS GPUs. |
+| Nanbeige 4.3 | 3B | 524,288 | FP16, FP8, 4-bit | 9 GB | 5 GB | 4 GB | Fast local agents, tool calling, small GPUs | 3B non-embedding (Looped Transformer), on-policy distilled from a 33B. Strong agentic/tool-calling for its size; 512K context. ~90 tok/s on the R9700. |
 | Mistral | 7B | 32,768 | FP16, FP8, 4-bit | 19 GB | 11 GB | 7 GB | General chat, instruction tuning | Reliable 7B baseline, 32K context, Apache 2.0. |
 | Llama 3.1 | 8B | 131,072 | FP16, FP8, 4-bit | 22 GB | 13 GB | 8 GB | Balanced general-purpose use | One of the strongest 8B-class models. 128K context. |
 | Qwen2.5 | 7B | 32,768 | FP16, FP8, 4-bit | 19 GB | 11 GB | 7 GB | Multilingual chat, high-quality output | Battle-tested 7B with excellent instruction following. |

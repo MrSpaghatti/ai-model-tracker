@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T06:20:39Z",
+  "generated_at": "2026-12-14T02:39:45Z",
   "window_days": 30,
   "changes": {
     "google/gemma-4-26b-a4b-it:free": {
@@ -11,7 +11,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemma-4-31b-it:free": {
@@ -22,7 +22,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/lyria-3-clip-preview": {
@@ -33,7 +33,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/lyria-3-pro-preview": {
@@ -44,7 +44,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "liquid/lfm-3-1.7b:free": {
@@ -55,7 +55,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-ember-1.1:free": {
@@ -65,7 +65,7 @@
       "to": 0.0,
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T18:20:45Z"
     },
@@ -77,7 +77,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "nvidia/nemotron-3-ultra-550b-a55b:free": {
@@ -88,7 +88,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-04T14:40:53Z"
     },
     "nvidia/nemotron-3.5-lightning:free": {
@@ -99,7 +99,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "nvidia/nemotron-3.5-super-vl:free": {
@@ -110,7 +110,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openrouter/free": {
@@ -121,19 +121,8 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "particle-ai/particle-1:free": {
-      "pct": null,
-      "pctCompletion": null,
-      "from": 0.0,
-      "to": 0.0,
-      "fromCompletion": 0.0,
-      "toCompletion": 0.0,
-      "spanDays": 26,
-      "compareDate": "2026-11-13",
-      "fromDate": "2026-11-13T06:20:45Z"
     },
     "recursive/flint-v1.1:free": {
       "pct": null,
@@ -142,7 +131,7 @@
       "to": 0.0,
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
@@ -153,7 +142,7 @@
       "to": 0.0,
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
-      "spanDays": 8,
+      "spanDays": 13,
       "compareDate": "2026-12-01",
       "fromDate": "2026-12-01T18:20:19Z"
     },
@@ -164,7 +153,7 @@
       "to": 0.0,
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
@@ -176,7 +165,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "scaledown/summarize": {
@@ -187,7 +176,7 @@
       "fromCompletion": 0.0,
       "toCompletion": 0.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5.3-flash:batch": {
@@ -198,8 +187,8 @@
       "fromCompletion": 0.18,
       "toCompletion": 0.068,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T06:20:20Z"
     },
     "upstage/solar-mini-4-5": {
       "pct": 0.0,
@@ -208,20 +197,31 @@
       "to": 0.01,
       "fromCompletion": 0.04,
       "toCompletion": 0.04,
-      "spanDays": 14,
+      "spanDays": 19,
       "compareDate": "2026-11-25",
       "fromDate": "2026-11-25T06:21:01Z"
     },
-    "~z-ai/glm-flash-latest": {
-      "pct": 19.104477611940286,
-      "pctCompletion": -5.542168674698803,
-      "from": 0.0335,
-      "to": 0.0399,
-      "fromCompletion": 0.083,
-      "toCompletion": 0.0784,
+    "nvidia/nemotron-3.5-lightning": {
+      "pct": -71.42857142857143,
+      "pctCompletion": -54.99999999999999,
+      "from": 0.07,
+      "to": 0.02,
+      "fromCompletion": 0.19999999999999998,
+      "toCompletion": 0.09,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T21:45:06Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "~z-ai/glm-flash-latest": {
+      "pct": -10.776942355889721,
+      "pctCompletion": 3.9540816326530512,
+      "from": 0.0399,
+      "to": 0.0356,
+      "fromCompletion": 0.0784,
+      "toCompletion": 0.08149999999999999,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T18:20:04Z"
     },
     "qwen/qwen3.7-flash": {
       "pct": 0.0,
@@ -231,7 +231,7 @@
       "fromCompletion": 0.13,
       "toCompletion": 0.13,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-28T01:49:42Z"
     },
     "qwen/qwen4-35b-a3b": {
@@ -241,20 +241,20 @@
       "to": 0.024,
       "fromCompletion": 0.36,
       "toCompletion": 0.144,
-      "spanDays": 5,
+      "spanDays": 10,
       "compareDate": "2026-12-04",
       "fromDate": "2026-12-04T18:20:21Z"
     },
     "deepseek/deepseek-v4.1-flash-1017:batch": {
-      "pct": 218.18181818181822,
-      "pctCompletion": -25.499999999999996,
-      "from": 0.011,
+      "pct": -29.99999999999999,
+      "pctCompletion": -0.6666666666666673,
+      "from": 0.049999999999999996,
       "to": 0.035,
-      "fromCompletion": 0.19999999999999998,
+      "fromCompletion": 0.15,
       "toCompletion": 0.149,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T04:56:22Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
     },
     "deepseek/deepseek-v4-flash-0731:batch": {
       "pct": 0.0,
@@ -264,74 +264,74 @@
       "fromCompletion": 0.144,
       "toCompletion": 0.144,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "deepseek/deepseek-v4.1-flash:batch": {
-      "pct": 354.5454545454545,
-      "pctCompletion": -24.999999999999996,
-      "from": 0.011,
+      "pct": -55.35714285714286,
+      "pctCompletion": -55.35714285714285,
+      "from": 0.112,
       "to": 0.049999999999999996,
-      "fromCompletion": 0.19999999999999998,
+      "fromCompletion": 0.33599999999999997,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T04:56:22Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "pct": 233.33333333333334,
-      "pctCompletion": -60.00000000000001,
-      "from": 0.006,
-      "to": 0.02,
-      "fromCompletion": 0.5,
-      "toCompletion": 0.19999999999999998,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T04:56:22Z"
+    "qwen/qwen4-35b-a3b:tee": {
+      "pct": -25.64102564102564,
+      "pctCompletion": -39.6551724137931,
+      "from": 0.039,
+      "to": 0.029,
+      "fromCompletion": 0.29,
+      "toCompletion": 0.175,
+      "spanDays": 6,
+      "compareDate": "2026-12-08",
+      "fromDate": "2026-12-08T06:20:36Z"
     },
-    "~deepseek/deepseek-flash-latest": {
-      "pct": 233.33333333333334,
-      "pctCompletion": -60.00000000000001,
-      "from": 0.006,
-      "to": 0.02,
-      "fromCompletion": 0.5,
-      "toCompletion": 0.19999999999999998,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "nvidia/nemotron-3.5-lightning": {
-      "pct": -14.285714285714295,
-      "pctCompletion": -19.999999999999993,
-      "from": 0.07,
+    "deepseek/deepseek-v4-flash-0731": {
+      "pct": 38.248847926267274,
+      "pctCompletion": -40.0,
+      "from": 0.0434,
       "to": 0.06,
-      "fromCompletion": 0.19999999999999998,
-      "toCompletion": 0.16,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "z-ai/glm-5.3-flash": {
-      "pct": 25.373134328358187,
-      "pctCompletion": 121.68674698795179,
-      "from": 0.0335,
-      "to": 0.041999999999999996,
-      "fromCompletion": 0.083,
-      "toCompletion": 0.184,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T04:56:22Z"
-    },
-    "deepseek/deepseek-v4-flash": {
-      "pct": -1.0989010989010999,
-      "pctCompletion": -1.0989010989010999,
-      "from": 0.091,
-      "to": 0.09,
-      "fromCompletion": 0.182,
+      "fromCompletion": 0.3,
       "toCompletion": 0.18,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "pct": -83.39999999999999,
+      "pctCompletion": -83.39999999999999,
+      "from": 0.3,
+      "to": 0.049800000000000004,
+      "fromCompletion": 1.2,
+      "toCompletion": 0.19920000000000002,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
+    },
+    "deepseek/deepseek-v4-flash": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.09,
+      "to": 0.09,
+      "fromCompletion": 0.18,
+      "toCompletion": 0.18,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-11T03:36:05Z"
+    },
+    "~deepseek/deepseek-flash-latest": {
+      "pct": -31.578947368421055,
+      "pctCompletion": -48.0,
+      "from": 0.038000000000000006,
+      "to": 0.026000000000000002,
+      "fromCompletion": 0.5,
+      "toCompletion": 0.26,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "openai/gpt-6-luna-pro:batch": {
       "pct": 0.0,
@@ -341,7 +341,7 @@
       "fromCompletion": 0.25,
       "toCompletion": 0.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-luna:batch": {
@@ -352,7 +352,7 @@
       "fromCompletion": 0.25,
       "toCompletion": 0.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-spark-1.2-contributor": {
@@ -363,7 +363,7 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-spark-1.3-contributor": {
@@ -374,19 +374,19 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
-    "thinkingmachines/inkling-2-mini": {
-      "pct": -40.0,
-      "pctCompletion": -40.0,
-      "from": 0.09999999999999999,
-      "to": 0.06,
-      "fromCompletion": 0.39999999999999997,
+    "z-ai/glm-5.3-flash": {
+      "pct": 85.46365914786968,
+      "pctCompletion": 206.1224489795918,
+      "from": 0.0399,
+      "to": 0.074,
+      "fromCompletion": 0.0784,
       "toCompletion": 0.24,
-      "spanDays": 18,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-21T06:20:59Z"
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T18:20:04Z"
     },
     "anthropic/claude-haiku-5.5:batch": {
       "pct": 0.0,
@@ -396,18 +396,7 @@
       "fromCompletion": 0.25,
       "toCompletion": 0.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "deepseek/deepseek-v4-flash-0731": {
-      "pct": 5.5299539170506895,
-      "pctCompletion": -9.999999999999991,
-      "from": 0.0434,
-      "to": 0.0458,
-      "fromCompletion": 0.3,
-      "toCompletion": 0.27,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~deepseek/deepseek-v4-flash-latest": {
@@ -418,7 +407,7 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.27,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta-llama/llama-4-scout": {
@@ -429,19 +418,8 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.3,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-07T13:26:01Z"
-    },
-    "qwen/qwen4-35b-a3b:tee": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.039,
-      "to": 0.039,
-      "fromCompletion": 0.29,
-      "toCompletion": 0.29,
-      "spanDays": 1,
-      "compareDate": "2026-12-08",
-      "fromDate": "2026-12-08T06:20:36Z"
     },
     "inclusionai/ling-3.0-flash": {
       "pct": 0.0,
@@ -451,7 +429,7 @@
       "fromCompletion": 0.063,
       "toCompletion": 0.063,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.5-flash-02-23": {
@@ -462,7 +440,7 @@
       "fromCompletion": 0.26,
       "toCompletion": 0.26,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "tencent/hy4-flash": {
@@ -472,9 +450,20 @@
       "to": 0.07,
       "fromCompletion": 0.175625,
       "toCompletion": 0.28099999999999997,
-      "spanDays": 23,
+      "spanDays": 28,
       "compareDate": "2026-11-16",
       "fromDate": "2026-11-16T18:20:56Z"
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "pct": -24.999999999999996,
+      "pctCompletion": -24.999999999999996,
+      "from": 0.09999999999999999,
+      "to": 0.075,
+      "fromCompletion": 0.39999999999999997,
+      "toCompletion": 0.3,
+      "spanDays": 23,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-21T06:20:59Z"
     },
     "xiaomi/mimo-v2.6-flash": {
       "pct": 0.0,
@@ -484,7 +473,7 @@
       "fromCompletion": 0.28,
       "toCompletion": 0.28,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-nemo": {
@@ -495,7 +484,7 @@
       "fromCompletion": 0.03,
       "toCompletion": 0.03,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "thinkingmachines/inkling-2-mini:tee": {
@@ -505,7 +494,7 @@
       "to": 0.0241,
       "fromCompletion": 0.09999999999999999,
       "toCompletion": 0.0965,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T06:20:36Z"
     },
@@ -517,7 +506,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4.1-nano": {
@@ -528,19 +517,8 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "qwen/qwen3.8-flash": {
-      "pct": -24.66666666666666,
-      "pctCompletion": -18.723404255319142,
-      "from": 0.15,
-      "to": 0.113,
-      "fromCompletion": 0.47,
-      "toCompletion": 0.382,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "particle-ai/particle-1": {
       "pct": 40.00000000000002,
@@ -550,7 +528,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5.3-flash:tee": {
@@ -560,7 +538,7 @@
       "to": 0.08,
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
@@ -571,20 +549,20 @@
       "to": 0.08,
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
-    "openai/gpt-5-nano:batch": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.024999999999999998,
-      "to": 0.024999999999999998,
-      "fromCompletion": 0.19999999999999998,
-      "toCompletion": 0.19999999999999998,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+    "google/gemma-4-26b-a4b-it:tee": {
+      "pct": -28.888888888888886,
+      "pctCompletion": -29.09090909090909,
+      "from": 0.045,
+      "to": 0.032,
+      "fromCompletion": 0.165,
+      "toCompletion": 0.117,
+      "spanDays": 6,
+      "compareDate": "2026-12-08",
+      "fromDate": "2026-12-08T06:20:36Z"
     },
     "openai/gpt-6-luna": {
       "pct": 0.0,
@@ -594,7 +572,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-luna-pro": {
@@ -605,7 +583,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~openai/gpt-luna-latest": {
@@ -616,7 +594,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/ministral-8b-2512:batch": {
@@ -626,20 +604,9 @@
       "to": 0.075,
       "fromCompletion": 0.075,
       "toCompletion": 0.075,
-      "spanDays": 13,
+      "spanDays": 18,
       "compareDate": "2026-11-26",
       "fromDate": "2026-11-26T06:20:07Z"
-    },
-    "deepseek/deepseek-v4.1-flash": {
-      "pct": 135.29411764705884,
-      "pctCompletion": -15.343915343915357,
-      "from": 0.051,
-      "to": 0.12,
-      "fromCompletion": 0.5670000000000001,
-      "toCompletion": 0.48,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-ember": {
       "pct": 0.0,
@@ -648,20 +615,20 @@
       "to": 0.09999999999999999,
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T00:20:04Z"
     },
     "nvidia/nemotron-3.5-super-vl": {
       "pct": 0.0,
-      "pctCompletion": -6.000000000000005,
+      "pctCompletion": 0.0,
       "from": 0.15,
       "to": 0.15,
-      "fromCompletion": 0.5,
+      "fromCompletion": 0.47,
       "toCompletion": 0.47,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
     "anthropic/claude-haiku-5.5": {
       "pct": 0.0,
@@ -671,7 +638,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~anthropic/claude-haiku-latest": {
@@ -682,19 +649,19 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
-    "thinkingmachines/inkling-2-small": {
-      "pct": -50.0,
-      "pctCompletion": -50.0,
-      "from": 0.3,
+    "qwen/qwen3.8-flash": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.15,
       "to": 0.15,
-      "fromCompletion": 1.0,
-      "toCompletion": 0.5,
-      "spanDays": 26,
-      "compareDate": "2026-11-13",
-      "fromDate": "2026-11-13T06:20:45Z"
+      "fromCompletion": 0.47,
+      "toCompletion": 0.47,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.8-omni-flash": {
       "pct": 0.0,
@@ -704,7 +671,7 @@
       "fromCompletion": 0.47,
       "toCompletion": 0.47,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-luna-pro:batch": {
@@ -715,7 +682,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-luna:batch": {
@@ -726,7 +693,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "minimax/minimax-m3.1-flash": {
@@ -737,19 +704,8 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
-    },
-    "google/gemma-4-26b-a4b-it:tee": {
-      "pct": -3.7777777777777786,
-      "pctCompletion": -3.63636363636364,
-      "from": 0.045,
-      "to": 0.0433,
-      "fromCompletion": 0.165,
-      "toCompletion": 0.159,
-      "spanDays": 1,
-      "compareDate": "2026-12-08",
-      "fromDate": "2026-12-08T06:20:36Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T18:20:02Z"
     },
     "thedrummer/unslopnemo-12b": {
       "pct": 0.0,
@@ -759,7 +715,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "prism-ml/ternary-bonsai-2-9b": {
@@ -770,19 +726,19 @@
       "fromCompletion": 0.13,
       "toCompletion": 0.13,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.5-9b": {
-      "pct": -50.0,
-      "pctCompletion": -50.0,
-      "from": 0.16999999999999998,
+      "pct": -35.6060606060606,
+      "pctCompletion": -35.8974358974359,
+      "from": 0.13199999999999998,
       "to": 0.08499999999999999,
-      "fromCompletion": 0.25,
+      "fromCompletion": 0.195,
       "toCompletion": 0.125,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T18:20:02Z"
     },
     "deepseek/deepseek-v4-flash-vision-exp": {
       "pct": -51.0,
@@ -792,7 +748,7 @@
       "fromCompletion": 1.32,
       "toCompletion": 0.6468,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.1-flash-lite:batch": {
@@ -803,7 +759,7 @@
       "fromCompletion": 0.75,
       "toCompletion": 0.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "upstage/solar-pro-4-contributor": {
@@ -813,7 +769,7 @@
       "to": 0.09,
       "fromCompletion": 0.36,
       "toCompletion": 0.36,
-      "spanDays": 14,
+      "spanDays": 19,
       "compareDate": "2026-11-25",
       "fromDate": "2026-11-25T06:21:01Z"
     },
@@ -825,7 +781,7 @@
       "fromCompletion": 0.7999999999999999,
       "toCompletion": 0.7999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta-llama/llama-3.1-8b-instruct": {
@@ -836,7 +792,7 @@
       "fromCompletion": 0.04,
       "toCompletion": 0.08,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-08T18:28:48Z"
     },
     "amazon/nova-lite-v1": {
@@ -847,8 +803,19 @@
       "fromCompletion": 0.24,
       "toCompletion": 0.24,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "pct": -24.999999999999993,
+      "pctCompletion": -32.5,
+      "from": 0.09,
+      "to": 0.0675,
+      "fromCompletion": 0.3,
+      "toCompletion": 0.20249999999999999,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "openai/gpt-oss-20b:batch": {
       "pct": 0.0,
@@ -858,7 +825,7 @@
       "fromCompletion": 0.112,
       "toCompletion": 0.112,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen-plus": {
@@ -869,7 +836,7 @@
       "fromCompletion": 0.78,
       "toCompletion": 0.78,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "liquid/lfm-3-1.7b": {
@@ -880,7 +847,7 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.7-plus": {
@@ -891,7 +858,7 @@
       "fromCompletion": 1.28,
       "toCompletion": 0.8808,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-11T15:40:08Z"
     },
     "openai/gpt-5-nano": {
@@ -902,7 +869,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemma-3-4b-it": {
@@ -913,7 +880,7 @@
       "fromCompletion": 0.09999999999999999,
       "toCompletion": 0.09999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-07T13:26:01Z"
     },
     "mistralai/ministral-8b-2512": {
@@ -924,7 +891,7 @@
       "fromCompletion": 0.15,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "nvidia/nemotron-3-nano-30b-a3b": {
@@ -935,7 +902,7 @@
       "fromCompletion": 0.24,
       "toCompletion": 0.24,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "inclusionai/ling-3.1-flash": {
@@ -946,7 +913,7 @@
       "fromCompletion": 0.135,
       "toCompletion": 0.8999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3-coder-flash": {
@@ -957,8 +924,19 @@
       "fromCompletion": 0.975,
       "toCompletion": 0.975,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
+    },
+    "reflection/beam-1.0-501b-a23b": {
+      "pct": -16.666666666666664,
+      "pctCompletion": 0.0,
+      "from": 0.3,
+      "to": 0.25,
+      "fromCompletion": 1.0,
+      "toCompletion": 1.0,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-oss-20b": {
       "pct": 0.0,
@@ -968,10 +946,10 @@
       "fromCompletion": 0.13,
       "toCompletion": 0.13,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-08-01T13:02:55Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
-    "reflection/beam-1.0-501b-a23b": {
+    "thinkingmachines/inkling-2-small": {
       "pct": 0.0,
       "pctCompletion": 0.0,
       "from": 0.3,
@@ -979,8 +957,8 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "xiaomi/mimo-v2.6-pro": {
       "pct": 0.0,
@@ -990,7 +968,7 @@
       "fromCompletion": 0.87,
       "toCompletion": 0.87,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-oss-120b:batch": {
@@ -1001,7 +979,7 @@
       "fromCompletion": 0.136,
       "toCompletion": 0.136,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.6-flash": {
@@ -1012,7 +990,7 @@
       "fromCompletion": 1.125,
       "toCompletion": 1.125,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-21T03:54:05Z"
     },
     "openai/gpt-5.6-luna": {
@@ -1023,7 +1001,7 @@
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-luna-pro": {
@@ -1034,7 +1012,7 @@
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.5-flash-lite:batch": {
@@ -1045,7 +1023,7 @@
       "fromCompletion": 1.25,
       "toCompletion": 1.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "amazon/nova-micro-v1": {
@@ -1056,19 +1034,8 @@
       "fromCompletion": 0.14,
       "toCompletion": 0.14,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "google/gemma-4-26b-a4b-it": {
-      "pct": 33.33333333333332,
-      "pctCompletion": 20.00000000000002,
-      "from": 0.0675,
-      "to": 0.09,
-      "fromCompletion": 0.22499999999999998,
-      "toCompletion": 0.27,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "baidu/ernie-5.5-flash-preview": {
       "pct": 0.0,
@@ -1077,20 +1044,20 @@
       "to": 0.28,
       "fromCompletion": 1.13,
       "toCompletion": 1.13,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T22:11:07Z"
     },
     "z-ai/glm-5.3": {
-      "pct": -0.28612303290415697,
-      "pctCompletion": 0.0,
-      "from": 0.0699,
+      "pct": -17.02380952380952,
+      "pctCompletion": -61.11111111111111,
+      "from": 0.08399999999999999,
       "to": 0.0697,
-      "fromCompletion": 1.4,
+      "fromCompletion": 3.5999999999999996,
       "toCompletion": 1.4,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "inference-net/schematron-v2-turbo": {
       "pct": 0.0,
@@ -1100,7 +1067,7 @@
       "fromCompletion": 0.15,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-small-2603:batch": {
@@ -1110,7 +1077,7 @@
       "to": 0.075,
       "fromCompletion": 0.3,
       "toCompletion": 0.3,
-      "spanDays": 13,
+      "spanDays": 18,
       "compareDate": "2026-11-26",
       "fromDate": "2026-11-26T06:20:07Z"
     },
@@ -1122,8 +1089,19 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "pct": 689.4736842105262,
+      "pctCompletion": 140.0,
+      "from": 0.038000000000000006,
+      "to": 0.3,
+      "fromCompletion": 0.5,
+      "toCompletion": 1.2,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T18:20:02Z"
     },
     "deepseek/deepseek-v4.1-flash-1017:tee": {
       "pct": 0.0,
@@ -1132,7 +1110,7 @@
       "to": 0.3,
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
@@ -1144,7 +1122,7 @@
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-01T02:52:54Z"
     },
     "xiaomi/mimo-v2.6-flash-mopd": {
@@ -1154,7 +1132,7 @@
       "to": 0.5,
       "fromCompletion": 0.42,
       "toCompletion": 1.0,
-      "spanDays": 14,
+      "spanDays": 19,
       "compareDate": "2026-11-25",
       "fromDate": "2026-11-25T06:21:01Z"
     },
@@ -1165,20 +1143,20 @@
       "to": 0.3,
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T06:20:17Z"
     },
     "z-ai/glm-5.3:batch": {
-      "pct": -10.828025477706998,
-      "pctCompletion": -1.730920535011786,
-      "from": 0.314,
+      "pct": -37.777777777777764,
+      "pctCompletion": -37.55,
+      "from": 0.44999999999999996,
       "to": 0.28,
-      "fromCompletion": 1.271,
+      "fromCompletion": 2.0,
       "toCompletion": 1.249,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
     },
     "cohere/command-r7b-12-2024": {
       "pct": 0.0,
@@ -1188,7 +1166,7 @@
       "fromCompletion": 0.15,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemma-3-12b-it": {
@@ -1199,7 +1177,7 @@
       "fromCompletion": 0.15,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-07T13:26:01Z"
     },
     "mistralai/ministral-3b-2512": {
@@ -1210,7 +1188,7 @@
       "fromCompletion": 0.09999999999999999,
       "toCompletion": 0.09999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "mistralai/ministral-14b-2512": {
@@ -1221,7 +1199,7 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3-30b-a3b-instruct-2507": {
@@ -1232,7 +1210,7 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.3,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5.3-flashx": {
@@ -1243,7 +1221,7 @@
       "fromCompletion": 1.25,
       "toCompletion": 1.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5.3-flashx-legal": {
@@ -1254,7 +1232,18 @@
       "fromCompletion": 1.25,
       "toCompletion": 1.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "tencent/hy4": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.417,
+      "to": 0.417,
+      "fromCompletion": 1.2505,
+      "toCompletion": 1.2505,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "ibm-granite/granite-4.2-8b": {
@@ -1265,8 +1254,8 @@
       "fromCompletion": 0.25,
       "toCompletion": 0.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T18:20:02Z"
     },
     "google/gemini-3-flash-preview:batch": {
       "pct": 0.0,
@@ -1276,7 +1265,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.1-flash-lite": {
@@ -1287,7 +1276,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-08T02:16:04Z"
     },
     "google/gemini-3.1-flash-lite-preview": {
@@ -1298,7 +1287,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "nvidia/nemotron-3-super-120b-a12b": {
@@ -1309,7 +1298,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.4-nano:batch": {
@@ -1320,7 +1309,7 @@
       "fromCompletion": 0.625,
       "toCompletion": 0.625,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.5-plus-02-15": {
@@ -1331,7 +1320,7 @@
       "fromCompletion": 1.56,
       "toCompletion": 1.56,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "inclusionai/ling-3.0-flash-vl": {
@@ -1342,7 +1331,7 @@
       "fromCompletion": 0.18,
       "toCompletion": 0.18,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemma-3-27b-it": {
@@ -1353,8 +1342,8 @@
       "fromCompletion": 0.35,
       "toCompletion": 0.16,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-11T18:20:18Z"
     },
     "x-ai/grok-4.20": {
       "pct": 0.0,
@@ -1364,7 +1353,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "x-ai/grok-4.20-multi-agent": {
@@ -1375,7 +1364,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-16T02:57:31Z"
     },
     "bytedance-seed/seed-2.0-mini": {
@@ -1386,7 +1375,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4.1-mini": {
@@ -1397,30 +1386,30 @@
       "fromCompletion": 1.5999999999999999,
       "toCompletion": 1.5999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
-    "qwen/qwen3.8-27b": {
-      "pct": -60.0,
-      "pctCompletion": 4.533333333333331,
-      "from": 0.15,
-      "to": 0.06,
-      "fromCompletion": 1.875,
-      "toCompletion": 1.96,
+    "~deepseek/deepseek-pro-latest": {
+      "pct": 449.6696696696696,
+      "pctCompletion": -79.408,
+      "from": 0.0999,
+      "to": 0.5491199999999999,
+      "fromCompletion": 8.0,
+      "toCompletion": 1.6473600000000002,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-small-3.2-24b-instruct": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.075,
+      "pct": -24.999999999999996,
+      "pctCompletion": -33.333333333333336,
+      "from": 0.09999999999999999,
       "to": 0.075,
-      "fromCompletion": 0.19999999999999998,
+      "fromCompletion": 0.3,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-09T12:20:04Z"
     },
     "qwen/qwen3.5-plus-20260420": {
       "pct": 0.0,
@@ -1430,7 +1419,7 @@
       "fromCompletion": 1.7999999999999998,
       "toCompletion": 1.7999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-21T03:54:05Z"
     },
     "minimax/minimax-m3:batch": {
@@ -1441,7 +1430,7 @@
       "fromCompletion": 0.88,
       "toCompletion": 0.88,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.6-flash:batch": {
@@ -1452,7 +1441,7 @@
       "fromCompletion": 1.875,
       "toCompletion": 1.875,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.7-flash:batch": {
@@ -1463,7 +1452,7 @@
       "fromCompletion": 1.875,
       "toCompletion": 1.875,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.8-flash:batch": {
@@ -1474,7 +1463,7 @@
       "fromCompletion": 1.875,
       "toCompletion": 1.875,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "inference-net/schematron-v2-small": {
@@ -1485,7 +1474,7 @@
       "fromCompletion": 0.22999999999999998,
       "toCompletion": 0.22999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "prism-ml/ternary-bonsai-2-27b": {
@@ -1496,7 +1485,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta-llama/llama-guard-4-12b": {
@@ -1507,7 +1496,7 @@
       "fromCompletion": 0.18,
       "toCompletion": 0.18,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3.6-plus": {
@@ -1518,19 +1507,19 @@
       "fromCompletion": 1.95,
       "toCompletion": 1.95,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "deepseek/deepseek-v4-pro": {
-      "pct": 326.2452107279693,
-      "pctCompletion": 260.8477011494253,
-      "from": 0.20879999999999999,
+      "pct": -1.1111111111111123,
+      "pctCompletion": 0.45999999999999375,
+      "from": 0.8999999999999999,
       "to": 0.8899999999999999,
-      "fromCompletion": 0.41759999999999997,
+      "fromCompletion": 1.5,
       "toCompletion": 1.5069,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "google/gemma-4-31b-it": {
       "pct": 0.0,
@@ -1540,7 +1529,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "bytedance/ui-tars-1.5-7b": {
@@ -1551,7 +1540,7 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "mistralai/codestral-2508:batch": {
@@ -1561,9 +1550,20 @@
       "to": 0.15,
       "fromCompletion": 0.44999999999999996,
       "toCompletion": 0.44999999999999996,
-      "spanDays": 13,
+      "spanDays": 18,
       "compareDate": "2026-11-26",
       "fromDate": "2026-11-26T06:20:07Z"
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "pct": 395.49549549549556,
+      "pctCompletion": -54.95495495495495,
+      "from": 0.111,
+      "to": 0.55,
+      "fromCompletion": 4.4399999999999995,
+      "toCompletion": 2.0,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3-235b-a22b-2507": {
       "pct": -35.71428571428572,
@@ -1573,19 +1573,19 @@
       "fromCompletion": 0.7999999999999999,
       "toCompletion": 0.55,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
-    "tencent/hy3": {
-      "pct": 59.999999999999964,
-      "pctCompletion": 59.999999999999964,
-      "from": 0.0825,
-      "to": 0.13199999999999998,
-      "fromCompletion": 0.33,
-      "toCompletion": 0.5279999999999999,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
+    "amazon/ergo-1.0:tee": {
+      "pct": -16.66666666666666,
+      "pctCompletion": -16.666666666666675,
+      "from": 0.765,
+      "to": 0.6375000000000001,
+      "fromCompletion": 2.3850000000000002,
+      "toCompletion": 1.9875,
+      "spanDays": 6,
+      "compareDate": "2026-12-08",
+      "fromDate": "2026-12-08T18:20:45Z"
     },
     "thinkingmachines/inkling-small:batch": {
       "pct": 0.0,
@@ -1595,7 +1595,7 @@
       "fromCompletion": 0.96,
       "toCompletion": 0.96,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta-llama/llama-4-maverick": {
@@ -1606,7 +1606,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-large-4-0": {
@@ -1617,7 +1617,7 @@
       "fromCompletion": 2.0999999999999996,
       "toCompletion": 2.0999999999999996,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.5-flash-lite": {
@@ -1628,7 +1628,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-22T01:54:12Z"
     },
     "qwen/qwen3-32b": {
@@ -1639,19 +1639,8 @@
       "fromCompletion": 0.28,
       "toCompletion": 0.28,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-09T02:09:03Z"
-    },
-    "openai/gpt-5-mini:batch": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.125,
-      "to": 0.125,
-      "fromCompletion": 1.0,
-      "toCompletion": 1.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-terra-pro:batch": {
       "pct": 0.0,
@@ -1661,7 +1650,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-terra:batch": {
@@ -1672,7 +1661,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-small-2603": {
@@ -1683,7 +1672,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3-coder-30b-a3b-instruct": {
@@ -1694,7 +1683,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3-vl-30b-a3b-instruct": {
@@ -1705,7 +1694,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-08-04T13:52:18Z"
     },
     "meta-llama/llama-3.2-3b-instruct": {
@@ -1716,8 +1705,19 @@
       "fromCompletion": 0.33,
       "toCompletion": 0.33,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-08T04:56:22Z"
+    },
+    "z-ai/glm-5.2": {
+      "pct": 8757.142857142857,
+      "pctCompletion": -64.41176470588236,
+      "from": 0.007,
+      "to": 0.62,
+      "fromCompletion": 6.8,
+      "toCompletion": 2.42,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T22:11:07Z"
     },
     "openai/gpt-4o-mini:batch": {
       "pct": 0.0,
@@ -1727,7 +1727,7 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.3,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemma-4-31b-it:tee": {
@@ -1737,7 +1737,7 @@
       "to": 0.096,
       "fromCompletion": 0.296,
       "toCompletion": 0.296,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T18:20:45Z"
     },
@@ -1749,19 +1749,8 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "amazon/ergo-1.0:tee": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.765,
-      "to": 0.765,
-      "fromCompletion": 2.3850000000000002,
-      "toCompletion": 2.3850000000000002,
-      "spanDays": 1,
-      "compareDate": "2026-12-08",
-      "fromDate": "2026-12-08T18:20:45Z"
     },
     "amazon/nova-2-lite-v1": {
       "pct": 10.000000000000009,
@@ -1771,7 +1760,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "thinkingmachines/inkling-small": {
@@ -1782,30 +1771,8 @@
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "tencent/hy4": {
-      "pct": 100.0,
-      "pctCompletion": 100.0,
-      "from": 0.417,
-      "to": 0.834,
-      "fromCompletion": 1.2505,
-      "toCompletion": 2.501,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "tencent/hy4-preview": {
-      "pct": 11.111111111111116,
-      "pctCompletion": 11.1111111111111,
-      "from": 0.7505999999999999,
-      "to": 0.834,
-      "fromCompletion": 2.2509,
-      "toCompletion": 2.501,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
     },
     "google/gemini-3-flash-preview": {
       "pct": 0.0,
@@ -1815,19 +1782,30 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
+    "qwen/qwen3.8-27b": {
+      "pct": 199.99999999999994,
+      "pctCompletion": 60.0,
+      "from": 0.15,
+      "to": 0.44999999999999996,
+      "fromCompletion": 1.875,
+      "toCompletion": 3.0,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
+    },
     "openai/gpt-oss-120b": {
-      "pct": 650.0,
-      "pctCompletion": 718.1818181818182,
-      "from": 0.012,
+      "pct": -40.0,
+      "pctCompletion": -40.0,
+      "from": 0.15,
       "to": 0.09,
-      "fromCompletion": 0.044,
+      "fromCompletion": 0.6,
       "toCompletion": 0.36,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:35:30Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-09T00:20:04Z"
     },
     "qwen/qwen3-coder-next": {
       "pct": 0.0,
@@ -1837,7 +1815,7 @@
       "fromCompletion": 0.7999999999999999,
       "toCompletion": 0.7999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-29T13:50:22Z"
     },
     "z-ai/glm-4.7-flash": {
@@ -1848,7 +1826,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "stepfun/step-5": {
@@ -1858,7 +1836,7 @@
       "to": 1.0,
       "fromCompletion": 2.7,
       "toCompletion": 2.7,
-      "spanDays": 9,
+      "spanDays": 14,
       "compareDate": "2026-11-30",
       "fromDate": "2026-11-30T18:20:19Z"
     },
@@ -1870,7 +1848,7 @@
       "fromCompletion": 1.25,
       "toCompletion": 1.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "inclusionai/lingsante-3.1-air-vl": {
@@ -1880,7 +1858,7 @@
       "to": 0.12,
       "fromCompletion": 0.18,
       "toCompletion": 0.36,
-      "spanDays": 13,
+      "spanDays": 18,
       "compareDate": "2026-11-26",
       "fromDate": "2026-11-26T18:20:24Z"
     },
@@ -1892,7 +1870,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "mistralai/mistral-large-2512:batch": {
@@ -1902,7 +1880,7 @@
       "to": 0.25,
       "fromCompletion": 0.75,
       "toCompletion": 0.75,
-      "spanDays": 13,
+      "spanDays": 18,
       "compareDate": "2026-11-26",
       "fromDate": "2026-11-26T06:20:07Z"
     },
@@ -1914,18 +1892,7 @@
       "fromCompletion": 0.75,
       "toCompletion": 0.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "qwen/qwen3.6-35b-a3b": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.09999999999999999,
-      "to": 0.09999999999999999,
-      "fromCompletion": 0.8999999999999999,
-      "toCompletion": 0.8999999999999999,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "amazon/ergo-1.0": {
@@ -1935,7 +1902,7 @@
       "to": 1.0,
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
-      "spanDays": 8,
+      "spanDays": 13,
       "compareDate": "2026-12-01",
       "fromDate": "2026-12-01T18:20:19Z"
     },
@@ -1946,9 +1913,20 @@
       "to": 0.19999999999999998,
       "fromCompletion": 0.7999999999999999,
       "toCompletion": 0.7999999999999999,
-      "spanDays": 28,
-      "compareDate": "2026-11-11",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-11T03:36:05Z"
+    },
+    "qwen/qwen3.6-35b-a3b": {
+      "pct": 20.000000000000007,
+      "pctCompletion": 0.0,
+      "from": 0.09999999999999999,
+      "to": 0.12,
+      "fromCompletion": 0.8999999999999999,
+      "toCompletion": 0.8999999999999999,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
     },
     "minimax/minimax-m4": {
       "pct": 0.0,
@@ -1957,7 +1935,7 @@
       "to": 0.7999999999999999,
       "fromCompletion": 3.1,
       "toCompletion": 3.1,
-      "spanDays": 6,
+      "spanDays": 11,
       "compareDate": "2026-12-03",
       "fromDate": "2026-12-03T18:20:19Z"
     },
@@ -1969,7 +1947,7 @@
       "fromCompletion": 0.08,
       "toCompletion": 0.08,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-oss-safeguard-20b": {
@@ -1980,8 +1958,19 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.36,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
+    },
+    "qwen/qwen3-vl-235b-a22b-instruct": {
+      "pct": -4.761904761904766,
+      "pctCompletion": -53.68421052631579,
+      "from": 0.21,
+      "to": 0.19999999999999998,
+      "fromCompletion": 1.9,
+      "toCompletion": 0.88,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-07-15T13:18:47Z"
     },
     "deepseek/deepseek-v3.2-exp": {
       "pct": 0.0,
@@ -1991,7 +1980,7 @@
       "fromCompletion": 0.41,
       "toCompletion": 0.41,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "deepseek/deepseek-v3.2": {
@@ -2002,7 +1991,7 @@
       "fromCompletion": 0.38,
       "toCompletion": 0.42,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.6-flash": {
@@ -2013,7 +2002,7 @@
       "fromCompletion": 3.75,
       "toCompletion": 3.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.7-flash": {
@@ -2024,7 +2013,7 @@
       "fromCompletion": 3.75,
       "toCompletion": 3.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-4-hydrogen:batch": {
@@ -2034,8 +2023,8 @@
       "to": 0.75,
       "fromCompletion": 3.75,
       "toCompletion": 3.75,
-      "spanDays": 26,
-      "compareDate": "2026-11-13",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-13T06:20:45Z"
     },
     "qwen/qwen3.5-35b-a3b": {
@@ -2046,7 +2035,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-29T13:50:22Z"
     },
     "qwen/qwen3.7-plus:batch": {
@@ -2057,30 +2046,19 @@
       "fromCompletion": 0.9199999999999999,
       "toCompletion": 0.9199999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
-    "deepseek/deepseek-v4-pro-0813": {
-      "pct": 166.30630630630634,
-      "pctCompletion": -0.9009009009008818,
-      "from": 0.111,
-      "to": 0.29560000000000003,
-      "fromCompletion": 4.4399999999999995,
-      "toCompletion": 4.4,
+    "qwen/qwen3-next-80b-a3b-instruct": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.09,
+      "to": 0.09,
+      "fromCompletion": 1.1,
+      "toCompletion": 1.1,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "~deepseek/deepseek-pro-latest": {
-      "pct": 195.89589589589593,
-      "pctCompletion": -44.99999999999999,
-      "from": 0.0999,
-      "to": 0.29560000000000003,
-      "fromCompletion": 8.0,
-      "toCompletion": 4.4,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-08-04T01:47:54Z"
     },
     "rekaai/reka-flash-3": {
       "pct": 0.0,
@@ -2090,7 +2068,7 @@
       "fromCompletion": 0.19999999999999998,
       "toCompletion": 0.19999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "inclusionai/ling-3.2-flash": {
@@ -2100,20 +2078,9 @@
       "to": 0.3,
       "fromCompletion": 0.8999999999999999,
       "toCompletion": 0.8999999999999999,
-      "spanDays": 12,
+      "spanDays": 17,
       "compareDate": "2026-11-27",
       "fromDate": "2026-11-27T18:20:50Z"
-    },
-    "qwen/qwen3-next-80b-a3b-instruct": {
-      "pct": 11.111111111111107,
-      "pctCompletion": 0.0,
-      "from": 0.09,
-      "to": 0.09999999999999999,
-      "fromCompletion": 1.1,
-      "toCompletion": 1.1,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-08-04T01:47:54Z"
     },
     "mistralai/codestral-2508": {
       "pct": 0.0,
@@ -2123,7 +2090,7 @@
       "fromCompletion": 0.8999999999999999,
       "toCompletion": 0.8999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-3.8-flash": {
@@ -2134,7 +2101,7 @@
       "fromCompletion": 4.125,
       "toCompletion": 4.125,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-4.1:batch": {
@@ -2145,30 +2112,8 @@
       "fromCompletion": 4.0,
       "toCompletion": 4.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "thinkingmachines/inkling": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 1.0,
-      "to": 1.0,
-      "fromCompletion": 4.05,
-      "toCompletion": 4.05,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-07-18T01:46:59Z"
-    },
-    "qwen/qwen3.8-27b:tee": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.034,
-      "to": 0.034,
-      "fromCompletion": 1.25,
-      "toCompletion": 1.25,
-      "spanDays": 1,
-      "compareDate": "2026-12-08",
-      "fromDate": "2026-12-08T18:20:45Z"
     },
     "baidu/ernie-light-dt-1.0-intl": {
       "pct": 0.0,
@@ -2177,8 +2122,8 @@
       "to": 1.13,
       "fromCompletion": 3.9400000000000004,
       "toCompletion": 3.9400000000000004,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T22:11:07Z"
     },
     "qwen/qwen3-coder": {
@@ -2189,7 +2134,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-24T13:21:26Z"
     },
     "~z-ai/glm-latest": {
@@ -2200,8 +2145,19 @@
       "fromCompletion": 1.4,
       "toCompletion": 4.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "qwen/qwen3.8-27b:tee": {
+      "pct": 76.4705882352941,
+      "pctCompletion": 0.0,
+      "from": 0.034,
+      "to": 0.06,
+      "fromCompletion": 1.25,
+      "toCompletion": 1.25,
+      "spanDays": 6,
+      "compareDate": "2026-12-08",
+      "fromDate": "2026-12-08T18:20:45Z"
     },
     "google/gemini-3.5-flash:batch": {
       "pct": 0.0,
@@ -2211,7 +2167,7 @@
       "fromCompletion": 4.5,
       "toCompletion": 4.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-spark-1.1": {
@@ -2222,7 +2178,7 @@
       "fromCompletion": 4.25,
       "toCompletion": 4.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-17T01:57:08Z"
     },
     "meta/muse-spark-1.2": {
@@ -2233,7 +2189,7 @@
       "fromCompletion": 4.25,
       "toCompletion": 4.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-08-06T01:50:09Z"
     },
     "meta/muse-spark-1.3": {
@@ -2244,7 +2200,7 @@
       "fromCompletion": 4.25,
       "toCompletion": 4.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-spark-open": {
@@ -2255,7 +2211,7 @@
       "fromCompletion": 4.25,
       "toCompletion": 4.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "stepfun/step-3.7-flash": {
@@ -2266,7 +2222,7 @@
       "fromCompletion": 1.15,
       "toCompletion": 1.15,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-29T02:33:24Z"
     },
     "morph/morph-v3-large:batch": {
@@ -2277,7 +2233,7 @@
       "fromCompletion": 0.95,
       "toCompletion": 0.95,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-08T04:56:22Z"
     },
     "z-ai/glm-5.4": {
@@ -2287,20 +2243,9 @@
       "to": 1.4,
       "fromCompletion": 4.4,
       "toCompletion": 4.4,
-      "spanDays": 7,
+      "spanDays": 12,
       "compareDate": "2026-12-02",
       "fromDate": "2026-12-02T06:20:19Z"
-    },
-    "z-ai/glm-5.2": {
-      "pct": 16.666666666666664,
-      "pctCompletion": -14.705882352941163,
-      "from": 0.006,
-      "to": 0.007,
-      "fromCompletion": 6.8,
-      "toCompletion": 5.800000000000001,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5-mini": {
       "pct": 0.0,
@@ -2310,7 +2255,7 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.1-codex-mini": {
@@ -2321,7 +2266,7 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "moonshotai/kimi-k3.1-pro:batch": {
@@ -2331,8 +2276,8 @@
       "to": 0.372,
       "fromCompletion": 6.0,
       "toCompletion": 5.582999999999999,
-      "spanDays": 27,
-      "compareDate": "2026-11-12",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-12T06:20:20Z"
     },
     "qwen/qwen4-max": {
@@ -2342,7 +2287,7 @@
       "to": 1.4249999999999998,
       "fromCompletion": 4.5,
       "toCompletion": 4.2749999999999995,
-      "spanDays": 23,
+      "spanDays": 28,
       "compareDate": "2026-11-16",
       "fromDate": "2026-11-16T06:20:37Z"
     },
@@ -2354,7 +2299,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-sol:batch": {
@@ -2365,7 +2310,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-sol-pro:batch": {
@@ -2376,7 +2321,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-sol:batch": {
@@ -2387,7 +2332,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-terra": {
@@ -2398,7 +2343,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-terra-pro": {
@@ -2409,7 +2354,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.2-sol-pro:batch": {
@@ -2419,7 +2364,7 @@
       "to": 1.0,
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
-      "spanDays": 21,
+      "spanDays": 26,
       "compareDate": "2026-11-18",
       "fromDate": "2026-11-18T06:20:06Z"
     },
@@ -2430,7 +2375,7 @@
       "to": 1.0,
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
-      "spanDays": 21,
+      "spanDays": 26,
       "compareDate": "2026-11-18",
       "fromDate": "2026-11-18T06:20:06Z"
     },
@@ -2442,7 +2387,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "inclusionai/ling-3.2-air": {
@@ -2452,7 +2397,7 @@
       "to": 0.5,
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
-      "spanDays": 9,
+      "spanDays": 14,
       "compareDate": "2026-11-30",
       "fromDate": "2026-11-30T18:20:19Z"
     },
@@ -2463,9 +2408,20 @@
       "to": 0.3,
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
-      "spanDays": 28,
-      "compareDate": "2026-11-11",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-11T03:36:05Z"
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "pct": -50.0,
+      "pctCompletion": -50.0,
+      "from": 0.6,
+      "to": 0.3,
+      "fromCompletion": 2.4,
+      "toCompletion": 1.2,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
     },
     "cohere/command-r-08-2024": {
       "pct": 0.0,
@@ -2475,7 +2431,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "liquid/lfm-2.5-24b-a2b": {
@@ -2486,7 +2442,7 @@
       "fromCompletion": 0.7,
       "toCompletion": 0.7,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-4o-mini": {
@@ -2497,7 +2453,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4o-mini-2024-07-18": {
@@ -2508,7 +2464,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3.7-max": {
@@ -2519,8 +2475,19 @@
       "fromCompletion": 4.425,
       "toCompletion": 4.425,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-29T13:50:22Z"
+    },
+    "thinkingmachines/inkling": {
+      "pct": 19.999999999999996,
+      "pctCompletion": 23.456790123456795,
+      "from": 1.0,
+      "to": 1.2,
+      "fromCompletion": 4.05,
+      "toCompletion": 5.0,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-07-18T01:46:59Z"
     },
     "anthropic/claude-sonnet-5.5:batch": {
       "pct": 0.0,
@@ -2530,7 +2497,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-sonnet-5:batch": {
@@ -2541,19 +2508,19 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "ricursiveai/ripple-65b-preview": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.19999999999999998,
+      "pct": 100.0,
+      "pctCompletion": 100.0,
+      "from": 0.09999999999999999,
       "to": 0.19999999999999998,
-      "fromCompletion": 0.6,
+      "fromCompletion": 0.3,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
     },
     "thedrummer/cydonia-24b-v4.1": {
       "pct": 0.0,
@@ -2563,7 +2530,7 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "writer/palmyra-x5": {
@@ -2574,7 +2541,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3.5-27b:tee": {
@@ -2584,7 +2551,7 @@
       "to": 0.18,
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T18:20:45Z"
     },
@@ -2596,7 +2563,7 @@
       "fromCompletion": 2.25,
       "toCompletion": 2.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-terra-pro:batch": {
@@ -2607,7 +2574,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-terra:batch": {
@@ -2618,7 +2585,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.1-pro-preview:batch": {
@@ -2629,7 +2596,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5.3-prime": {
@@ -2640,7 +2607,7 @@
       "fromCompletion": 8.8,
       "toCompletion": 5.28,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-small-3.1-24b-instruct": {
@@ -2651,7 +2618,7 @@
       "fromCompletion": 0.5549999999999999,
       "toCompletion": 0.5549999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-21T03:54:05Z"
     },
     "deepseek/deepseek-chat-v3.1": {
@@ -2662,7 +2629,7 @@
       "fromCompletion": 0.95,
       "toCompletion": 0.95,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-13T14:12:58Z"
     },
     "deepseek/deepseek-chat": {
@@ -2673,7 +2640,7 @@
       "fromCompletion": 0.8899999999999999,
       "toCompletion": 0.8899999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "deepseek/deepseek-chat-v3-0324": {
@@ -2684,7 +2651,7 @@
       "fromCompletion": 1.1400000000000001,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-large-2512": {
@@ -2695,7 +2662,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "morph/morph-v3-fast": {
@@ -2706,7 +2673,7 @@
       "fromCompletion": 1.2,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "radixark/daisyrose-27b": {
@@ -2716,7 +2683,7 @@
       "to": 0.15,
       "fromCompletion": 1.875,
       "toCompletion": 1.875,
-      "spanDays": 18,
+      "spanDays": 23,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-21T06:20:59Z"
     },
@@ -2728,19 +2695,41 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-15T13:18:47Z"
     },
+    "meta/muse-glimmer-30b": {
+      "pct": -56.666666666666664,
+      "pctCompletion": -25.000000000000007,
+      "from": 0.3,
+      "to": 0.13,
+      "fromCompletion": 1.2,
+      "toCompletion": 0.8999999999999999,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
+    },
     "moonshotai/kimi-k3.1-pro": {
-      "pct": -87.35,
+      "pct": -88.5,
       "pctCompletion": -19.000000000000004,
       "from": 2.0,
-      "to": 0.253,
+      "to": 0.22999999999999998,
       "fromCompletion": 10.0,
       "toCompletion": 8.1,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T06:20:45Z"
+    },
+    "~moonshotai/kimi-pro-latest": {
+      "pct": -4.286308780690816,
+      "pctCompletion": -0.6415367442316976,
+      "from": 0.2403,
+      "to": 0.22999999999999998,
+      "fromCompletion": 8.1523,
+      "toCompletion": 8.1,
+      "spanDays": 14,
+      "compareDate": "2026-11-30",
+      "fromDate": "2026-11-30T18:20:19Z"
     },
     "qwen/qwen3.8-2.4t-a95b": {
       "pct": 0.0,
@@ -2750,7 +2739,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3.8-max-0902": {
@@ -2761,7 +2750,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "sakana/fugu-max": {
@@ -2772,19 +2761,8 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "~moonshotai/kimi-pro-latest": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.2403,
-      "to": 0.2403,
-      "fromCompletion": 8.1523,
-      "toCompletion": 8.1523,
-      "spanDays": 9,
-      "compareDate": "2026-11-30",
-      "fromDate": "2026-11-30T18:20:19Z"
     },
     "aion-labs/aion-3.5-mini": {
       "pct": 0.0,
@@ -2794,19 +2772,8 @@
       "fromCompletion": 1.4,
       "toCompletion": 1.4,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "qwen/qwen3-vl-235b-a22b-instruct": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.21,
-      "to": 0.21,
-      "fromCompletion": 1.9,
-      "toCompletion": 1.9,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-07-15T13:18:47Z"
     },
     "relace/relace-apply-3": {
       "pct": 0.0,
@@ -2816,7 +2783,7 @@
       "fromCompletion": 1.25,
       "toCompletion": 1.25,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3.8-27b:batch": {
@@ -2827,7 +2794,7 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.4:batch": {
@@ -2838,7 +2805,7 @@
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "bytedance-seed/seed-2.0-lite": {
@@ -2849,7 +2816,7 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-4-hydrogen": {
@@ -2859,8 +2826,8 @@
       "to": 1.5,
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
-      "spanDays": 27,
-      "compareDate": "2026-11-12",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-12T18:20:46Z"
     },
     "google/gemini-4-neon:batch": {
@@ -2870,20 +2837,31 @@
       "to": 1.5,
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
-      "spanDays": 20,
+      "spanDays": 25,
       "compareDate": "2026-11-19",
       "fromDate": "2026-11-19T06:20:24Z"
     },
-    "~google/gemini-flash-latest": {
-      "pct": 100.0,
-      "pctCompletion": 100.0,
-      "from": 0.75,
+    "moonshotai/kimi-k3": {
+      "pct": 681.25,
+      "pctCompletion": -53.125,
+      "from": 0.192,
       "to": 1.5,
-      "fromCompletion": 3.75,
+      "fromCompletion": 16.0,
       "toCompletion": 7.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "~google/gemini-flash-latest": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 1.5,
+      "to": 1.5,
+      "fromCompletion": 7.5,
+      "toCompletion": 7.5,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
     },
     "~google/gemini-hydrogen-latest": {
       "pct": 0.0,
@@ -2892,7 +2870,7 @@
       "to": 1.5,
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
-      "spanDays": 8,
+      "spanDays": 13,
       "compareDate": "2026-12-01",
       "fromDate": "2026-12-01T06:20:19Z"
     },
@@ -2904,7 +2882,7 @@
       "fromCompletion": 0.8999999999999999,
       "toCompletion": 0.8999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-10T02:09:00Z"
     },
     "qwen/qwen3-14b": {
@@ -2915,8 +2893,8 @@
       "fromCompletion": 0.24,
       "toCompletion": 0.24,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
     },
     "qwen/qwen3.5-122b-a10b": {
       "pct": 0.0,
@@ -2926,7 +2904,7 @@
       "fromCompletion": 2.08,
       "toCompletion": 2.08,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-08-04T01:47:54Z"
     },
     "anthropic/claude-sonnet-4.6:batch": {
@@ -2937,7 +2915,7 @@
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "meta/muse-glimmer-30b:batch": {
@@ -2948,7 +2926,7 @@
       "fromCompletion": 0.96,
       "toCompletion": 0.96,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-4.6v": {
@@ -2959,7 +2937,7 @@
       "fromCompletion": 0.8999999999999999,
       "toCompletion": 0.8999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "cohere/command-a-plus": {
@@ -2970,7 +2948,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-4.1": {
@@ -2981,19 +2959,19 @@
       "fromCompletion": 8.0,
       "toCompletion": 8.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "z-ai/glm-4.5-air": {
-      "pct": 53.84615384615383,
-      "pctCompletion": 29.411764705882366,
-      "from": 0.13,
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.19999999999999998,
       "to": 0.19999999999999998,
-      "fromCompletion": 0.85,
+      "fromCompletion": 1.1,
       "toCompletion": 1.1,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-06-16T16:28:00Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-09T12:20:04Z"
     },
     "google/gemini-3.5-flash": {
       "pct": 0.0,
@@ -3003,19 +2981,8 @@
       "fromCompletion": 9.0,
       "toCompletion": 9.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-21T03:54:05Z"
-    },
-    "qwen/qwen3.6-27b": {
-      "pct": -22.187499999999993,
-      "pctCompletion": -24.06249999999999,
-      "from": 0.32,
-      "to": 0.24900000000000003,
-      "fromCompletion": 3.1999999999999997,
-      "toCompletion": 2.43,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T04:56:22Z"
     },
     "qwen/qwen3.6-27b:tee": {
       "pct": 0.0,
@@ -3024,31 +2991,20 @@
       "to": 0.24900000000000003,
       "fromCompletion": 2.43,
       "toCompletion": 2.43,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T18:20:45Z"
     },
     "meta-llama/llama-3.3-70b-instruct": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.59,
+      "pct": -16.901408450704224,
+      "pctCompletion": 11.26760563380281,
+      "from": 0.71,
       "to": 0.59,
-      "fromCompletion": 0.7899999999999999,
+      "fromCompletion": 0.71,
       "toCompletion": 0.7899999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "z-ai/glm-4.7": {
-      "pct": -33.333333333333336,
-      "pctCompletion": -20.45454545454546,
-      "from": 0.6,
-      "to": 0.39999999999999997,
-      "fromCompletion": 2.2,
-      "toCompletion": 1.75,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
     "morph/morph-v3-large": {
       "pct": 0.0,
@@ -3058,7 +3014,7 @@
       "fromCompletion": 1.9,
       "toCompletion": 1.9,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-2.5-pro-preview": {
@@ -3069,7 +3025,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "qwen/qwen3.5-27b": {
@@ -3080,7 +3036,7 @@
       "fromCompletion": 2.6,
       "toCompletion": 2.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "sao10k/l3-lunaris-8b": {
@@ -3091,7 +3047,7 @@
       "fromCompletion": 0.049999999999999996,
       "toCompletion": 0.049999999999999996,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "meta-llama/llama-3.1-70b-instruct": {
@@ -3102,7 +3058,7 @@
       "fromCompletion": 0.72,
       "toCompletion": 0.72,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-sol": {
@@ -3113,7 +3069,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-sol-pro": {
@@ -3124,7 +3080,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-sol": {
@@ -3135,7 +3091,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.1-sol-pro": {
@@ -3146,7 +3102,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.2-sol": {
@@ -3156,7 +3112,7 @@
       "to": 2.0,
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
-      "spanDays": 22,
+      "spanDays": 27,
       "compareDate": "2026-11-17",
       "fromDate": "2026-11-17T18:20:07Z"
     },
@@ -3167,7 +3123,7 @@
       "to": 2.0,
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
-      "spanDays": 22,
+      "spanDays": 27,
       "compareDate": "2026-11-17",
       "fromDate": "2026-11-17T18:20:07Z"
     },
@@ -3179,18 +3135,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "meta/muse-glimmer-30b": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.3,
-      "to": 0.3,
-      "fromCompletion": 1.2,
-      "toCompletion": 1.2,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "bytedance-seed/seed-2-1-turbo": {
@@ -3201,30 +3146,19 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "moonshotai/kimi-k2.5": {
-      "pct": -6.015037593984967,
-      "pctCompletion": -24.812030075187963,
-      "from": 0.532,
-      "to": 0.5,
-      "fromCompletion": 3.3249999999999997,
-      "toCompletion": 2.5,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T20:28:52Z"
-    },
-    "nvidia/nemotron-3-ultra-550b-a55b": {
       "pct": 0.0,
       "pctCompletion": 0.0,
-      "from": 0.6,
-      "to": 0.6,
-      "fromCompletion": 2.4,
-      "toCompletion": 2.4,
+      "from": 0.5,
+      "to": 0.5,
+      "fromCompletion": 2.5,
+      "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T18:20:46Z"
     },
     "google/gemini-4-argon:batch": {
       "pct": 100.0,
@@ -3234,7 +3168,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-4-carbon:batch": {
@@ -3244,20 +3178,9 @@
       "to": 2.0,
       "fromCompletion": 5.0,
       "toCompletion": 10.0,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
-      "fromDate": "2026-11-10T18:20:04Z"
-    },
-    "~moonshotai/kimi-latest": {
-      "pct": -20.33991228070174,
-      "pctCompletion": 31.595065747205208,
-      "from": 0.18239999999999998,
-      "to": 0.1453,
-      "fromCompletion": 9.338799999999999,
-      "toCompletion": 12.289399999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:34:04Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T18:20:04Z"
     },
     "anthropic/claude-opus-5.5:batch": {
       "pct": 0.0,
@@ -3267,7 +3190,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-sonnet-5": {
@@ -3278,7 +3201,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-01T02:44:28Z"
     },
     "anthropic/claude-sonnet-5.5": {
@@ -3289,7 +3212,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~anthropic/claude-sonnet-latest": {
@@ -3300,7 +3223,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-01T02:44:28Z"
     },
     "rekaai/reka-edge": {
@@ -3311,7 +3234,7 @@
       "fromCompletion": 0.09999999999999999,
       "toCompletion": 0.09999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "mistralai/voxtral-small-24b-2507": {
@@ -3322,7 +3245,7 @@
       "fromCompletion": 0.3,
       "toCompletion": 0.3,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "morph/morph-v3-fast:batch": {
@@ -3333,7 +3256,7 @@
       "fromCompletion": 0.6,
       "toCompletion": 0.6,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-08T04:56:22Z"
     },
     "minimax/minimax-m2.7": {
@@ -3344,7 +3267,7 @@
       "fromCompletion": 0.84,
       "toCompletion": 1.7999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-4.6": {
@@ -3355,7 +3278,7 @@
       "fromCompletion": 2.0,
       "toCompletion": 2.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-15T13:18:47Z"
     },
     "xiaomi/mimo-v2.6-pro-ultraspeed": {
@@ -3366,7 +3289,7 @@
       "fromCompletion": 8.7,
       "toCompletion": 8.7,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "x-ai/grok-4.6:batch": {
@@ -3377,7 +3300,7 @@
       "fromCompletion": 4.8,
       "toCompletion": 4.8,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "x-ai/grok-4.7:batch": {
@@ -3388,7 +3311,7 @@
       "fromCompletion": 4.8,
       "toCompletion": 4.8,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "microsoft/phi-4": {
@@ -3399,19 +3322,19 @@
       "fromCompletion": 0.14,
       "toCompletion": 0.14,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-24T02:33:47Z"
     },
     "moonshotai/kimi-k3:batch": {
-      "pct": 148.63685932388228,
-      "pctCompletion": 89.99999999999999,
-      "from": 0.9169999999999999,
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 2.2800000000000002,
       "to": 2.2800000000000002,
-      "fromCompletion": 6.0,
+      "fromCompletion": 11.399999999999999,
       "toCompletion": 11.399999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-08T18:28:48Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
     "openai/gpt-5.4-mini": {
       "pct": 0.0,
@@ -3421,7 +3344,7 @@
       "fromCompletion": 4.5,
       "toCompletion": 4.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "~openai/gpt-mini-latest": {
@@ -3432,7 +3355,7 @@
       "fromCompletion": 4.5,
       "toCompletion": 4.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "amazon/nova-pro-v1": {
@@ -3443,7 +3366,7 @@
       "fromCompletion": 3.1999999999999997,
       "toCompletion": 3.1999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.6-terra": {
@@ -3454,7 +3377,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-terra-pro": {
@@ -3465,7 +3388,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3.1-flash-lite-image:batch": {
@@ -3475,7 +3398,7 @@
       "to": 0.125,
       "fromCompletion": 0.75,
       "toCompletion": 0.75,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T06:20:36Z"
     },
@@ -3487,7 +3410,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-3.1-pro-preview-customtools": {
@@ -3498,8 +3421,19 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
+    },
+    "qwen/qwen3.6-27b": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.32,
+      "to": 0.32,
+      "fromCompletion": 3.1999999999999997,
+      "toCompletion": 3.1999999999999997,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-08T04:56:22Z"
     },
     "elorian/glimpse": {
       "pct": 0.0,
@@ -3509,7 +3443,18 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "z-ai/glm-4.7": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.6,
+      "to": 0.6,
+      "fromCompletion": 2.2,
+      "toCompletion": 2.2,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen2.5-vl-72b-instruct": {
@@ -3520,7 +3465,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.1:batch": {
@@ -3531,18 +3476,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "openai/gpt-5:batch": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.625,
-      "to": 0.625,
-      "fromCompletion": 5.0,
-      "toCompletion": 5.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-haiku-4.5:batch": {
@@ -3553,7 +3487,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-4.6:batch": {
@@ -3564,7 +3498,7 @@
       "fromCompletion": 12.5,
       "toCompletion": 12.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-4.7:batch": {
@@ -3575,7 +3509,7 @@
       "fromCompletion": 12.5,
       "toCompletion": 12.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-4.8:batch": {
@@ -3586,7 +3520,7 @@
       "fromCompletion": 12.5,
       "toCompletion": 12.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-5:batch": {
@@ -3597,7 +3531,7 @@
       "fromCompletion": 12.5,
       "toCompletion": 12.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen3-30b-a3b": {
@@ -3608,18 +3542,29 @@
       "fromCompletion": 0.5,
       "toCompletion": 0.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-26T13:02:48Z"
     },
-    "moonshotai/kimi-k3": {
-      "pct": 0.0,
-      "pctCompletion": -0.6249999999999978,
-      "from": 0.192,
+    "~moonshotai/kimi-latest": {
+      "pct": 5.263157894736857,
+      "pctCompletion": 44.47321793648631,
+      "from": 0.18239999999999998,
       "to": 0.192,
-      "fromCompletion": 16.0,
+      "fromCompletion": 11.0055,
       "toCompletion": 15.9,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-11T06:21:01Z"
+    },
+    "moonshotai/kimi-k2.6": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.65,
+      "to": 0.65,
+      "fromCompletion": 3.41,
+      "toCompletion": 3.41,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "relace/relace-search": {
@@ -3630,19 +3575,8 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "qwen/qwen3.5-397b-a17b": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 0.5,
-      "to": 0.5,
-      "fromCompletion": 3.5999999999999996,
-      "toCompletion": 3.5999999999999996,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "perplexity/sonar": {
       "pct": 0.0,
@@ -3652,7 +3586,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "moonshotai/kimi-k2.7-code": {
@@ -3663,7 +3597,7 @@
       "fromCompletion": 3.5,
       "toCompletion": 3.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "x-ai/grok-4.5": {
@@ -3674,7 +3608,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-09T02:09:50Z"
     },
     "x-ai/grok-4.6": {
@@ -3685,7 +3619,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "x-ai/grok-4.7": {
@@ -3696,7 +3630,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~x-ai/grok-latest": {
@@ -3707,7 +3641,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-09T02:09:50Z"
     },
     "qwen/qwen3.8-max-prime": {
@@ -3718,7 +3652,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "aion-labs/aion-3.0-mini": {
@@ -3729,8 +3663,19 @@
       "fromCompletion": 1.4,
       "toCompletion": 1.4,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-08T01:56:56Z"
+    },
+    "qwen/qwen3.5-397b-a17b": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.6,
+      "to": 0.6,
+      "fromCompletion": 3.5999999999999996,
+      "toCompletion": 3.5999999999999996,
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-09T00:20:04Z"
     },
     "deepseek/deepseek-r1-0528": {
       "pct": 0.0,
@@ -3740,7 +3685,7 @@
       "fromCompletion": 2.1500000000000004,
       "toCompletion": 2.1500000000000004,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-26T02:38:06Z"
     },
     "openai/gpt-5.4": {
@@ -3751,7 +3696,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.5:batch": {
@@ -3762,7 +3707,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-sol-pro:batch": {
@@ -3773,7 +3718,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.6-sol:batch": {
@@ -3784,7 +3729,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-medium-3-5:batch": {
@@ -3795,7 +3740,7 @@
       "fromCompletion": 3.75,
       "toCompletion": 3.75,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "fireworks/ember-1": {
@@ -3806,7 +3751,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-4-neon": {
@@ -3816,7 +3761,7 @@
       "to": 3.0,
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
-      "spanDays": 20,
+      "spanDays": 25,
       "compareDate": "2026-11-19",
       "fromDate": "2026-11-19T06:20:24Z"
     },
@@ -3827,7 +3772,7 @@
       "to": 3.0,
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
-      "spanDays": 8,
+      "spanDays": 13,
       "compareDate": "2026-12-01",
       "fromDate": "2026-12-01T06:20:19Z"
     },
@@ -3838,8 +3783,8 @@
       "to": 1.15,
       "fromCompletion": 3.45,
       "toCompletion": 3.45,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T00:20:04Z"
     },
     "anthropic/claude-sonnet-4.5": {
@@ -3850,7 +3795,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-sonnet-4.6": {
@@ -3861,7 +3806,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "aion-labs/aion-2.0": {
@@ -3872,19 +3817,19 @@
       "fromCompletion": 1.5999999999999999,
       "toCompletion": 1.5999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
-    "moonshotai/kimi-k2.6": {
-      "pct": 46.15384615384614,
-      "pctCompletion": 17.30205278592375,
-      "from": 0.65,
-      "to": 0.95,
-      "fromCompletion": 3.41,
-      "toCompletion": 4.0,
+    "z-ai/glm-5.1": {
+      "pct": -32.9,
+      "pctCompletion": -32.900000000000006,
+      "from": 1.4,
+      "to": 0.9393999999999999,
+      "fromCompletion": 4.4,
+      "toCompletion": 2.9524,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T06:20:20Z"
     },
     "z-ai/glm-5.1:tee": {
       "pct": 10.588235294117645,
@@ -3893,7 +3838,7 @@
       "to": 0.94,
       "fromCompletion": 2.75,
       "toCompletion": 2.95,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T06:20:36Z"
     },
@@ -3905,7 +3850,7 @@
       "fromCompletion": 7.0,
       "toCompletion": 7.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5": {
@@ -3916,7 +3861,7 @@
       "fromCompletion": 3.1999999999999997,
       "toCompletion": 3.1999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-4.5": {
@@ -3927,7 +3872,7 @@
       "fromCompletion": 2.2,
       "toCompletion": 2.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-6.2-astra-pro:batch": {
@@ -3937,7 +3882,7 @@
       "to": 4.0,
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
-      "spanDays": 21,
+      "spanDays": 26,
       "compareDate": "2026-11-18",
       "fromDate": "2026-11-18T06:20:06Z"
     },
@@ -3948,20 +3893,31 @@
       "to": 4.0,
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
-      "spanDays": 21,
+      "spanDays": 26,
       "compareDate": "2026-11-18",
       "fromDate": "2026-11-18T06:20:06Z"
     },
-    "minimax/minimax-m2.5": {
+    "openai/gpt-6.3-astra:batch": {
       "pct": 0.0,
       "pctCompletion": 0.0,
-      "from": 0.3,
+      "from": 4.0,
+      "to": 4.0,
+      "fromCompletion": 20.0,
+      "toCompletion": 20.0,
+      "spanDays": 2,
+      "compareDate": "2026-12-12",
+      "fromDate": "2026-12-12T06:20:41Z"
+    },
+    "minimax/minimax-m2.5": {
+      "pct": 11.1111111111111,
+      "pctCompletion": 26.31578947368421,
+      "from": 0.27,
       "to": 0.3,
-      "fromCompletion": 1.2,
+      "fromCompletion": 0.95,
       "toCompletion": 1.2,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-13T18:20:02Z"
     },
     "google/gemini-4-argon": {
       "pct": 100.0,
@@ -3971,7 +3927,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 20.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-4-carbon": {
@@ -3981,8 +3937,8 @@
       "to": 4.0,
       "fromCompletion": 10.0,
       "toCompletion": 20.0,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T18:20:04Z"
     },
     "meta/muse-wonder": {
@@ -3993,7 +3949,7 @@
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~google/gemini-carbon-latest": {
@@ -4003,7 +3959,7 @@
       "to": 4.0,
       "fromCompletion": 10.0,
       "toCompletion": 20.0,
-      "spanDays": 8,
+      "spanDays": 13,
       "compareDate": "2026-12-01",
       "fromDate": "2026-12-01T06:20:19Z"
     },
@@ -4015,7 +3971,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 20.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "qwen/qwen-2.5-72b-instruct": {
@@ -4026,7 +3982,7 @@
       "fromCompletion": 0.39999999999999997,
       "toCompletion": 0.39999999999999997,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-audio-mini": {
@@ -4037,7 +3993,7 @@
       "fromCompletion": 2.4,
       "toCompletion": 2.4,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-fable-5.2:batch": {
@@ -4047,8 +4003,8 @@
       "to": 4.0,
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T00:20:04Z"
     },
     "anthropic/claude-opus-5.5": {
@@ -4059,7 +4015,7 @@
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "~anthropic/claude-opus-latest": {
@@ -4070,18 +4026,7 @@
       "fromCompletion": 20.0,
       "toCompletion": 20.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "openai/o3:batch": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 1.0,
-      "to": 1.0,
-      "fromCompletion": 4.0,
-      "toCompletion": 4.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-5-turbo": {
@@ -4092,7 +4037,7 @@
       "fromCompletion": 4.0,
       "toCompletion": 4.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "z-ai/glm-5v-turbo": {
@@ -4103,7 +4048,7 @@
       "fromCompletion": 4.0,
       "toCompletion": 4.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-23T02:33:07Z"
     },
     "google/gemini-3.1-flash-lite-image": {
@@ -4114,7 +4059,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-01T02:44:28Z"
     },
     "google/gemini-3.1-flash-image": {
@@ -4125,7 +4070,7 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-18T14:52:18Z"
     },
     "tencent/hy-mt2-1.8b": {
@@ -4136,7 +4081,7 @@
       "fromCompletion": 0.17700000000000002,
       "toCompletion": 0.17700000000000002,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "tngtech/deepseek-r1t2-chimera": {
@@ -4147,7 +4092,7 @@
       "fromCompletion": 1.1,
       "toCompletion": 2.625,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5": {
@@ -4158,7 +4103,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.1": {
@@ -4169,7 +4114,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.1-codex": {
@@ -4180,7 +4125,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.1-codex-max": {
@@ -4191,19 +4136,8 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "z-ai/glm-5.1": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 1.4,
-      "to": 1.4,
-      "fromCompletion": 4.4,
-      "toCompletion": 4.4,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-astra-pro:batch": {
       "pct": 0.0,
@@ -4213,7 +4147,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-astra:batch": {
@@ -4224,7 +4158,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-haiku-4.5": {
@@ -4235,7 +4169,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-fable-5.1:batch": {
@@ -4246,7 +4180,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-fable-5:batch": {
@@ -4257,7 +4191,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-4.6": {
@@ -4268,7 +4202,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-opus-4.7": {
@@ -4279,7 +4213,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-opus-4.8": {
@@ -4290,7 +4224,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-29T02:33:24Z"
     },
     "anthropic/claude-opus-5": {
@@ -4301,7 +4235,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-25T01:56:35Z"
     },
     "sakana/sakana-namazu": {
@@ -4312,7 +4246,7 @@
       "fromCompletion": 4.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "nousresearch/hermes-4-405b": {
@@ -4323,7 +4257,7 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.5": {
@@ -4334,7 +4268,7 @@
       "fromCompletion": 30.0,
       "toCompletion": 30.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.6-sol-pro": {
@@ -4345,7 +4279,7 @@
       "fromCompletion": 20.0,
       "toCompletion": 30.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "aion-labs/aion-3.5": {
@@ -4356,7 +4290,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "mistralai/mistral-medium-3-5": {
@@ -4367,7 +4301,7 @@
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-05T02:06:13Z"
     },
     "sakana/fugu-ultra": {
@@ -4378,7 +4312,7 @@
       "fromCompletion": 30.0,
       "toCompletion": 30.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-24T14:11:13Z"
     },
     "sakana/fugu-ultra-v2": {
@@ -4389,7 +4323,7 @@
       "fromCompletion": 30.0,
       "toCompletion": 30.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "z-ai/glm-4.5v": {
@@ -4400,19 +4334,19 @@
       "fromCompletion": 1.7999999999999998,
       "toCompletion": 1.7999999999999998,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.6-sol": {
-      "pct": 37.5,
-      "pctCompletion": 65.0,
-      "from": 4.0,
+      "pct": 24.99999999999999,
+      "pctCompletion": 50.0,
+      "from": 4.4,
       "to": 5.5,
-      "fromCompletion": 20.0,
+      "fromCompletion": 22.0,
       "toCompletion": 33.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-12T06:20:20Z"
     },
     "openai/gpt-5.2": {
       "pct": 0.0,
@@ -4422,7 +4356,7 @@
       "fromCompletion": 14.0,
       "toCompletion": 14.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.2-codex": {
@@ -4433,7 +4367,7 @@
       "fromCompletion": 14.0,
       "toCompletion": 14.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.3-codex": {
@@ -4444,7 +4378,7 @@
       "fromCompletion": 14.0,
       "toCompletion": 14.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "thedrummer/skyfall-36b-v2": {
@@ -4455,7 +4389,7 @@
       "fromCompletion": 0.7999999999999999,
       "toCompletion": 0.7999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "perceptron/perceptron-mk1.5": {
@@ -4466,7 +4400,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "tencent/hy-mt2-30b-a3b": {
@@ -4477,7 +4411,7 @@
       "fromCompletion": 0.295,
       "toCompletion": 0.295,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "tencent/hy-mt2-7b": {
@@ -4488,7 +4422,7 @@
       "fromCompletion": 0.295,
       "toCompletion": 0.295,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6.2-astra": {
@@ -4498,7 +4432,7 @@
       "to": 8.0,
       "fromCompletion": 40.0,
       "toCompletion": 40.0,
-      "spanDays": 22,
+      "spanDays": 27,
       "compareDate": "2026-11-17",
       "fromDate": "2026-11-17T18:20:07Z"
     },
@@ -4509,9 +4443,20 @@
       "to": 8.0,
       "fromCompletion": 40.0,
       "toCompletion": 40.0,
-      "spanDays": 22,
+      "spanDays": 27,
       "compareDate": "2026-11-17",
       "fromDate": "2026-11-17T18:20:07Z"
+    },
+    "openai/gpt-6.3-astra": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 8.0,
+      "to": 8.0,
+      "fromCompletion": 40.0,
+      "toCompletion": 40.0,
+      "spanDays": 2,
+      "compareDate": "2026-12-12",
+      "fromDate": "2026-12-12T06:20:41Z"
     },
     "~openai/gpt-astra-latest": {
       "pct": -20.0,
@@ -4521,7 +4466,7 @@
       "fromCompletion": 50.0,
       "toCompletion": 40.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "gryphe/mythomax-l2-13b": {
@@ -4532,7 +4477,7 @@
       "fromCompletion": 0.11,
       "toCompletion": 0.11,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-08-04T01:47:54Z"
     },
     "anthropic/claude-fable-5.2": {
@@ -4542,8 +4487,8 @@
       "to": 8.0,
       "fromCompletion": 40.0,
       "toCompletion": 40.0,
-      "spanDays": 29,
-      "compareDate": "2026-11-10",
+      "spanDays": 30,
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-10T00:20:04Z"
     },
     "anthropic/claude-mythos-5.2": {
@@ -4553,20 +4498,20 @@
       "to": 8.0,
       "fromCompletion": 40.0,
       "toCompletion": 40.0,
-      "spanDays": 4,
+      "spanDays": 9,
       "compareDate": "2026-12-05",
       "fromDate": "2026-12-05T06:20:19Z"
     },
     "~anthropic/claude-fable-latest": {
-      "pct": -20.0,
-      "pctCompletion": -20.0,
-      "from": 10.0,
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 8.0,
       "to": 8.0,
-      "fromCompletion": 50.0,
+      "fromCompletion": 40.0,
       "toCompletion": 40.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-06-10T02:41:10Z"
+      "compareDate": "2026-11-14",
+      "fromDate": "2026-11-10T00:20:04Z"
     },
     "openai/gpt-4o:batch": {
       "pct": 0.0,
@@ -4576,7 +4521,7 @@
       "fromCompletion": 5.0,
       "toCompletion": 5.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "cohere/command-a": {
@@ -4587,29 +4532,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "openai/o3": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 2.0,
-      "to": 2.0,
-      "fromCompletion": 8.0,
-      "toCompletion": 8.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "openai/gpt-5-image": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 10.0,
-      "to": 10.0,
-      "fromCompletion": 10.0,
-      "toCompletion": 10.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "perceptron/perceptron-mk1": {
@@ -4620,7 +4543,7 @@
       "fromCompletion": 1.5,
       "toCompletion": 1.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-21T03:54:05Z"
     },
     "qwen/qwen-2.5-coder-32b-instruct": {
@@ -4631,7 +4554,7 @@
       "fromCompletion": 1.0,
       "toCompletion": 1.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-3.1-flash-image-preview": {
@@ -4642,7 +4565,7 @@
       "fromCompletion": 3.0,
       "toCompletion": 3.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-6-astra": {
@@ -4653,7 +4576,7 @@
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-6-astra-pro": {
@@ -4664,7 +4587,7 @@
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-fable-5": {
@@ -4675,7 +4598,7 @@
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-10T02:41:10Z"
     },
     "anthropic/claude-fable-5.1": {
@@ -4686,7 +4609,7 @@
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-mythos-5": {
@@ -4696,7 +4619,7 @@
       "to": 10.0,
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
-      "spanDays": 4,
+      "spanDays": 9,
       "compareDate": "2026-12-05",
       "fromDate": "2026-12-05T06:20:19Z"
     },
@@ -4707,7 +4630,7 @@
       "to": 10.0,
       "fromCompletion": 50.0,
       "toCompletion": 50.0,
-      "spanDays": 4,
+      "spanDays": 9,
       "compareDate": "2026-12-05",
       "fromDate": "2026-12-05T06:20:19Z"
     },
@@ -4718,7 +4641,7 @@
       "to": 2.0,
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
-      "spanDays": 19,
+      "spanDays": 24,
       "compareDate": "2026-11-20",
       "fromDate": "2026-11-20T06:20:42Z"
     },
@@ -4729,7 +4652,7 @@
       "to": 0.75,
       "fromCompletion": 3.75,
       "toCompletion": 3.75,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T06:20:36Z"
     },
@@ -4741,7 +4664,7 @@
       "fromCompletion": 6.0,
       "toCompletion": 6.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-07-08T01:56:56Z"
     },
     "google/gemini-nano-banana-3": {
@@ -4751,7 +4674,7 @@
       "to": 1.5,
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
-      "spanDays": 1,
+      "spanDays": 6,
       "compareDate": "2026-12-08",
       "fromDate": "2026-12-08T18:20:45Z"
     },
@@ -4763,7 +4686,7 @@
       "fromCompletion": 1.5999999999999999,
       "toCompletion": 1.5999999999999999,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-opus-4.5:batch": {
@@ -4774,7 +4697,7 @@
       "fromCompletion": 12.5,
       "toCompletion": 12.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "perplexity/sonar-deep-research": {
@@ -4785,7 +4708,7 @@
       "fromCompletion": 8.0,
       "toCompletion": 8.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "perplexity/sonar-reasoning-pro": {
@@ -4796,7 +4719,7 @@
       "fromCompletion": 8.0,
       "toCompletion": 8.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-omni-1.1-flash": {
@@ -4807,7 +4730,7 @@
       "fromCompletion": 9.0,
       "toCompletion": 9.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-omni-1.2-flash": {
@@ -4818,7 +4741,7 @@
       "fromCompletion": 9.0,
       "toCompletion": 9.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.4-image-2": {
@@ -4829,7 +4752,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-2.5-flash-image": {
@@ -4840,7 +4763,7 @@
       "fromCompletion": 2.5,
       "toCompletion": 2.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-chat-latest": {
@@ -4851,7 +4774,7 @@
       "fromCompletion": 30.0,
       "toCompletion": 30.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-06T02:06:34Z"
     },
     "perplexity/sonar-pro": {
@@ -4862,7 +4785,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "perplexity/sonar-pro-search": {
@@ -4873,7 +4796,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "cohere/command-r-plus-08-2024": {
@@ -4884,7 +4807,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4o": {
@@ -4895,7 +4818,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4o-2024-08-06": {
@@ -4906,7 +4829,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4o-2024-11-20": {
@@ -4917,7 +4840,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-audio": {
@@ -4928,7 +4851,7 @@
       "fromCompletion": 10.0,
       "toCompletion": 10.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.4-pro:batch": {
@@ -4939,7 +4862,7 @@
       "fromCompletion": 90.0,
       "toCompletion": 90.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.5-pro:batch": {
@@ -4950,7 +4873,7 @@
       "fromCompletion": 90.0,
       "toCompletion": 90.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "google/gemini-3-pro-image": {
@@ -4961,7 +4884,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-06-18T14:52:18Z"
     },
     "openai/gpt-5.2-chat": {
@@ -4972,7 +4895,7 @@
       "fromCompletion": 14.0,
       "toCompletion": 14.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-nano-banana-2.1": {
@@ -4983,7 +4906,7 @@
       "fromCompletion": 7.5,
       "toCompletion": 7.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "anthropic/claude-opus-4.5": {
@@ -4994,7 +4917,7 @@
       "fromCompletion": 25.0,
       "toCompletion": 25.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-4o-2024-05-13": {
@@ -5005,7 +4928,7 @@
       "fromCompletion": 15.0,
       "toCompletion": 15.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemma-2-27b-it": {
@@ -5016,19 +4939,8 @@
       "fromCompletion": 0.65,
       "toCompletion": 0.65,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "openai/gpt-5-pro:batch": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 7.5,
-      "to": 7.5,
-      "fromCompletion": 60.0,
-      "toCompletion": 60.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.4-pro": {
       "pct": 0.0,
@@ -5038,7 +4950,7 @@
       "fromCompletion": 180.0,
       "toCompletion": 180.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.5-pro": {
@@ -5049,7 +4961,7 @@
       "fromCompletion": 180.0,
       "toCompletion": 180.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "google/gemini-3-pro-image-preview": {
@@ -5060,7 +4972,7 @@
       "fromCompletion": 12.0,
       "toCompletion": 12.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.6-cyber": {
@@ -5070,7 +4982,7 @@
       "to": 12.5,
       "fromCompletion": 75.0,
       "toCompletion": 75.0,
-      "spanDays": 4,
+      "spanDays": 9,
       "compareDate": "2026-12-05",
       "fromDate": "2026-12-05T06:20:19Z"
     },
@@ -5082,7 +4994,7 @@
       "fromCompletion": 37.5,
       "toCompletion": 37.5,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
     },
     "openai/gpt-5.2-pro:batch": {
@@ -5093,19 +5005,8 @@
       "fromCompletion": 84.0,
       "toCompletion": 84.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-11-07T18:45:35Z"
-    },
-    "openai/gpt-5-pro": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 15.0,
-      "to": 15.0,
-      "fromCompletion": 120.0,
-      "toCompletion": 120.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-05-01T04:56:56Z"
     },
     "anthropic/claude-opus-4.1": {
       "pct": 0.0,
@@ -5115,7 +5016,7 @@
       "fromCompletion": 75.0,
       "toCompletion": 75.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     },
     "openai/gpt-5.2-pro": {
@@ -5126,18 +5027,7 @@
       "fromCompletion": 168.0,
       "toCompletion": 168.0,
       "spanDays": 30,
-      "compareDate": "2026-11-09",
-      "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "openai/o3-pro": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 20.0,
-      "to": 20.0,
-      "fromCompletion": 80.0,
-      "toCompletion": 80.0,
-      "spanDays": 30,
-      "compareDate": "2026-11-09",
+      "compareDate": "2026-11-14",
       "fromDate": "2026-05-01T04:56:56Z"
     }
   }

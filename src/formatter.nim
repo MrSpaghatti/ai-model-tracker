@@ -19,12 +19,13 @@ type
 # Curated list of local models with their HuggingFace IDs and metadata
 # Updated May 2026 — including Gemma 4, Phi-4, and Qwen 2.5 families
 # ctxWindow and VRAM values are fetched from HuggingFace or calculated
-const LocalModelsMeta: array[21, LocalModelMeta] = [
+const LocalModelsMeta: array[22, LocalModelMeta] = [
   # --- Edge / Small GPU (< 8 GB) ---
   LocalModelMeta(hfId: "google/gemma-4-e2b-it", name: "Gemma 4 E2B", size: "2.3B", bestFor: "Edge devices, phones, audio AI", notes: "2.3B active params, native audio + vision, Apache 2.0. Runs on phones."),
   LocalModelMeta(hfId: "google/gemma-4-e4b-it", name: "Gemma 4 E4B", size: "4.5B", bestFor: "Small GPU, multimodal chat", notes: "4.5B active, vision + audio + video. Great for 8 GB GPUs."),
   LocalModelMeta(hfId: "microsoft/Phi-4-mini-instruct", name: "Phi-4 Mini", size: "3.8B", bestFor: "Tiny coding assistants, local apps", notes: "MIT license, 128K context, punches above its weight on coding."),
   LocalModelMeta(hfId: "meta-llama/Llama-3.2-3B-Instruct", name: "Llama 3.2", size: "3B", bestFor: "Light chat, summarization", notes: "Solid small model with 128K context. Great for cheap VPS GPUs."),
+  LocalModelMeta(hfId: "Nanbeige/Nanbeige4.3-3B", name: "Nanbeige 4.3", size: "3B", bestFor: "Fast local agents, tool calling, small GPUs", notes: "3B non-embedding (Looped Transformer), on-policy distilled from a 33B. Strong agentic/tool-calling for its size; 512K context. ~90 tok/s on the R9700."),
 
   # --- Mid-range GPU (8-16 GB) ---
   LocalModelMeta(hfId: "mistralai/Mistral-7B-Instruct-v0.3", name: "Mistral", size: "7B", bestFor: "General chat, instruction tuning", notes: "Reliable 7B baseline, 32K context, Apache 2.0."),
@@ -60,6 +61,7 @@ proc getFallbackCtxWindow(hfId: string): int =
   of "meta-llama/Llama-3.2-1B": result = 131072
   of "meta-llama/Llama-3.2-3B": result = 131072
   of "meta-llama/Llama-3.2-3B-Instruct": result = 131072
+  of "Nanbeige/Nanbeige4.3-3B": result = 524288
   of "meta-llama/Llama-3.1-8B-Instruct": result = 131072
   of "codellama/CodeLlama-7b-Instruct-hf": result = 16384
   of "codellama/CodeLlama-13b-Instruct-hf": result = 16384

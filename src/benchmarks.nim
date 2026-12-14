@@ -92,7 +92,15 @@ proc gradioCall(c: HttpClient, host, fn: string, data: JsonNode): JsonNode =
       lastData = line[6 .. ^1]
   if lastData.len == 0:
     raise newException(CatchableError, "gradio " & fn & " returned no data event")
-  parseJson(lastData)
+  let parsed = parseJson(lastData)
+  # A component envelope is always a JSON array; upstream occasionally answers a
+  # board with a bare `null`. Raise a *catchable* error so writeBenchmarks drops
+  # that board gracefully, instead of tripping a FieldDefect on `.elems` — a
+  # Defect that `except CatchableError` cannot catch and that aborts the whole
+  # generator (leaving the site stale on every run).
+  if parsed.kind != JArray:
+    raise newException(CatchableError, "gradio " & fn & " returned a non-array payload")
+  parsed
 
 # --------------------------------------------------------------------------
 # Name matching against OpenRouter ids
@@ -267,13 +275,25 @@ proc cleanLicense(s: string): string =
 
 proc tableOf(node: JsonNode): JsonNode =
   ## Gradio returns a component envelope; the table lives in "value".
+  if node.kind != JArray:
+    return newJObject()
   for item in node.elems:
     if item.kind == JObject and item.hasKey("value") and
        item["value"].kind == JObject and item["value"].hasKey("headers"):
       return item["value"]
   newJObject()
 
+proc tableDataRows(table: JsonNode): seq[JsonNode] =
+  ## The table's row list, or an empty seq when the board came back malformed.
+  if table.kind == JObject and table.hasKey("data") and
+     table["data"].kind == JArray:
+    return table["data"].elems
+  @[]
+
 proc tableHeaders(table: JsonNode): seq[string] =
+  if table.kind != JObject or not table.hasKey("headers") or
+     table["headers"].kind != JArray:
+    return @[]
   for h in table["headers"].elems:
     result.add(h.getStr)
 
@@ -317,7 +337,7 @@ proc asrBoard(c: HttpClient, index: OrIndex): JsonNode =
   let headers = tableHeaders(table)
 
   var rows: seq[AudioRow] = @[]
-  for line in table["data"].elems:
+  for line in tableDataRows(table):
     var cells: seq[JsonNode] = @[]
     for c in line.elems: cells.add(c)
     let wer = findByHeader(cells, headers, "Average WER")
@@ -376,7 +396,7 @@ proc ttsBoard(c: HttpClient, index: OrIndex): JsonNode =
   let headers = tableHeaders(table)
 
   var rows: seq[AudioRow] = @[]
-  for line in table["data"].elems:
+  for line in tableDataRows(table):
     var cells: seq[JsonNode] = @[]
     for c in line.elems: cells.add(c)
     let er = findByHeader(cells, headers, "Average ER")
