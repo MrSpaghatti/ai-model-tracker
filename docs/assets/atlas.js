@@ -19,6 +19,11 @@
     var TAU = Math.PI * 2;
     var TOP_TYPES = 8;   // model-type colouring: top-N by count, the rest = "other"
 
+    // The camera scales x and y INDEPENDENTLY: the fit fills the canvas in both
+    // axes (the projection normalizes each PCA axis to [0,1] itself, so the aspect
+    // ratio is arbitrary and stretching to fill is both honest and more legible).
+    //   screen_x = ox + wx * sx
+    //   screen_y = oy + (1 - wy) * sy
     var state = {
         doc: null,
         xs: null, ys: null,           // Float32Array, world coords normalised to 0..1 (y grows up)
@@ -32,8 +37,8 @@
         pad: 14,
         plotW: 0, plotH: 0,
         dim: { w: 1, h: 1, dpr: 1 },
-        cam: { s: 1, ox: 0, oy: 0 },  // screen = ox + wx*s ; oy + (1-wy)*s
-        sFit: 1,
+        cam: { sx: 1, sy: 1, ox: 0, oy: 0 },
+        fitX: 1, fitY: 1,             // the fit scales, the zoom-out reference
         bucket: null
     };
 
@@ -89,14 +94,15 @@
 
     function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
 
-    // Fit a world-space box [x0,y0,x1,y1] into the plot area.
+    // Fit a world-space box [x0,y0,x1,y1] into the plot area, independent per axis.
     function fitBBox(x0, y0, x1, y1, margin) {
-        margin = margin == null ? 0.10 : margin;
+        margin = margin == null ? 0.06 : margin;
         var W = Math.max(1e-6, x1 - x0), H = Math.max(1e-6, y1 - y0);
-        var s = Math.min(state.plotW / (W * (1 + margin)), state.plotH / (H * (1 + margin)));
-        var ox = state.pad + (state.plotW - W * s) / 2 - x0 * s;
-        var oy = state.pad + (state.plotH - H * s) / 2 - (1 - y1) * s;
-        return { s: s, ox: ox, oy: oy };
+        var sx = state.plotW / (W * (1 + margin));
+        var sy = state.plotH / (H * (1 + margin));
+        var ox = state.pad + (state.plotW - W * sx) / 2 - x0 * sx;
+        var oy = state.pad + (state.plotH - H * sy) / 2 - (1 - y1) * sy;
+        return { sx: sx, sy: sy, ox: ox, oy: oy };
     }
 
     function bboxFor(test) {
@@ -130,19 +136,20 @@
         else if (state.focus !== null) bb = bboxFor(function (i) { return state.bucket.idx[i] === state.focus; });
         else bb = [0, 0, 1, 1];
         var cam = fitBBox(bb[0], bb[1], bb[2], bb[3]);
-        if (!state.onlyMine && state.focus === null) state.sFit = cam.s;   // zoom-out floor
+        if (!state.onlyMine && state.focus === null) { state.fitX = cam.sx; state.fitY = cam.sy; }
         applyCam(cam, animate);
     }
 
     function applyCam(cam, animate) {
         if (!animate) { state.cam = cam; draw(); return; }
-        var from = { s: state.cam.s, ox: state.cam.ox, oy: state.cam.oy };
+        var from = { sx: state.cam.sx, sy: state.cam.sy, ox: state.cam.ox, oy: state.cam.oy };
         var t0 = performance.now(), dur = 380;
         function step(t) {
             var u = Math.min(1, (t - t0) / dur);
             u = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;  // easeInOutQuad
             state.cam = {
-                s: from.s + (cam.s - from.s) * u,
+                sx: from.sx + (cam.sx - from.sx) * u,
+                sy: from.sy + (cam.sy - from.sy) * u,
                 ox: from.ox + (cam.ox - from.ox) * u,
                 oy: from.oy + (cam.oy - from.oy) * u
             };
@@ -153,10 +160,11 @@
     }
 
     function zoomAt(mx, my, f) {
-        var c = state.cam, s2 = clamp(c.s * f, state.sFit * 0.65, state.sFit * 400);
-        f = s2 / c.s;
-        var wx = (mx - c.ox) / c.s, wy = 1 - (my - c.oy) / c.s;
-        state.cam = { s: s2, ox: mx - wx * s2, oy: my - (1 - wy) * s2 };
+        var c = state.cam;
+        var k = clamp((c.sx / state.fitX) * f, 0.65, 400);   // zoom level vs the fit
+        var sx = state.fitX * k, sy = state.fitY * k;
+        var wx = (mx - c.ox) / c.sx, wy = 1 - (my - c.oy) / c.sy;
+        state.cam = { sx: sx, sy: sy, ox: mx - wx * sx, oy: my - (1 - wy) * sy };
         draw();
     }
 
@@ -184,7 +192,7 @@
         state.plotW = dim.w - state.pad * 2;
         state.plotH = dim.h - state.pad * 2;
 
-        var c = state.cam, s = c.s, ox = c.ox, oy = c.oy;
+        var c = state.cam, sx = c.sx, sy = c.sy, ox = c.ox, oy = c.oy;
         var n = state.xs.length, xs = state.xs, ys = state.ys, b = state.bucket.idx;
         var vx0 = -4, vx1 = dim.w + 4, vy0 = -4, vy1 = dim.h + 4;
         var buckets = state.bucket.colors.length;
@@ -198,9 +206,9 @@
             ctx.fillStyle = state.bucket.colors[d];
             for (var i = 0; i < n; i++) {
                 if (b[i] !== d) continue;
-                var sx = ox + xs[i] * s; if (sx < vx0 || sx > vx1) continue;
-                var sy = oy + (1 - ys[i]) * s; if (sy < vy0 || sy > vy1) continue;
-                ctx.fillRect(sx, sy, 1.35, 1.35);
+                var px = ox + xs[i] * sx; if (px < vx0 || px > vx1) continue;
+                var py = oy + (1 - ys[i]) * sy; if (py < vy0 || py > vy1) continue;
+                ctx.fillRect(px, py, 1.35, 1.35);
             }
         }
         ctx.globalAlpha = 1;
@@ -208,27 +216,27 @@
         drawMine(ctx, dim, c);
 
         if (state.hover >= 0) {
-            var hx = ox + state.xs[state.hover] * s, hy = oy + (1 - state.ys[state.hover]) * s;
+            var hx = ox + xs[state.hover] * sx, hy = oy + (1 - ys[state.hover]) * sy;
             ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.5;
             ctx.beginPath(); ctx.arc(hx, hy, 4, 0, TAU); ctx.stroke();
         }
         if (state.mineHover >= 0 && state.mine) {
             var mm = state.mine[state.mineHover];
-            var mx = ox + mm.x * s, my = oy + (1 - mm.y) * s;
+            var mxp = ox + mm.x * sx, myp = oy + (1 - mm.y) * sy;
             ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2;
-            ctx.beginPath(); ctx.arc(mx, my, 8.5, 0, TAU); ctx.stroke();
+            ctx.beginPath(); ctx.arc(mxp, myp, 8.5, 0, TAU); ctx.stroke();
         }
     }
 
     function drawMine(ctx, dim, c) {
         var mine = state.mine;
         if (!mine || !mine.length) return;
-        var s = c.s, ox = c.ox, oy = c.oy;
+        var sx = c.sx, sy = c.sy, ox = c.ox, oy = c.oy;
         ctx.font = '600 11px ui-sans-serif, system-ui, sans-serif';
         ctx.textBaseline = 'middle';
         var placed = [];   // label de-overlap: two models can sit on the same point
         for (var i = 0; i < mine.length; i++) {
-            var px = ox + mine[i].x * s, py = oy + (1 - mine[i].y) * s;
+            var px = ox + mine[i].x * sx, py = oy + (1 - mine[i].y) * sy;
             if (px < -80 || px > dim.w + 80 || py < -24 || py > dim.h + 24) continue;
             ctx.beginPath(); ctx.arc(px, py, 5, 0, TAU);
             ctx.fillStyle = '#ffffff'; ctx.fill();
@@ -237,8 +245,8 @@
             if (lx + lw > dim.w - 4) lx = px - 9 - lw;   // flip near the right edge
             var ly = py, guard = 0;
             while (guard++ < 14 && placed.some(function (p) {
-                return Math.abs(p.ly - ly) < 12 && !(lx + lw < p.lx || lx > p.lx + p.lw);
-            })) ly += 13;
+                return Math.abs(p.ly - ly) < 13 && !(lx + lw < p.lx || lx > p.lx + p.lw);
+            })) ly += 14;
             if (ly !== py) {   // connector back to the ring it belongs to
                 ctx.strokeStyle = 'rgba(255,107,107,0.55)'; ctx.lineWidth = 1;
                 ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(lx, ly); ctx.stroke();
@@ -249,13 +257,13 @@
         }
     }
 
-    // ---- hit-testing ------------------------------------------------------- //
+    // ---- hit-testing (screen space, so the independent scales are handled) -- //
 
     function nearestMine(mx, my) {
         if (!state.mine || !state.mine.length) return -1;
         var c = state.cam, best = -1, bestD = 11 * 11;
         for (var i = 0; i < state.mine.length; i++) {
-            var px = c.ox + state.mine[i].x * c.s, py = c.oy + (1 - state.mine[i].y) * c.s;
+            var px = c.ox + state.mine[i].x * c.sx, py = c.oy + (1 - state.mine[i].y) * c.sy;
             var dx = px - mx, dy = py - my, dd = dx * dx + dy * dy;
             if (dd < bestD) { bestD = dd; best = i; }
         }
@@ -264,13 +272,15 @@
 
     function nearestIndex(mx, my) {
         if (state.onlyMine) return -1;
-        var c = state.cam, wx = (mx - c.ox) / c.s, wy = 1 - (my - c.oy) / c.s;
-        if (wx < -0.1 || wx > 1.1 || wy < -0.1 || wy > 1.1) return -1;
-        var n = state.xs.length, r = 11 / c.s, thr = r * r;
-        var best = -1, bestD = thr, idx = state.bucket.idx, focus = state.focus;
+        var c = state.cam, sx = c.sx, sy = c.sy, ox = c.ox, oy = c.oy;
+        var n = state.xs.length, idx = state.bucket.idx, focus = state.focus;
+        var vx0 = -8, vx1 = state.dim.w + 8, vy0 = -8, vy1 = state.dim.h + 8;
+        var best = -1, bestD = 11 * 11;
         for (var i = 0; i < n; i++) {
             if (focus !== null && idx[i] !== focus) continue;
-            var dx = state.xs[i] - wx, dy = state.ys[i] - wy, dd = dx * dx + dy * dy;
+            var px = ox + state.xs[i] * sx; if (px < vx0 || px > vx1) continue;
+            var py = oy + (1 - state.ys[i]) * sy; if (py < vy0 || py > vy1) continue;
+            var dx = px - mx, dy = py - my, dd = dx * dx + dy * dy;
             if (dd < bestD) { bestD = dd; best = i; }
         }
         return best;
@@ -321,8 +331,6 @@
             tip.style.top = Math.max(ty - 10, 4) + 'px';
         }
 
-        function endDrag() { drag = null; pinch = null; }
-
         canvas.addEventListener('pointerdown', function (e) {
             canvas.setPointerCapture(e.pointerId);
             pointers[e.pointerId] = pt(e);
@@ -333,8 +341,7 @@
 
         canvas.addEventListener('pointermove', function (e) {
             var p = pt(e);
-            var down = pointers[e.pointerId] != null;
-            if (down) pointers[e.pointerId] = p;
+            if (pointers[e.pointerId] != null) pointers[e.pointerId] = p;
             var ids = Object.keys(pointers);
 
             if (pinch && ids.length >= 2) {   // two-finger pinch zoom
@@ -366,7 +373,7 @@
         }
         canvas.addEventListener('pointerup', up);
         canvas.addEventListener('pointercancel', up);
-        canvas.addEventListener('pointerleave', function (e) {
+        canvas.addEventListener('pointerleave', function () {
             if (!drag && !pinch) {
                 tip.style.display = 'none';
                 if (state.hover !== -1 || state.mineHover !== -1) { state.hover = -1; state.mineHover = -1; draw(); }
@@ -455,9 +462,9 @@
         });
 
         var zi = document.getElementById('atlas-zoom-in');
-        if (zi) zi.addEventListener('click', function () { zoomAt(state.pad + state.plotW / 2, state.pad + state.plotH / 2, 1.3); });
+        if (zi) zi.addEventListener('click', function () { zoomAt(state.dim.w / 2, state.dim.h / 2, 1.3); });
         var zo = document.getElementById('atlas-zoom-out');
-        if (zo) zo.addEventListener('click', function () { zoomAt(state.pad + state.plotW / 2, state.pad + state.plotH / 2, 1 / 1.3); });
+        if (zo) zo.addEventListener('click', function () { zoomAt(state.dim.w / 2, state.dim.h / 2, 1 / 1.3); });
         var rs = document.getElementById('atlas-reset');
         if (rs) rs.addEventListener('click', function () { state.focus = null; syncChips(); resetView(true); });
     }
@@ -514,7 +521,7 @@
             renderStats();
             renderLegend();
             draw();            // first paint sets plotW/plotH
-            resetView(false);  // fit the whole cloud and record the zoom-out floor
+            resetView(false);  // fit the whole cloud and record the zoom-out reference
         } catch (e) {
             console.error('Failed to load Theta atlas:', e);
             var el = document.getElementById('atlas-canvas');
