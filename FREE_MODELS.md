@@ -4,8 +4,8 @@ Models are considered free when both prompt and completion prices are zero. Sort
 
 | Model ID | Name | Context | Prompt ($/1M) | Completion ($/1M) | Request ($/req) | Moderated | Context per Cent |
 | --- | --- | ---: | ---: | ---: | ---: | :---: | ---: |
-| google/lyria-3-clip-preview | Google: Lyria 3 Clip Preview | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
-| google/lyria-3-pro-preview | Google: Lyria 3 Pro Preview | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
+| google/lyria-3-clip-preview | Google: Lyria 3 Clip Preview | 1,048,576 | $0.0000 | $0.0000 | $0.040000 | ⚠️ | ∞ |
+| google/lyria-3-pro-preview | Google: Lyria 3 Pro Preview | 1,048,576 | $0.0000 | $0.0000 | $0.080000 | ⚠️ | ∞ |
 | meta/muse-ember-1.1:free | Meta: Muse Ember 1.1 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | z-ai/glm-5.3:free | Z.ai: GLM 5.3 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | ~z-ai/glm-latest:free | Z.ai: GLM Latest (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
