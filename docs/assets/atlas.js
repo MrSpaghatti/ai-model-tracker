@@ -168,13 +168,19 @@
             tip.innerHTML = row;
             tip.style.display = 'block';
             var wrap = canvas.parentElement.getBoundingClientRect();
-            var tx = pending.x - wrap.left, ty = pending.y - wrap.top;
+            var tx = pending.cx - wrap.left, ty = pending.cy - wrap.top;
             tip.style.left = Math.min(tx + 14, wrap.width - 160) + 'px';
             tip.style.top = Math.max(ty - 10, 4) + 'px';
         }
 
         canvas.addEventListener('mousemove', function (e) {
-            pending = { x: e.clientX, y: e.clientY };
+            // nearestIndex() works in canvas-LOCAL CSS px (0..plotW, matching the
+            // space draw() paints in). clientX/clientY are VIEWPORT coords, so
+            // subtracting the canvas offset is what keeps the hit-test under the
+            // cursor; without it every lookup is shifted by the canvas position.
+            var rect = canvas.getBoundingClientRect();
+            pending = { x: e.clientX - rect.left, y: e.clientY - rect.top,
+                        cx: e.clientX, cy: e.clientY };
             if (!raf) { raf = true; requestAnimationFrame(apply); }
         });
         canvas.addEventListener('mouseleave', function () {
