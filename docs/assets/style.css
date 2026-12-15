@@ -1449,6 +1449,52 @@ footer a:hover {
   max-width: 220px;
 }
 
+.atlas-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem 1rem;
+    max-width: 1080px;
+    margin: 0 auto 0.75rem;
+    padding: 0 1rem;
+}
+.atlas-seg {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.atlas-seg button {
+    border: 0;
+    background: var(--surface);
+    color: inherit;
+    font: inherit;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    min-width: 2.2rem;
+    cursor: pointer;
+}
+.atlas-seg button + button { border-left: 1px solid var(--border); }
+.atlas-seg button:hover { color: var(--accent); }
+.atlas-ctl {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+}
+.atlas-ctl select {
+    font: inherit;
+    padding: 0.25rem 0.4rem;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--surface);
+    color: inherit;
+}
+.atlas-check input { accent-color: var(--accent); }
+.atlas-hint { margin-left: auto; font-size: 0.78rem; opacity: 0.7; }
+.atlas-wrap canvas { touch-action: none; cursor: grab; }
+.atlas-wrap canvas:active { cursor: grabbing; }
+
 .atlas-mine-key {
   display: inline-flex;
   align-items: center;

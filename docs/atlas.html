@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Model Atlas (Theta) - AI Model Price Tracker</title>
-    <link rel="stylesheet" href="assets/style.css?v=d220bd66e3">
+    <link rel="stylesheet" href="assets/style.css?v=d5cd56c6ae">
 </head>
 <body>
     <header>
@@ -40,8 +40,27 @@
 
         <div class="page-header">
             <div id="atlas-legend" class="atlas-legend"></div>
-            <p class="note">Hover a point for its labels. Click a domain to isolate it; click again to reset.
+            <p class="note">Scroll to zoom, drag to pan, double-click to reset. Click a legend chip to isolate a
+                group and the view re-fits to it; use <strong>colour by</strong> to re-organise the map by domain,
+                task group, or model type.
                 <span class="atlas-mine-key"><span class="ring"></span>ringed = a model we fingerprinted ourselves</span></p>
+        </div>
+
+        <div class="atlas-controls">
+            <div class="atlas-seg">
+                <button id="atlas-zoom-in" type="button" aria-label="Zoom in">+</button>
+                <button id="atlas-zoom-out" type="button" aria-label="Zoom out">&minus;</button>
+                <button id="atlas-reset" type="button" aria-label="Fit to view">Fit</button>
+            </div>
+            <label class="atlas-ctl">colour by
+                <select id="atlas-colorby">
+                    <option value="domain">Domain</option>
+                    <option value="task">Task group</option>
+                    <option value="type">Model type</option>
+                </select>
+            </label>
+            <label class="atlas-ctl atlas-check"><input type="checkbox" id="atlas-onlymine"> show only my models</label>
+            <span class="atlas-hint">scroll = zoom &middot; drag = pan &middot; dbl-click = reset</span>
         </div>
 
         <div class="atlas-wrap">
@@ -76,9 +95,9 @@
         <p><a href="https://github.com/MrSpaghatti/ai-model-tracker" target="_blank" rel="noopener noreferrer">GitHub</a></p>
     </footer>
 
-    <script src="assets/shared.js?v=d220bd66e3" defer></script>
-    <script src="assets/nav.js?v=d220bd66e3" defer></script>
-    <script src="assets/atlas.js?v=d220bd66e3" defer></script>
-    <script src="assets/boot.js?v=d220bd66e3" defer></script>
+    <script src="assets/shared.js?v=d5cd56c6ae" defer></script>
+    <script src="assets/nav.js?v=d5cd56c6ae" defer></script>
+    <script src="assets/atlas.js?v=d5cd56c6ae" defer></script>
+    <script src="assets/boot.js?v=d5cd56c6ae" defer></script>
 </body>
 </html>
