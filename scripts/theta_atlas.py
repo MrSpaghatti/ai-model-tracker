@@ -226,6 +226,23 @@ def build_map(scale: str, out: Path, max_points: int) -> None:
     mine = build_overlay(fit, latent, domains, tasks, types)
     print(f"overlaid {len(mine)} of our own models", file=sys.stderr)
 
+    # Coverage of the population's labelled clusters by the models WE fingerprinted.
+    # Recomputed on every rebuild, so the atlas stats grow as we encode more models.
+    anchored_types = sorted({m["nn_type"] for m in mine if m.get("nn_type")})
+    type_counts = counts(types)
+    typed_total = sum(type_counts.values()) or 1
+    typed_hits = sum(type_counts.get(t, 0) for t in anchored_types)
+    cosines = sorted(float(m["nn_cos"]) for m in mine if m.get("nn_cos") is not None)
+    anchors = {
+        "fingerprinted": len(mine),
+        "types_anchored": len(anchored_types),
+        "types_total": len(type_vocab),
+        "domains_anchored": len({m["nn_domain"] for m in mine if m.get("nn_domain")}),
+        "domains_total": len(dom_vocab),
+        "typed_coverage": round(typed_hits / typed_total, 4),
+        "median_nn_cos": (round(cosines[len(cosines) // 2], 4) if cosines else None),
+    }
+
     doc = {
         "version": 1,
         "generated_at": _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -246,6 +263,7 @@ def build_map(scale: str, out: Path, max_points: int) -> None:
         "stats": {
             "nn_same_domain": round(nn_same_domain, 4),
             "nn_same_task_group": round(nn_same_task, 4),
+            "anchors": anchors,
         },
         "points": points,
         "mine": mine,

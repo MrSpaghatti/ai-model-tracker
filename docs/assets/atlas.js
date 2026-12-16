@@ -433,11 +433,21 @@
             card('Models in the map', state.doc.shown.toLocaleString(), 'of ' + state.doc.total.toLocaleString() + ' in the pool') +
             card('Nearest neighbour is same domain', (s.nn_same_domain * 100).toFixed(1) + '%', 'the headline clustering result') +
             card('Same task group', (s.nn_same_task_group * 100).toFixed(1) + '%', 'generative / discriminative');
-        if (state.mine && state.mine.length) {
-            cards += card('Fingerprinted by us', String(state.mine.length),
-                'named models pinned on the anonymous map');
+        var a = s.anchors || {};
+        var nMeta = (state.mine && state.mine.length) || a.fingerprinted || 0;
+        if (nMeta) {
+            var sub = 'named models pinned on the anonymous map';
+            if (a.median_nn_cos != null) sub += ' · median nn cos ' + a.median_nn_cos.toFixed(3);
+            cards += card('Fingerprinted by us', String(nMeta), sub);
+            if (a.types_anchored) {
+                cards += card('Clusters anchored', a.types_anchored + ' / ' + a.types_total,
+                    (a.typed_coverage * 100).toFixed(1) + '% of typed models covered · ' +
+                    a.domains_anchored + ' / ' + a.domains_total + ' domains');
+            }
         }
         el.innerHTML = cards;
+        var tot = document.getElementById('atlas-total');
+        if (tot) tot.textContent = state.doc.total.toLocaleString();
         document.getElementById('atlas-scale').textContent = 'Theta-' + state.doc.scale;
         document.getElementById('atlas-projection').textContent = state.doc.projection;
     }
