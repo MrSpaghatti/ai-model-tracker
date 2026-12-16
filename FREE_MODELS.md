@@ -6,6 +6,7 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | --- | --- | ---: | ---: | ---: | ---: | :---: | ---: |
 | google/lyria-3-clip-preview | Google: Lyria 3 Clip Preview | 1,048,576 | $0.0000 | $0.0000 | $0.040000 | ⚠️ | ∞ |
 | google/lyria-3-pro-preview | Google: Lyria 3 Pro Preview | 1,048,576 | $0.0000 | $0.0000 | $0.080000 | ⚠️ | ∞ |
+| google/lyria-4 | Google: Lyria 4 | 1,048,576 | $0.0000 | $0.0000 | $0.100000 | ⚠️ | ∞ |
 | meta/muse-ember-1.1:free | Meta: Muse Ember 1.1 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | z-ai/glm-5.3:free | Z.ai: GLM 5.3 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | ~z-ai/glm-latest:free | Z.ai: GLM Latest (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
@@ -20,5 +21,6 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | ~recursive/flint-latest:free | Recursive: Flint Latest (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | NVIDIA: Nemotron 3 Nano Omni (free) | 256,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | openrouter/free | Free Models Router | 200,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
+| scaledown/toolcall-fast:free | ScaleDown: Toolcall Fast (free) | 100,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 
 > **Moderated**: ✅ means the top provider reports content moderation, which usually lowers the chance that raw prompts/outputs are used for training workflows. ⚠️ means the provider does not report moderation here, so treat the model as higher-risk for sensitive data.
