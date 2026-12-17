@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T18:20:16Z",
+  "generated_at": "2026-12-17T06:20:17Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -14999,7 +14999,7 @@
     {
       "model_id": "qwen/qwen3.5-397b-a17b",
       "from_date": "2026-12-13T18:20:44Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.0000006,
       "completion_price": 0.0000036
     },
@@ -15279,7 +15279,7 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "from_date": "2026-12-15T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 5e-8,
       "completion_price": 0.0000002
     },
@@ -15307,7 +15307,7 @@
     {
       "model_id": "reflection/beam-1.0-501b-a23b",
       "from_date": "2026-12-15T06:20:21Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.0000003,
       "completion_price": 0.000001
     },
@@ -15391,7 +15391,7 @@
     {
       "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
       "from_date": "2026-12-15T18:20:58Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.0000005,
       "completion_price": 0.0000022
     },
@@ -15475,7 +15475,7 @@
     {
       "model_id": "qwen/qwen3.8-flash-next",
       "from_date": "2026-12-16T06:20:58Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.00000015,
       "completion_price": 0.0000005
     },
@@ -15517,21 +15517,21 @@
     {
       "model_id": "z-ai/glm-5.1",
       "from_date": "2026-12-16T06:20:58Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.0000009394,
       "completion_price": 0.0000029524
     },
     {
       "model_id": "juice/juice-1",
       "from_date": "2026-12-16T06:20:58Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.000004,
       "completion_price": 0.000022
     },
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
@@ -15545,14 +15545,14 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 3.6e-8,
       "completion_price": 0.0000005
     },
     {
       "model_id": "~deepseek/deepseek-flash-latest",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 3.6e-8,
       "completion_price": 0.0000005
     },
@@ -15566,21 +15566,21 @@
     {
       "model_id": "deepseek/deepseek-v4-pro",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.00000078599,
       "completion_price": 0.0000015594
     },
     {
       "model_id": "deepseek/deepseek-v4-pro-0813",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.00000066,
       "completion_price": 0.00000198
     },
     {
       "model_id": "~deepseek/deepseek-pro-latest",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-17T06:20:17Z",
       "prompt_price": 0.00000066,
       "completion_price": 0.00000198
     },
@@ -15604,6 +15604,90 @@
       "to_date": null,
       "prompt_price": 0.00000021,
       "completion_price": 0.0000019
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 5e-8,
+      "completion_price": 0.00000015
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 3.4e-8,
+      "completion_price": 0.00000046
+    },
+    {
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 3.4e-8,
+      "completion_price": 0.00000046
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "reflection/beam-1.0-501b-a23b",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.00000026,
+      "completion_price": 0.000001
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.000000888188,
+      "completion_price": 0.0000015082
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396
+    },
+    {
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396
+    },
+    {
+      "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.0000003,
+      "completion_price": 0.0000012
+    },
+    {
+      "model_id": "qwen/qwen3.5-397b-a17b",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.00000045,
+      "completion_price": 0.000003
+    },
+    {
+      "model_id": "z-ai/glm-5.1",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.0000014,
+      "completion_price": 0.0000044
+    },
+    {
+      "model_id": "juice/juice-1",
+      "from_date": "2026-12-17T06:20:17Z",
+      "to_date": null,
+      "prompt_price": 0.0000032,
+      "completion_price": 0.0000176
     }
   ]
 }
