@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T06:20:23Z",
+  "generated_at": "2026-12-18T18:20:23Z",
   "boards": [
     {
       "id": "vision",
@@ -11100,6 +11100,17 @@
             },
             {
               "rank": 39,
+              "model": "Nondual-Observer/Whisper-Large-v3-DOT-Cuckoo",
+              "org": "Nondual-Observer",
+              "score": 8.16,
+              "detail": "RTFx 686.44",
+              "license": "cuckoo-non-commercial-research-1.0",
+              "size": "1.54",
+              "or_id": "",
+              "link": "https://huggingface.co/Nondual-Observer/Whisper-Large-v3-DOT-Cuckoo"
+            },
+            {
+              "rank": 40,
               "model": "openai/whisper-large-v3  🌎",
               "org": "openai",
               "score": 8.24,
@@ -11110,7 +11121,7 @@
               "link": "https://huggingface.co/openai/whisper-large-v3"
             },
             {
-              "rank": 40,
+              "rank": 41,
               "model": "mistralai/Voxtral-Mini-3B-2507  🌎",
               "org": "mistralai",
               "score": 8.32,
@@ -11121,7 +11132,7 @@
               "link": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
             },
             {
-              "rank": 41,
+              "rank": 42,
               "model": "voxnexusai/VoxNexus-ASR-en-24M-v1 PARETO",
               "org": "voxnexusai",
               "score": 8.38,
@@ -11132,7 +11143,7 @@
               "link": "https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1"
             },
             {
-              "rank": 42,
+              "rank": 43,
               "model": "nvidia/canary-1b-v2  🌎",
               "org": "nvidia",
               "score": 8.43,
@@ -11143,7 +11154,7 @@
               "link": "https://huggingface.co/nvidia/canary-1b-v2"
             },
             {
-              "rank": 43,
+              "rank": 44,
               "model": "OpenLLM-France/Luciole-8B-Audio-1.0  🌎",
               "org": "OpenLLM-France",
               "score": 8.73,
@@ -11154,7 +11165,7 @@
               "link": "https://huggingface.co/OpenLLM-France/Luciole-8B-Audio-1.0"
             },
             {
-              "rank": 44,
+              "rank": 45,
               "model": "openai/whisper-large-v3-turbo  🌎",
               "org": "openai",
               "score": 8.75,
@@ -11165,7 +11176,7 @@
               "link": "https://huggingface.co/openai/whisper-large-v3-turbo"
             },
             {
-              "rank": 45,
+              "rank": 46,
               "model": "espnet/owsm_ctc_v4_1B",
               "org": "espnet",
               "score": 9.26,
@@ -11176,7 +11187,7 @@
               "link": "https://huggingface.co/espnet/owsm_ctc_v4_1B"
             },
             {
-              "rank": 46,
+              "rank": 47,
               "model": "voxnexusai/VoxNexus-ASR-en-24M-v1-streaming PARETO",
               "org": "voxnexusai",
               "score": 9.41,
@@ -11187,7 +11198,7 @@
               "link": "https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1"
             },
             {
-              "rank": 47,
+              "rank": 48,
               "model": "hf-audio/omniasr-llm-7b-v2  🌎",
               "org": "hf-audio",
               "score": 9.51,
@@ -11198,7 +11209,7 @@
               "link": "https://huggingface.co/hf-audio/omniasr-llm-7b-v2"
             },
             {
-              "rank": 48,
+              "rank": 49,
               "model": "microsoft/VibeVoice-ASR-HF  🌎",
               "org": "microsoft",
               "score": 9.54,
@@ -11209,7 +11220,7 @@
               "link": "https://huggingface.co/microsoft/VibeVoice-ASR-HF"
             },
             {
-              "rank": 49,
+              "rank": 50,
               "model": "mistralai/Voxtral-Mini-4B-Realtime-2602  🌎",
               "org": "mistralai",
               "score": 9.72,
@@ -11220,7 +11231,7 @@
               "link": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
             },
             {
-              "rank": 50,
+              "rank": 51,
               "model": "soundsgoodai/Zipformer-cr-ctc-transducer-XL-290M (fast-gpu-asr, ctc_greedy_search)",
               "org": "soundsgoodai",
               "score": 9.95,
@@ -11231,7 +11242,7 @@
               "link": "https://github.com/SoundsGoodAI/fast-gpu-asr"
             },
             {
-              "rank": 51,
+              "rank": 52,
               "model": "futo-org/asr4all-l",
               "org": "futo-org",
               "score": 9.97,
@@ -11242,7 +11253,7 @@
               "link": "https://huggingface.co/futo-org/asr4all-l"
             },
             {
-              "rank": 52,
+              "rank": 53,
               "model": "qvac/TranscribePsy-250M-EU-sub  🌎",
               "org": "qvac",
               "score": 10.48,
@@ -11253,7 +11264,7 @@
               "link": "https://huggingface.co/qvac/TranscribePsy-250M-EU-sub"
             },
             {
-              "rank": 53,
+              "rank": 54,
               "model": "abr-ai/niagara-84m-batch.en",
               "org": "abr-ai",
               "score": 10.9,
@@ -11264,7 +11275,7 @@
               "link": "https://huggingface.co/abr-ai/niagara-84m-batch.en"
             },
             {
-              "rank": 54,
+              "rank": 55,
               "model": "nvidia/nemotron-3.5-asr-streaming-0.6b  🌎",
               "org": "nvidia",
               "score": 11.09,
@@ -11275,7 +11286,7 @@
               "link": "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
             },
             {
-              "rank": 55,
+              "rank": 56,
               "model": "google/gemma-4-E4B-it  🌎",
               "org": "google",
               "score": 13.2,
@@ -11286,7 +11297,7 @@
               "link": "https://huggingface.co/google/gemma-4-E4B-it"
             },
             {
-              "rank": 56,
+              "rank": 57,
               "model": "hf-audio/omniasr-ctc-7b-v2  🌎",
               "org": "hf-audio",
               "score": 13.28,
@@ -11295,6 +11306,17 @@
               "size": "6.51",
               "or_id": "",
               "link": "https://huggingface.co/hf-audio/omniasr-ctc-7b-v2"
+            },
+            {
+              "rank": 58,
+              "model": "TelegramMessenger/TinyASR PARETO 🌎",
+              "org": "TelegramMessenger",
+              "score": 15.07,
+              "detail": "RTFx 438.3",
+              "license": "gpl-3.0",
+              "size": "0.06",
+              "or_id": "",
+              "link": "https://huggingface.co/TelegramMessenger/TinyASR"
             }
           ]
         }
