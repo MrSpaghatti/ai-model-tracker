@@ -13,11 +13,12 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | qwen/qwen4-35b-a3b | Qwen: Qwen4 35B A3B | 1,048,576 | $0.0200 | $0.1500 | - | ⚠️ | 123,361,882,353 |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek: DeepSeek V4.1 Flash 1017 (batch) | 1,048,576 | $0.0350 | $0.1490 | - | ⚠️ | 113,975,652,174 |
 | deepseek/deepseek-v4-flash-0731:batch | DeepSeek: DeepSeek V4 Flash 0731 (batch) | 1,048,576 | $0.0480 | $0.1440 | - | ⚠️ | 109,226,666,667 |
+| deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1,048,576 | $0.0500 | $0.1500 | - | ⚠️ | 104,857,600,000 |
 | deepseek/deepseek-v4.1-flash:batch | DeepSeek: DeepSeek V4.1 Flash (batch) | 1,048,576 | $0.0500 | $0.1500 | - | ⚠️ | 104,857,600,000 |
 | qwen/qwen4-35b-a3b:tee | Qwen: Qwen4 35B A3B (TEE) | 1,048,576 | $0.0290 | $0.1750 | - | ✅ | 102,801,568,627 |
+| qwen/qwen4-35b-a3b:batch | Qwen: Qwen4 35B A3B (batch) | 1,048,576 | $0.0300 | $0.1800 | - | ⚠️ | 99,864,380,952 |
 | z-ai/glm-5.3-flash | Z.ai: GLM 5.3 Flash | 1,048,576 | $0.0420 | $0.1840 | - | ⚠️ | 92,794,336,283 |
 | ~z-ai/glm-flash-latest | Z.ai: GLM Flash Latest | 1,048,576 | $0.0420 | $0.1840 | - | ⚠️ | 92,794,336,283 |
-| deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1,048,576 | $0.0480 | $0.1900 | - | ⚠️ | 88,115,630,252 |
 | deepseek/deepseek-v4-flash-0731 | DeepSeek: DeepSeek V4 Flash 0731 | 1,048,576 | $0.0600 | $0.1800 | - | ⚠️ | 87,381,333,333 |
 | ~deepseek/deepseek-v4-flash-latest | DeepSeek: DeepSeek V4 Flash Latest | 1,048,576 | $0.0600 | $0.1800 | - | ⚠️ | 87,381,333,333 |
 | deepseek/deepseek-v4-flash | DeepSeek: DeepSeek V4 Flash 0423 | 1,048,576 | $0.0900 | $0.1800 | - | ⚠️ | 77,672,296,296 |
@@ -31,6 +32,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | inclusionai/ling-3.0-flash | inclusionAI: Ling 3.0 Flash | 262,144 | $0.0210 | $0.0630 | - | ⚠️ | 62,415,238,095 |
 | qwen/qwen3.5-flash-02-23 | Qwen: Qwen3.5-Flash | 1,000,000 | $0.0650 | $0.2600 | - | ⚠️ | 61,538,461,538 |
 | tencent/hy4-flash | Tencent: Hy4 flash | 1,048,576 | $0.0700 | $0.2810 | - | ⚠️ | 59,747,920,228 |
+| minimax/minimax-m3.1-flash | MiniMax: MiniMax M3.1 Flash | 1,048,576 | $0.0750 | $0.3000 | - | ⚠️ | 55,924,053,333 |
 | meta/muse-ember-1.1 | Meta: Muse Ember 1.1 | 1,048,576 | $0.0700 | $0.3500 | - | ✅ | 49,932,190,476 |
 | xiaomi/mimo-v2.6-flash | Xiaomi: MiMo-V2.6-Flash | 1,048,576 | $0.1400 | $0.2800 | - | ⚠️ | 49,932,190,476 |
 | nvidia/nemotron-3.5-lightning | NVIDIA: Nemotron 3.5 Lightning | 262,144 | $0.0200 | $0.0960 | - | ⚠️ | 45,197,241,379 |
@@ -53,14 +55,13 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | nvidia/nemotron-3.5-super-vl | NVIDIA: Nemotron 3.5 Super VL | 1,048,576 | $0.1500 | $0.4700 | - | ⚠️ | 33,825,032,258 |
 | anthropic/claude-haiku-5.5 | Anthropic: Claude Haiku 5.5 | 1,000,000 | $0.1000 | $0.5000 | - | ✅ | 33,333,333,333 |
 | ~anthropic/claude-haiku-latest | Anthropic: Claude Haiku Latest | 1,000,000 | $0.1000 | $0.5000 | - | ✅ | 33,333,333,333 |
+| deepseek/deepseek-v4.1-flash-1214 | DeepSeek: DeepSeek V4.1 Flash 1214 | 1,048,576 | $0.0340 | $0.6000 | - | ⚠️ | 33,078,107,256 |
+| ~deepseek/deepseek-flash-latest | DeepSeek: DeepSeek Flash Latest | 1,048,576 | $0.0340 | $0.6000 | - | ⚠️ | 33,078,107,256 |
 | thinkingmachines/inkling-2-small | Thinking Machines: Inkling 2 Small | 1,048,576 | $0.1500 | $0.5000 | - | ⚠️ | 32,263,876,923 |
 | qwen/qwen3.8-flash | Qwen: Qwen3.8 Flash | 1,000,000 | $0.1500 | $0.4700 | - | ⚠️ | 32,258,064,516 |
 | qwen/qwen3.8-omni-flash | Qwen: Qwen3.8 Omni Flash | 1,000,000 | $0.1500 | $0.4700 | - | ⚠️ | 32,258,064,516 |
 | openai/gpt-5.6-luna-pro:batch | OpenAI: GPT-5.6 Luna Pro (batch) | 1,050,000 | $0.1000 | $0.6000 | - | ✅ | 30,000,000,000 |
 | openai/gpt-5.6-luna:batch | OpenAI: GPT-5.6 Luna (batch) | 1,050,000 | $0.1000 | $0.6000 | - | ✅ | 30,000,000,000 |
-| minimax/minimax-m3.1-flash | MiniMax: MiniMax M3.1 Flash | 1,048,576 | $0.1500 | $0.6000 | - | ⚠️ | 27,962,026,667 |
-| deepseek/deepseek-v4.1-flash-1214 | DeepSeek: DeepSeek V4.1 Flash 1214 | 1,048,576 | $0.0340 | $0.7500 | - | ⚠️ | 26,749,387,755 |
-| ~deepseek/deepseek-flash-latest | DeepSeek: DeepSeek Flash Latest | 1,048,576 | $0.0340 | $0.7500 | - | ⚠️ | 26,749,387,755 |
 | thedrummer/unslopnemo-12b | TheDrummer: UnslopNemo 12B | 1,024,000 | $0.4000 | $0.4000 | - | ⚠️ | 25,600,000,000 |
 | prism-ml/ternary-bonsai-2-9b | PrismML: Ternary Bonsai 2 9B | 262,144 | $0.0800 | $0.1300 | - | ⚠️ | 24,966,095,238 |
 | qwen/qwen3.5-9b | Qwen: Qwen3.5-9B | 262,144 | $0.0850 | $0.1250 | - | ⚠️ | 24,966,095,238 |
@@ -94,6 +95,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | mistralai/mistral-small-2603:batch | Mistral: Mistral Small 4 (batch) | 262,144 | $0.0750 | $0.3000 | - | ⚠️ | 13,981,013,333 |
 | upstage/solar-pro4 | Upstage: Solar Pro 4 | 524,288 | $0.1500 | $0.6000 | - | ⚠️ | 13,981,013,333 |
 | deepseek/deepseek-v4.1-flash-1017:tee | DeepSeek: DeepSeek V4.1 Flash 1017 (TEE) | 1,048,576 | $0.3000 | $1.2000 | - | ⚠️ | 13,981,013,333 |
+| meta/muse-glimmer-1.5 | Meta: Muse Glimmer 1.5 | 1,048,576 | $0.3000 | $1.2000 | - | ⚠️ | 13,981,013,333 |
 | minimax/minimax-m3 | MiniMax: MiniMax M3 | 1,048,576 | $0.3000 | $1.2000 | - | ⚠️ | 13,981,013,333 |
 | xiaomi/mimo-v2.6-flash-mopd | Xiaomi: MiMo-V2.6-Flash-MOPD | 1,048,576 | $0.5000 | $1.0000 | - | ⚠️ | 13,981,013,333 |
 | z-ai/glm-5.3:batch | Z.ai: GLM 5.3 (batch) | 1,048,576 | $0.2800 | $1.2490 | - | ⚠️ | 13,715,840,419 |
@@ -164,7 +166,6 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | qwen/qwen3-coder-next | Qwen: Qwen3 Coder Next | 262,144 | $0.1200 | $0.8000 | - | ⚠️ | 5,698,782,609 |
 | z-ai/glm-4.7-flash | Z.ai: GLM 4.7 Flash | 131,072 | $0.0605 | $0.4000 | - | ⚠️ | 5,692,595,005 |
 | stepfun/step-5 | StepFun: Step 5 | 1,048,576 | $1.0000 | $2.7000 | - | ⚠️ | 5,667,978,378 |
-| qwen/qwen3.6-35b-a3b | Qwen: Qwen3.6 35B A3B | 262,144 | $0.1110 | $0.8350 | - | ⚠️ | 5,542,156,448 |
 | openai/gpt-5.4-nano | OpenAI: GPT-5.4 Nano | 400,000 | $0.2000 | $1.2500 | - | ✅ | 5,517,241,379 |
 | inclusionai/lingsante-3.1-air-vl | inclusionAI: LingSante 3.1 Air VL | 131,072 | $0.1200 | $0.3600 | - | ⚠️ | 5,461,333,333 |
 | minimax/minimax-m4 | MiniMax: MiniMax M4 | 1,048,576 | $0.8000 | $3.1000 | - | ⚠️ | 5,377,312,821 |
@@ -172,6 +173,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | mistralai/mistral-large-2512:batch | Mistral: Mistral Large 3 2512 (batch) | 262,144 | $0.2500 | $0.7500 | - | ⚠️ | 5,242,880,000 |
 | qwen/qwen3-vl-8b-instruct | Qwen: Qwen3 VL 8B Instruct | 262,144 | $0.2500 | $0.7500 | - | ⚠️ | 5,242,880,000 |
 | kt/midm-k-3.0-pro | KT: Mi:dm K 3.0 Pro | 261,795 | $0.2000 | $0.8000 | - | ⚠️ | 5,235,900,000 |
+| qwen/qwen3.6-35b-a3b | Qwen: Qwen3.6 35B A3B | 262,144 | $0.1200 | $0.9000 | - | ⚠️ | 5,140,078,431 |
 | deepseek/deepseek-v3.2 | DeepSeek: DeepSeek V3.2 | 163,840 | $0.2600 | $0.3800 | - | ⚠️ | 5,120,000,000 |
 | mistralai/mistral-small-24b-instruct-2501 | Mistral: Mistral Small 3 | 32,768 | $0.0500 | $0.0800 | - | ⚠️ | 5,041,230,769 |
 | openai/gpt-oss-safeguard-20b | OpenAI: gpt-oss-safeguard-20b | 131,072 | $0.1700 | $0.3600 | - | ⚠️ | 4,946,113,208 |

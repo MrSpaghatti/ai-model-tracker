@@ -99,9 +99,9 @@ _No matching models found._
 | --- | --- | ---: | ---: | ---: | :---: | ---: |
 | qwen/qwen4-35b-a3b | Qwen: Qwen4 35B A3B | 1,048,576 | $0.0200 | $0.1500 | ⚠️ | 123,361,882,353 |
 | qwen/qwen4-35b-a3b:tee | Qwen: Qwen4 35B A3B (TEE) | 1,048,576 | $0.0290 | $0.1750 | ✅ | 102,801,568,627 |
+| qwen/qwen4-35b-a3b:batch | Qwen: Qwen4 35B A3B (batch) | 1,048,576 | $0.0300 | $0.1800 | ⚠️ | 99,864,380,952 |
 | google/gemma-4-26b-a4b-it:tee | Google: Gemma 4 26B A4B  (TEE) | 262,144 | $0.0320 | $0.1170 | ✅ | 35,187,114,094 |
 | mistralai/ministral-8b-2512:batch | Mistral: Ministral 3 8B 2512 (batch) | 262,144 | $0.0750 | $0.0750 | ⚠️ | 34,952,533,333 |
-| thedrummer/unslopnemo-12b | TheDrummer: UnslopNemo 12B | 1,024,000 | $0.4000 | $0.4000 | ⚠️ | 25,600,000,000 |
 
 ## Top 5 Models for ~48 GB VRAM
 
@@ -109,7 +109,7 @@ _No matching models found._
 | --- | --- | ---: | ---: | ---: | :---: | ---: |
 | qwen/qwen4-35b-a3b | Qwen: Qwen4 35B A3B | 1,048,576 | $0.0200 | $0.1500 | ⚠️ | 123,361,882,353 |
 | qwen/qwen4-35b-a3b:tee | Qwen: Qwen4 35B A3B (TEE) | 1,048,576 | $0.0290 | $0.1750 | ✅ | 102,801,568,627 |
+| qwen/qwen4-35b-a3b:batch | Qwen: Qwen4 35B A3B (batch) | 1,048,576 | $0.0300 | $0.1800 | ⚠️ | 99,864,380,952 |
 | google/gemma-4-26b-a4b-it:tee | Google: Gemma 4 26B A4B  (TEE) | 262,144 | $0.0320 | $0.1170 | ✅ | 35,187,114,094 |
 | mistralai/ministral-8b-2512:batch | Mistral: Ministral 3 8B 2512 (batch) | 262,144 | $0.0750 | $0.0750 | ⚠️ | 34,952,533,333 |
-| thedrummer/unslopnemo-12b | TheDrummer: UnslopNemo 12B | 1,024,000 | $0.4000 | $0.4000 | ⚠️ | 25,600,000,000 |
 
