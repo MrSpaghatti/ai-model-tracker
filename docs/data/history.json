@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T18:20:25Z",
+  "generated_at": "2026-12-20T06:20:26Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -13235,7 +13235,7 @@
     {
       "model_id": "moonshotai/kimi-k2.5",
       "from_date": "2026-12-03T06:20:17Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 0.0000005,
       "completion_price": 0.0000025
     },
@@ -13858,7 +13858,7 @@
     {
       "model_id": "google/gemma-3-27b-it",
       "from_date": "2026-12-07T06:20:13Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 8e-8,
       "completion_price": 0.00000016
     },
@@ -15587,7 +15587,7 @@
     {
       "model_id": "qwen/qwen3.5-35b-a3b",
       "from_date": "2026-12-16T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 6.5e-8,
       "completion_price": 0.00000075
     },
@@ -15734,7 +15734,7 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
       "from_date": "2026-12-17T18:20:16Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 0.0000001,
       "completion_price": 0.0000004
     },
@@ -16287,7 +16287,7 @@
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-19T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
@@ -16315,9 +16315,51 @@
     {
       "model_id": "qwen/qwen3.6-35b-a3b",
       "from_date": "2026-12-19T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-20T06:20:26Z",
       "prompt_price": 0.00000012,
       "completion_price": 0.0000009
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 9.8e-8,
+      "completion_price": 0.000000294
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "qwen/qwen3.6-35b-a3b",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.000000117,
+      "completion_price": 0.000000878
+    },
+    {
+      "model_id": "google/gemma-3-27b-it",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 8e-8,
+      "completion_price": 0.00000045
+    },
+    {
+      "model_id": "qwen/qwen3.5-35b-a3b",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.000001
+    },
+    {
+      "model_id": "moonshotai/kimi-k2.5",
+      "from_date": "2026-12-20T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.0000006,
+      "completion_price": 0.000003
     }
   ]
 }
