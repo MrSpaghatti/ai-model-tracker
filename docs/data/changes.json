@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T06:20:16Z",
+  "generated_at": "2026-12-21T18:20:17Z",
   "window_days": 30,
   "changes": {
     "google/gemma-4-26b-a4b-it:free": {
@@ -355,17 +355,6 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-10T18:20:04Z"
     },
-    "deepseek/deepseek-v4.1-flash-1214:batch": {
-      "pct": -9.999999999999996,
-      "pctCompletion": -4.499999999999991,
-      "from": 0.049999999999999996,
-      "to": 0.045,
-      "fromCompletion": 0.19999999999999998,
-      "toCompletion": 0.191,
-      "spanDays": 6,
-      "compareDate": "2026-12-15",
-      "fromDate": "2026-12-15T06:20:21Z"
-    },
     "deepseek/deepseek-v4-flash-0731": {
       "pct": 35.44018058690745,
       "pctCompletion": -40.0,
@@ -387,6 +376,17 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-20T18:20:59Z"
+    },
+    "deepseek/deepseek-v4.1-flash-1214:batch": {
+      "pct": -9.999999999999996,
+      "pctCompletion": -1.999999999999988,
+      "from": 0.049999999999999996,
+      "to": 0.045,
+      "fromCompletion": 0.19999999999999998,
+      "toCompletion": 0.196,
+      "spanDays": 6,
+      "compareDate": "2026-12-15",
+      "fromDate": "2026-12-15T06:20:21Z"
     },
     "deepseek/deepseek-v4-flash": {
       "pct": 0.0,
@@ -508,6 +508,17 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-17T06:20:55Z"
+    },
+    "minimax/minimax-m3.1-flash": {
+      "pct": 0.0,
+      "pctCompletion": 0.0,
+      "from": 0.075,
+      "to": 0.075,
+      "fromCompletion": 0.3,
+      "toCompletion": 0.3,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-20T18:20:59Z"
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "pct": -34.666666666666664,
@@ -828,28 +839,6 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-20T06:20:42Z"
     },
-    "qwen/qwen3.5-9b": {
-      "pct": -55.88235294117647,
-      "pctCompletion": -56.00000000000001,
-      "from": 0.16999999999999998,
-      "to": 0.075,
-      "fromCompletion": 0.25,
-      "toCompletion": 0.11,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-19T06:20:24Z"
-    },
-    "minimax/minimax-m3.1-flash": {
-      "pct": 100.0,
-      "pctCompletion": 100.0,
-      "from": 0.075,
-      "to": 0.15,
-      "fromCompletion": 0.3,
-      "toCompletion": 0.6,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-20T18:20:59Z"
-    },
     "thedrummer/unslopnemo-12b": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -871,6 +860,17 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "qwen/qwen3.5-9b": {
+      "pct": -50.0,
+      "pctCompletion": -50.0,
+      "from": 0.16999999999999998,
+      "to": 0.08499999999999999,
+      "fromCompletion": 0.25,
+      "toCompletion": 0.125,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-19T06:20:24Z"
     },
     "deepseek/deepseek-v4-flash-vision-exp": {
       "pct": -51.0,
@@ -1147,17 +1147,6 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-10T22:11:07Z"
     },
-    "z-ai/glm-5.3": {
-      "pct": -0.28612303290415697,
-      "pctCompletion": 0.0,
-      "from": 0.0699,
-      "to": 0.0697,
-      "fromCompletion": 1.4,
-      "toCompletion": 1.4,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-16T06:20:37Z"
-    },
     "inference-net/schematron-v2-turbo": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -1333,6 +1322,17 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "z-ai/glm-5.3": {
+      "pct": 10.729613733905587,
+      "pctCompletion": 11.00000000000001,
+      "from": 0.0699,
+      "to": 0.07740000000000001,
+      "fromCompletion": 1.4,
+      "toCompletion": 1.554,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-16T06:20:37Z"
     },
     "openai/gpt-oss-120b": {
       "pct": -58.88888888888889,
@@ -1642,6 +1642,17 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-05-01T04:56:56Z"
     },
+    "deepseek/deepseek-v4-pro": {
+      "pct": -5.907777777777771,
+      "pctCompletion": 1.5200000000000102,
+      "from": 0.8999999999999999,
+      "to": 0.84683,
+      "fromCompletion": 1.5,
+      "toCompletion": 1.5228000000000002,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-13T06:20:45Z"
+    },
     "qwen/qwen3.6-plus": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -1652,17 +1663,6 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-05-01T04:56:56Z"
-    },
-    "deepseek/deepseek-v4-pro": {
-      "pct": -1.3124444444444372,
-      "pctCompletion": 0.5466666666666657,
-      "from": 0.8999999999999999,
-      "to": 0.888188,
-      "fromCompletion": 1.5,
-      "toCompletion": 1.5082,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-13T06:20:45Z"
     },
     "google/gemma-4-31b-it": {
       "pct": 0.0,
@@ -1707,6 +1707,28 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-07T18:45:35Z"
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "pct": -50.0,
+      "pctCompletion": -50.0,
+      "from": 1.32,
+      "to": 0.66,
+      "fromCompletion": 3.9600000000000004,
+      "toCompletion": 1.9800000000000002,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-20T06:20:42Z"
+    },
+    "~deepseek/deepseek-pro-latest": {
+      "pct": 560.6606606606607,
+      "pctCompletion": -75.25,
+      "from": 0.0999,
+      "to": 0.66,
+      "fromCompletion": 8.0,
+      "toCompletion": 1.9800000000000002,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-20T18:20:59Z"
     },
     "meta-llama/llama-4-maverick": {
       "pct": 0.0,
@@ -2258,28 +2280,6 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-07T18:45:35Z"
     },
-    "deepseek/deepseek-v4-pro-0813": {
-      "pct": 0.0,
-      "pctCompletion": 0.0,
-      "from": 1.32,
-      "to": 1.32,
-      "fromCompletion": 3.9600000000000004,
-      "toCompletion": 3.9600000000000004,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-20T06:20:42Z"
-    },
-    "~deepseek/deepseek-pro-latest": {
-      "pct": 1221.3213213213212,
-      "pctCompletion": -50.499999999999986,
-      "from": 0.0999,
-      "to": 1.32,
-      "fromCompletion": 8.0,
-      "toCompletion": 3.9600000000000004,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-20T18:20:59Z"
-    },
     "meta/muse-spark-1.1": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -2797,28 +2797,6 @@
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-14T06:20:02Z"
     },
-    "moonshotai/kimi-k3.1-pro": {
-      "pct": -18.181818181818187,
-      "pctCompletion": -7.954545454545466,
-      "from": 0.253,
-      "to": 0.207,
-      "fromCompletion": 8.8,
-      "toCompletion": 8.1,
-      "spanDays": 30,
-      "compareDate": "2026-11-21",
-      "fromDate": "2026-11-19T06:20:24Z"
-    },
-    "~moonshotai/kimi-pro-latest": {
-      "pct": -13.857677902621731,
-      "pctCompletion": -0.6415367442316976,
-      "from": 0.2403,
-      "to": 0.207,
-      "fromCompletion": 8.1523,
-      "toCompletion": 8.1,
-      "spanDays": 21,
-      "compareDate": "2026-11-30",
-      "fromDate": "2026-11-30T18:20:19Z"
-    },
     "qwen/qwen3.8-2.4t-a95b": {
       "pct": 0.0,
       "pctCompletion": 0.0,
@@ -3005,6 +2983,28 @@
       "spanDays": 30,
       "compareDate": "2026-11-21",
       "fromDate": "2026-11-12T18:20:46Z"
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "pct": -9.1699604743083,
+      "pctCompletion": 2.1704545454545534,
+      "from": 0.253,
+      "to": 0.2298,
+      "fromCompletion": 8.8,
+      "toCompletion": 8.991000000000001,
+      "spanDays": 30,
+      "compareDate": "2026-11-21",
+      "fromDate": "2026-11-19T06:20:24Z"
+    },
+    "~moonshotai/kimi-pro-latest": {
+      "pct": -4.3695380774032495,
+      "pctCompletion": 10.287894213902838,
+      "from": 0.2403,
+      "to": 0.2298,
+      "fromCompletion": 8.1523,
+      "toCompletion": 8.991000000000001,
+      "spanDays": 21,
+      "compareDate": "2026-11-30",
+      "fromDate": "2026-11-30T18:20:19Z"
     },
     "qwen/qwen3.5-122b-a10b": {
       "pct": 0.0,
