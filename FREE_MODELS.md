@@ -7,6 +7,7 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | google/lyria-3-clip-preview | Google: Lyria 3 Clip Preview | 1,048,576 | $0.0000 | $0.0000 | $0.040000 | ⚠️ | ∞ |
 | google/lyria-3-pro-preview | Google: Lyria 3 Pro Preview | 1,048,576 | $0.0000 | $0.0000 | $0.080000 | ⚠️ | ∞ |
 | google/lyria-4 | Google: Lyria 4 | 1,048,576 | $0.0000 | $0.0000 | $0.100000 | ⚠️ | ∞ |
+| particle-ai/particle-1:free | Particle AI: Particle-1 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | prime-intellect/intellect-4:free | Prime Intellect: INTELLECT-4 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | z-ai/glm-5.3:free | Z.ai: GLM 5.3 (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | ~z-ai/glm-latest:free | Z.ai: GLM Latest (free) | 1,048,576 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
