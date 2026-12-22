@@ -6,6 +6,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | --- | --- | ---: | ---: | ---: | ---: | :---: | ---: |
 | scaledown/extract | ScaleDown: Extract | 1,000,000 | $0.0400 | $0.0000 | - | ⚠️ | 500,000,000,000 |
 | scaledown/summarize | ScaleDown: Summarize | 1,000,000 | $0.0400 | $0.0000 | - | ⚠️ | 500,000,000,000 |
+| subquadratic/subq-savant-1.5 | Subquadratic: SubQ Savant 1.5 | 4,194,304 | $0.0500 | $0.2500 | - | ⚠️ | 279,620,266,667 |
 | z-ai/glm-5.3-flash:batch | Z.ai: GLM 5.3 Flash (batch) | 1,048,576 | $0.0230 | $0.0680 | - | ⚠️ | 230,456,263,736 |
 | thinkingmachines/inkling-2-mini | Thinking Machines: Inkling 2 Mini | 1,048,576 | $0.0248 | $0.0990 | - | ⚠️ | 169,466,828,283 |
 | mistralai/mistral-5-nano | Mistral: Mistral 5 Nano | 1,048,576 | $0.0420 | $0.1200 | - | ⚠️ | 129,453,827,160 |
@@ -13,14 +14,12 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | qwen/qwen4-35b-a3b | Qwen: Qwen4 35B A3B | 1,048,576 | $0.0200 | $0.1500 | - | ⚠️ | 123,361,882,353 |
 | deepseek/deepseek-v4.1-flash-1017:batch | DeepSeek: DeepSeek V4.1 Flash 1017 (batch) | 1,048,576 | $0.0350 | $0.1490 | - | ⚠️ | 113,975,652,174 |
 | deepseek/deepseek-v4-flash-0731:batch | DeepSeek: DeepSeek V4 Flash 0731 (batch) | 1,048,576 | $0.0480 | $0.1440 | - | ⚠️ | 109,226,666,667 |
+| deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1,048,576 | $0.0450 | $0.1500 | - | ⚠️ | 107,546,256,410 |
 | deepseek/deepseek-v4.1-flash:batch | DeepSeek: DeepSeek V4.1 Flash (batch) | 1,048,576 | $0.0500 | $0.1500 | - | ⚠️ | 104,857,600,000 |
 | qwen/qwen4-35b-a3b:tee | Qwen: Qwen4 35B A3B (TEE) | 1,048,576 | $0.0290 | $0.1750 | - | ✅ | 102,801,568,627 |
 | qwen/qwen4-35b-a3b:batch | Qwen: Qwen4 35B A3B (batch) | 1,048,576 | $0.0300 | $0.1800 | - | ⚠️ | 99,864,380,952 |
-| z-ai/glm-5.3-flash | Z.ai: GLM 5.3 Flash | 1,048,576 | $0.0420 | $0.1840 | - | ⚠️ | 92,794,336,283 |
-| ~z-ai/glm-flash-latest | Z.ai: GLM Flash Latest | 1,048,576 | $0.0420 | $0.1840 | - | ⚠️ | 92,794,336,283 |
 | deepseek/deepseek-v4-flash-0731 | DeepSeek: DeepSeek V4 Flash 0731 | 1,048,576 | $0.0600 | $0.1800 | - | ⚠️ | 87,381,333,333 |
 | ~deepseek/deepseek-v4-flash-latest | DeepSeek: DeepSeek V4 Flash Latest | 1,048,576 | $0.0600 | $0.1800 | - | ⚠️ | 87,381,333,333 |
-| deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1,048,576 | $0.0450 | $0.1960 | - | ⚠️ | 87,018,755,187 |
 | deepseek/deepseek-v4-flash | DeepSeek: DeepSeek V4 Flash 0423 | 1,048,576 | $0.0900 | $0.1800 | - | ⚠️ | 77,672,296,296 |
 | openai/gpt-6-luna-pro:batch | OpenAI: GPT-6 Luna Pro (batch) | 1,050,000 | $0.0500 | $0.2500 | - | ✅ | 70,000,000,000 |
 | openai/gpt-6-luna:batch | OpenAI: GPT-6 Luna (batch) | 1,050,000 | $0.0500 | $0.2500 | - | ✅ | 70,000,000,000 |
@@ -32,11 +31,12 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | inclusionai/ling-3.0-flash | inclusionAI: Ling 3.0 Flash | 262,144 | $0.0210 | $0.0630 | - | ⚠️ | 62,415,238,095 |
 | qwen/qwen3.5-flash-02-23 | Qwen: Qwen3.5-Flash | 1,000,000 | $0.0650 | $0.2600 | - | ⚠️ | 61,538,461,538 |
 | tencent/hy4-flash | Tencent: Hy4 flash | 1,048,576 | $0.0700 | $0.2810 | - | ⚠️ | 59,747,920,228 |
-| minimax/minimax-m3.1-flash | MiniMax: MiniMax M3.1 Flash | 1,048,576 | $0.0750 | $0.3000 | - | ⚠️ | 55,924,053,333 |
 | deepseek/deepseek-v4.1-flash-1017 | DeepSeek: DeepSeek V4.1 Flash 1017 | 1,048,576 | $0.0980 | $0.2940 | - | ⚠️ | 53,498,775,510 |
 | meta/muse-ember-1.1 | Meta: Muse Ember 1.1 | 1,048,576 | $0.0700 | $0.3500 | - | ✅ | 49,932,190,476 |
 | xiaomi/mimo-v2.6-flash | Xiaomi: MiMo-V2.6-Flash | 1,048,576 | $0.1400 | $0.2800 | - | ⚠️ | 49,932,190,476 |
 | mistralai/mistral-nemo | Mistral: Mistral Nemo | 131,072 | $0.0290 | $0.0300 | - | ⚠️ | 44,431,186,441 |
+| deepseek/deepseek-v4.1-flash-1214 | DeepSeek: DeepSeek V4.1 Flash 1214 | 1,048,576 | $0.0340 | $0.4600 | - | ⚠️ | 42,452,469,636 |
+| ~deepseek/deepseek-flash-latest | DeepSeek: DeepSeek Flash Latest | 1,048,576 | $0.0340 | $0.4600 | - | ⚠️ | 42,452,469,636 |
 | nvidia/nemotron-3.5-lightning | NVIDIA: Nemotron 3.5 Lightning | 262,144 | $0.0250 | $0.1000 | - | ⚠️ | 41,943,040,000 |
 | google/gemini-2.5-flash-lite | Google: Gemini 2.5 Flash Lite | 1,048,576 | $0.1000 | $0.4000 | - | ⚠️ | 41,943,040,000 |
 | prime-intellect/intellect-4 | Prime Intellect: INTELLECT-4 | 1,048,576 | $0.1000 | $0.4000 | - | ⚠️ | 41,943,040,000 |
@@ -54,14 +54,16 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | nvidia/nemotron-3.5-super-vl | NVIDIA: Nemotron 3.5 Super VL | 1,048,576 | $0.1500 | $0.4700 | - | ⚠️ | 33,825,032,258 |
 | anthropic/claude-haiku-5.5 | Anthropic: Claude Haiku 5.5 | 1,000,000 | $0.1000 | $0.5000 | - | ✅ | 33,333,333,333 |
 | ~anthropic/claude-haiku-latest | Anthropic: Claude Haiku Latest | 1,000,000 | $0.1000 | $0.5000 | - | ✅ | 33,333,333,333 |
-| deepseek/deepseek-v4.1-flash-1214 | DeepSeek: DeepSeek V4.1 Flash 1214 | 1,048,576 | $0.0340 | $0.6000 | - | ⚠️ | 33,078,107,256 |
-| ~deepseek/deepseek-flash-latest | DeepSeek: DeepSeek Flash Latest | 1,048,576 | $0.0340 | $0.6000 | - | ⚠️ | 33,078,107,256 |
 | thinkingmachines/inkling-2-small | Thinking Machines: Inkling 2 Small | 1,048,576 | $0.1500 | $0.5000 | - | ⚠️ | 32,263,876,923 |
 | qwen/qwen3.8-flash | Qwen: Qwen3.8 Flash | 1,000,000 | $0.1500 | $0.4700 | - | ⚠️ | 32,258,064,516 |
 | qwen/qwen3.8-omni-flash | Qwen: Qwen3.8 Omni Flash | 1,000,000 | $0.1500 | $0.4700 | - | ⚠️ | 32,258,064,516 |
 | openai/gpt-5.6-luna-pro:batch | OpenAI: GPT-5.6 Luna Pro (batch) | 1,050,000 | $0.1000 | $0.6000 | - | ✅ | 30,000,000,000 |
 | openai/gpt-5.6-luna:batch | OpenAI: GPT-5.6 Luna (batch) | 1,050,000 | $0.1000 | $0.6000 | - | ✅ | 30,000,000,000 |
+| z-ai/glm-5.3-flash | Z.ai: GLM 5.3 Flash | 1,048,576 | $0.1100 | $0.6000 | - | ⚠️ | 29,537,352,113 |
+| ~z-ai/glm-flash-latest | Z.ai: GLM Flash Latest | 1,048,576 | $0.1100 | $0.6000 | - | ⚠️ | 29,537,352,113 |
+| google/gemma-3-4b-it | Google: Gemma 3 4B | 131,072 | $0.0400 | $0.0500 | - | ⚠️ | 29,127,111,111 |
 | deepseek/deepseek-v4.1-flash | DeepSeek: DeepSeek V4.1 Flash | 1,048,576 | $0.1300 | $0.5900 | - | ⚠️ | 29,127,111,111 |
+| minimax/minimax-m3.1-flash | MiniMax: MiniMax M3.1 Flash | 1,048,576 | $0.1500 | $0.6000 | - | ⚠️ | 27,962,026,667 |
 | thedrummer/unslopnemo-12b | TheDrummer: UnslopNemo 12B | 1,024,000 | $0.4000 | $0.4000 | - | ⚠️ | 25,600,000,000 |
 | prism-ml/ternary-bonsai-2-9b | PrismML: Ternary Bonsai 2 9B | 262,144 | $0.0800 | $0.1300 | - | ⚠️ | 24,966,095,238 |
 | qwen/qwen3.5-9b | Qwen: Qwen3.5-9B | 262,144 | $0.0850 | $0.1250 | - | ⚠️ | 24,966,095,238 |
@@ -75,7 +77,6 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | qwen/qwen-plus | Qwen: Qwen-Plus | 1,000,000 | $0.2600 | $0.7800 | - | ⚠️ | 19,230,769,231 |
 | liquid/lfm-3-1.7b | LiquidAI: LFM3-1.7B | 262,144 | $0.0800 | $0.2000 | - | ⚠️ | 18,724,571,429 |
 | openai/gpt-5-nano | OpenAI: GPT-5 Nano | 400,000 | $0.0500 | $0.4000 | - | ⚠️ | 17,777,777,778 |
-| google/gemma-3-4b-it | Google: Gemma 3 4B | 131,072 | $0.0500 | $0.1000 | - | ⚠️ | 17,476,266,667 |
 | google/gemma-4-26b-a4b-it | Google: Gemma 4 26B A4B  | 262,144 | $0.0750 | $0.2250 | - | ⚠️ | 17,476,266,667 |
 | mistralai/ministral-8b-2512 | Mistral: Ministral 3 8B 2512 | 262,144 | $0.1500 | $0.1500 | - | ⚠️ | 17,476,266,667 |
 | nvidia/nemotron-3-nano-30b-a3b | NVIDIA: Nemotron 3 Nano 30B A3B | 262,144 | $0.0600 | $0.2400 | - | ⚠️ | 17,476,266,667 |
@@ -107,7 +108,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | z-ai/glm-5.3-flashx | Z.ai: GLM 5.3 FlashX | 1,048,576 | $0.3700 | $1.2500 | - | ⚠️ | 12,945,382,716 |
 | z-ai/glm-5.3-flashx-legal | Z.ai: GLM 5.3 FlashX Legal | 1,048,576 | $0.3700 | $1.2500 | - | ⚠️ | 12,945,382,716 |
 | z-ai/glm-5.3 | Z.ai: GLM 5.3 | 1,048,576 | $0.0774 | $1.5540 | - | ⚠️ | 12,854,922,153 |
-| openai/gpt-oss-120b | OpenAI: gpt-oss-120b | 131,072 | $0.0370 | $0.1700 | - | ⚠️ | 12,663,961,353 |
+| amazon/ergo-1.0:batch | Amazon Ergo (batch) | 1,048,576 | $0.4000 | $1.2500 | - | ⚠️ | 12,710,012,121 |
 | tencent/hy4 | Tencent: Hy4 | 1,048,576 | $0.4170 | $1.2505 | - | ⚠️ | 12,576,623,688 |
 | qwen/qwen3.7-plus | Qwen: Qwen3.7 Plus | 1,000,000 | $0.3200 | $1.2800 | - | ⚠️ | 12,500,000,000 |
 | ibm-granite/granite-4.2-8b | IBM: Granite 4.2 8B | 131,072 | $0.0600 | $0.1500 | - | ⚠️ | 12,483,047,619 |
@@ -123,7 +124,6 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | x-ai/grok-4.20 | SpaceXSI: Grok 4.20 | 2,000,000 | $1.2500 | $2.5000 | - | ⚠️ | 10,666,666,667 |
 | x-ai/grok-4.20-multi-agent | SpaceXSI: Grok 4.20 Multi-Agent | 2,000,000 | $1.2500 | $2.5000 | - | ⚠️ | 10,666,666,667 |
 | bytedance-seed/seed-2.0-mini | ByteDance Seed: Seed-2.0-Mini | 262,144 | $0.1000 | $0.4000 | - | ⚠️ | 10,485,760,000 |
-| amazon/ergo-1.0:batch | Amazon Ergo (batch) | 1,048,576 | $0.5000 | $1.5000 | - | ⚠️ | 10,485,760,000 |
 | openai/gpt-4.1-mini | OpenAI: GPT-4.1 Mini | 1,047,576 | $0.4000 | $1.6000 | - | ✅ | 10,475,760,000 |
 | qwen/qwen3.8-27b | Qwen: Qwen3.8 27B | 1,024,000 | $0.0600 | $1.9600 | - | ⚠️ | 10,138,613,861 |
 | mistralai/mistral-small-3.2-24b-instruct | Mistral: Mistral Small 3.2 24B | 131,072 | $0.0750 | $0.2000 | - | ⚠️ | 9,532,509,091 |
@@ -135,15 +135,13 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | inference-net/schematron-v2-small | Inference.net: Schematron V2 Small | 128,000 | $0.0500 | $0.2300 | - | ⚠️ | 9,142,857,143 |
 | prism-ml/ternary-bonsai-2-27b | PrismML: Ternary Bonsai 2 27B | 262,144 | $0.0750 | $0.5000 | - | ⚠️ | 9,118,052,174 |
 | meta-llama/llama-guard-4-12b | Meta: Llama Guard 4 12B | 163,840 | $0.1800 | $0.1800 | - | ⚠️ | 9,102,222,222 |
-| deepseek/deepseek-v4-pro | DeepSeek: DeepSeek V4 Pro 0423 | 1,048,576 | $0.8468 | $1.5228 | - | ⚠️ | 8,850,124,281 |
 | qwen/qwen3.6-plus | Qwen: Qwen3.6 Plus | 1,000,000 | $0.3250 | $1.9500 | - | ⚠️ | 8,791,208,791 |
+| deepseek/deepseek-v4-pro | DeepSeek: DeepSeek V4 Pro 0423 | 1,048,576 | $0.8882 | $1.5082 | - | ⚠️ | 8,751,304,046 |
 | google/gemma-4-31b-it | Google: Gemma 4 31B | 262,144 | $0.2000 | $0.4000 | - | ⚠️ | 8,738,133,333 |
 | bytedance/ui-tars-1.5-7b | ByteDance: UI-TARS 7B  | 128,000 | $0.1000 | $0.2000 | - | ⚠️ | 8,533,333,333 |
 | mistralai/codestral-2508:batch | Mistral: Codestral 2508 (batch) | 256,000 | $0.1500 | $0.4500 | - | ⚠️ | 8,533,333,333 |
 | thinkingmachines/inkling-2-small:tee | Thinking Machines: Inkling 2 Small (TEE) | 524,288 | $0.3000 | $1.0000 | - | ⚠️ | 8,065,969,231 |
 | thinkingmachines/inkling-small:batch | Thinking Machines: Inkling Small (batch) | 524,288 | $0.3600 | $0.9600 | - | ⚠️ | 7,943,757,576 |
-| deepseek/deepseek-v4-pro-0813 | DeepSeek: DeepSeek V4 Pro 0813 | 1,048,576 | $0.6600 | $1.9800 | - | ⚠️ | 7,943,757,576 |
-| ~deepseek/deepseek-pro-latest | DeepSeek: DeepSeek Pro Latest | 1,048,576 | $0.6600 | $1.9800 | - | ⚠️ | 7,943,757,576 |
 | meta-llama/llama-4-maverick | Meta: Llama 4 Maverick | 524,288 | $0.3500 | $1.0000 | - | ⚠️ | 7,767,229,630 |
 | mistralai/mistral-large-4-0 | Mistral: Mistral Large 4 | 1,048,576 | $0.7000 | $2.1000 | - | ⚠️ | 7,489,828,571 |
 | google/gemini-3.5-flash-lite | Google: Gemini 3.5 Flash Lite | 1,048,576 | $0.3000 | $2.5000 | - | ⚠️ | 7,489,828,571 |
@@ -162,6 +160,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | thinkingmachines/inkling-small | Thinking Machines: Inkling Small | 524,288 | $0.4500 | $1.2000 | - | ⚠️ | 6,355,006,061 |
 | amazon/ergo-1.0:tee | Amazon Ergo (TEE) | 1,048,576 | $0.8500 | $2.6500 | - | ⚠️ | 5,991,862,857 |
 | google/gemini-3-flash-preview | Google: Gemini 3 Flash Preview | 1,048,576 | $0.5000 | $3.0000 | - | ⚠️ | 5,991,862,857 |
+| openai/gpt-oss-120b | OpenAI: gpt-oss-120b | 131,072 | $0.0900 | $0.3600 | - | ⚠️ | 5,825,422,222 |
 | qwen/qwen3-coder-next | Qwen: Qwen3 Coder Next | 262,144 | $0.1200 | $0.8000 | - | ⚠️ | 5,698,782,609 |
 | z-ai/glm-4.7-flash | Z.ai: GLM 4.7 Flash | 131,072 | $0.0605 | $0.4000 | - | ⚠️ | 5,692,595,005 |
 | stepfun/step-5 | StepFun: Step 5 | 1,048,576 | $1.0000 | $2.7000 | - | ⚠️ | 5,667,978,378 |
@@ -183,6 +182,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | google/gemini-3.7-flash | Google: Gemini 3.7 Flash | 1,048,576 | $0.7500 | $3.7500 | - | ⚠️ | 4,660,337,778 |
 | google/gemini-4-hydrogen:batch | Google: Gemini 4 Hydrogen (batch) | 1,048,576 | $0.7500 | $3.7500 | - | ⚠️ | 4,660,337,778 |
 | google/gemini-helium:batch | Google: Gemini Helium (batch) | 1,048,576 | $0.7500 | $3.7500 | - | ⚠️ | 4,660,337,778 |
+| cognitivecomputations/dolphin-mistral-24b-venice-edition | Venice: Uncensored | 128,000 | $0.1000 | $0.4500 | - | ⚠️ | 4,654,545,455 |
 | qwen/qwen3.7-plus:batch | Qwen: Qwen3.7 Plus (batch) | 262,144 | $0.2300 | $0.9200 | - | ⚠️ | 4,559,026,087 |
 | rekaai/reka-flash-3 | Reka Flash 3 | 65,536 | $0.1000 | $0.2000 | - | ⚠️ | 4,369,066,667 |
 | inclusionai/ling-3.2-flash | inclusionAI: Ling 3.2 Flash | 262,144 | $0.3000 | $0.9000 | - | ⚠️ | 4,369,066,667 |
@@ -194,6 +194,8 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | baidu/ernie-light-dt-1.0-intl | Baidu: ERNIE-Light-DT-1.0 | 1,024,000 | $1.1300 | $3.9400 | - | ⚠️ | 4,039,447,732 |
 | qwen/qwen3-coder | Qwen: Qwen3 Coder 480B A35B | 262,144 | $0.3000 | $1.0000 | - | ⚠️ | 4,032,984,615 |
 | google/gemini-3.5-flash:batch | Google: Gemini 3.5 Flash (batch) | 1,048,576 | $0.7500 | $4.5000 | - | ⚠️ | 3,994,575,238 |
+| deepseek/deepseek-v4-pro-0813 | DeepSeek: DeepSeek V4 Pro 0813 | 1,048,576 | $1.3200 | $3.9600 | - | ⚠️ | 3,971,878,788 |
+| ~deepseek/deepseek-pro-latest | DeepSeek: DeepSeek Pro Latest | 1,048,576 | $1.3200 | $3.9600 | - | ⚠️ | 3,971,878,788 |
 | meta/muse-spark-1.1 | Meta: Muse Spark 1.1 | 1,048,576 | $1.2500 | $4.2500 | - | ✅ | 3,813,003,636 |
 | meta/muse-spark-1.2 | Meta: Muse Spark 1.2 | 1,048,576 | $1.2500 | $4.2500 | - | ✅ | 3,813,003,636 |
 | meta/muse-spark-1.3 | Meta: Muse Spark 1.3 | 1,048,576 | $1.2500 | $4.2500 | - | ⚠️ | 3,813,003,636 |
@@ -258,7 +260,6 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | google/gemini-helium | Google: Gemini Helium | 1,048,576 | $1.5000 | $7.5000 | - | ⚠️ | 2,330,168,889 |
 | ~google/gemini-flash-latest | Google: Gemini Flash Latest | 1,048,576 | $1.5000 | $7.5000 | - | ⚠️ | 2,330,168,889 |
 | ~google/gemini-helium-latest | Google: Gemini Helium Latest | 1,048,576 | $1.5000 | $7.5000 | - | ⚠️ | 2,330,168,889 |
-| cognitivecomputations/dolphin-mistral-24b-venice-edition | Venice: Uncensored | 128,000 | $0.2000 | $0.9000 | - | ⚠️ | 2,327,272,727 |
 | qwen/qwen3-14b | Qwen: Qwen3 14B | 40,960 | $0.1200 | $0.2400 | - | ⚠️ | 2,275,555,556 |
 | moonshotai/kimi-k3.1-pro | MoonshotAI: Kimi K3.1 Pro | 1,048,576 | $0.2298 | $8.9910 | - | ⚠️ | 2,274,370,987 |
 | ~moonshotai/kimi-pro-latest | MoonshotAI: Kimi Pro Latest | 1,048,576 | $0.2298 | $8.9910 | - | ⚠️ | 2,274,370,987 |
@@ -295,6 +296,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | anthropic/claude-opus-5.5:batch | Anthropic: Claude Opus 5.5 (batch) | 1,000,000 | $2.0000 | $10.0000 | - | ✅ | 1,666,666,667 |
 | anthropic/claude-sonnet-5 | Anthropic: Claude Sonnet 5 | 1,000,000 | $2.0000 | $10.0000 | - | ✅ | 1,666,666,667 |
 | anthropic/claude-sonnet-5.5 | Anthropic: Claude Sonnet 5.5 | 1,000,000 | $2.0000 | $10.0000 | - | ✅ | 1,666,666,667 |
+| anthropic/claude-sonnet-5.6 | Anthropic: Claude Sonnet 5.6 | 1,000,000 | $2.0000 | $10.0000 | - | ✅ | 1,666,666,667 |
 | ~anthropic/claude-sonnet-latest | Anthropic: Claude Sonnet Latest | 1,000,000 | $2.0000 | $10.0000 | - | ✅ | 1,666,666,667 |
 | rekaai/reka-edge | Reka Edge | 16,384 | $0.1000 | $0.1000 | - | ⚠️ | 1,638,400,000 |
 | mistralai/voxtral-small-24b-2507 | Mistral: Voxtral Small 24B 2507 | 32,768 | $0.1000 | $0.3000 | - | ⚠️ | 1,638,400,000 |
@@ -369,6 +371,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | openai/gpt-audio-mini | OpenAI: GPT Audio Mini | 128,000 | $0.6000 | $2.4000 | - | ✅ | 853,333,333 |
 | anthropic/claude-fable-5.2:batch | Anthropic: Claude Fable 5.2 (batch) | 1,000,000 | $4.0000 | $20.0000 | - | ✅ | 833,333,333 |
 | anthropic/claude-opus-5.5 | Anthropic: Claude Opus 5.5 | 1,000,000 | $4.0000 | $20.0000 | - | ✅ | 833,333,333 |
+| anthropic/claude-opus-5.6 | Anthropic: Claude Opus 5.6 | 1,000,000 | $4.0000 | $20.0000 | - | ✅ | 833,333,333 |
 | ~anthropic/claude-opus-latest | Anthropic: Claude Opus Latest | 1,000,000 | $4.0000 | $20.0000 | - | ✅ | 833,333,333 |
 | z-ai/glm-5v-turbo | Z.ai: GLM 5V Turbo | 202,752 | $1.2000 | $4.0000 | - | ⚠️ | 779,815,385 |
 | z-ai/glm-5.1:tee | Z.ai: GLM 5.1 (TEE) | 202,752 | $1.2500 | $4.0000 | - | ⚠️ | 772,388,571 |
@@ -457,6 +460,7 @@ Paid models sorted by **Context/Cent** — how much context you get for $0.01 ba
 | google/gemini-3-pro-image-preview | Google: Nano Banana Pro (Gemini 3 Pro Image Preview) | 65,536 | $2.0000 | $12.0000 | - | ⚠️ | 93,622,857 |
 | openai/gpt-5.6-cyber | OpenAI: GPT-5.6 Cyber | 400,000 | $12.5000 | $75.0000 | - | ✅ | 91,428,571 |
 | anthropic/claude-opus-4.1:batch | Anthropic: Claude Opus 4.1 (batch) | 200,000 | $7.5000 | $37.5000 | - | ✅ | 88,888,889 |
+| openai/gpt-6.2-cyber | OpenAI: GPT-6.2 Cyber | 1,050,000 | $40.0000 | $200.0000 | - | ✅ | 87,500,000 |
 | openai/gpt-5.2-pro:batch | OpenAI: GPT-5.2 Pro (batch) | 400,000 | $10.5000 | $84.0000 | - | ✅ | 84,656,085 |
 | anthropic/claude-opus-4.1 | Anthropic: Claude Opus 4.1 | 200,000 | $15.0000 | $75.0000 | - | ✅ | 44,444,444 |
 | openai/gpt-5.2-pro | OpenAI: GPT-5.2 Pro | 400,000 | $21.0000 | $168.0000 | - | ✅ | 42,328,042 |
