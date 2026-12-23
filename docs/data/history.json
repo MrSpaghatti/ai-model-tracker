@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T06:20:27Z",
+  "generated_at": "2026-12-23T18:20:54Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -15685,7 +15685,7 @@
     {
       "model_id": "juice/juice-1",
       "from_date": "2026-12-17T06:20:17Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.0000032,
       "completion_price": 0.0000176
     },
@@ -16665,7 +16665,7 @@
     {
       "model_id": "google/gemma-3-4b-it",
       "from_date": "2026-12-22T06:20:56Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 4e-8,
       "completion_price": 5e-8
     },
@@ -16819,7 +16819,7 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 3.4e-8,
       "completion_price": 0.000000131
     },
@@ -16847,28 +16847,28 @@
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.00000015,
       "completion_price": 0.0000006
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.0000003,
       "completion_price": 0.0000012
     },
     {
       "model_id": "~deepseek/deepseek-flash-latest",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.0000003,
       "completion_price": 0.0000012
     },
     {
       "model_id": "amazon/ergo-1.0:batch",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.000000448,
       "completion_price": 0.000001357
     },
@@ -16882,7 +16882,7 @@
     {
       "model_id": "deepseek/deepseek-v4-pro",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.000000888188,
       "completion_price": 0.0000015082
     },
@@ -16903,14 +16903,14 @@
     {
       "model_id": "deepseek/deepseek-v4-pro-0813",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.00000132,
       "completion_price": 0.00000396
     },
     {
       "model_id": "~deepseek/deepseek-pro-latest",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.00000132,
       "completion_price": 0.00000396
     },
@@ -16924,14 +16924,14 @@
     {
       "model_id": "moonshotai/kimi-k3.1-pro",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.00000141,
       "completion_price": 0.000007087
     },
     {
       "model_id": "~moonshotai/kimi-pro-latest",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.00000141,
       "completion_price": 0.000007087
     },
@@ -16945,7 +16945,7 @@
     {
       "model_id": "z-ai/glm-5.1",
       "from_date": "2026-12-23T06:20:27Z",
-      "to_date": null,
+      "to_date": "2026-12-23T18:20:54Z",
       "prompt_price": 0.000000966,
       "completion_price": 0.000003036
     },
@@ -16962,6 +16962,104 @@
       "to_date": null,
       "prompt_price": 0.0000055,
       "completion_price": 0.000033
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 2.4e-8,
+      "completion_price": 8.8e-8
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 2e-8,
+      "completion_price": 0.0000001
+    },
+    {
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 2e-8,
+      "completion_price": 0.0000001
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 7.5e-8,
+      "completion_price": 0.0000003
+    },
+    {
+      "model_id": "scaledown/toolcall-fast",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 4e-8,
+      "completion_price": 0.0
+    },
+    {
+      "model_id": "google/gemma-3-4b-it",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 5e-8,
+      "completion_price": 0.0000001
+    },
+    {
+      "model_id": "amazon/ergo-1.0:batch",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.000000485,
+      "completion_price": 0.000001466
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.00000078599,
+      "completion_price": 0.0000015652
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.00000066,
+      "completion_price": 0.00000198
+    },
+    {
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.00000066,
+      "completion_price": 0.00000198
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.0000003,
+      "completion_price": 0.000008
+    },
+    {
+      "model_id": "~moonshotai/kimi-pro-latest",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.0000003,
+      "completion_price": 0.000008
+    },
+    {
+      "model_id": "z-ai/glm-5.1",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.00000125,
+      "completion_price": 0.000004
+    },
+    {
+      "model_id": "juice/juice-1",
+      "from_date": "2026-12-23T18:20:54Z",
+      "to_date": null,
+      "prompt_price": 0.000004,
+      "completion_price": 0.000022
     }
   ]
 }
