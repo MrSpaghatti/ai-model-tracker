@@ -30,7 +30,7 @@
 | scaledown/summarize | ScaleDown: Summarize | 1,000,000 | $0.0400 | $0.0000 | ⚠️ | 500,000,000,000 |
 | subquadratic/subq-savant-1.5 | Subquadratic: SubQ Savant 1.5 | 4,194,304 | $0.0500 | $0.2500 | ⚠️ | 279,620,266,667 |
 | z-ai/glm-5.3-flash:batch | Z.ai: GLM 5.3 Flash (batch) | 1,048,576 | $0.0230 | $0.0680 | ⚠️ | 230,456,263,736 |
-| thinkingmachines/inkling-2-mini | Thinking Machines: Inkling 2 Mini | 1,048,576 | $0.0248 | $0.0990 | ⚠️ | 169,466,828,283 |
+| mistralai/mistral-5-nano | Mistral: Mistral 5 Nano | 1,048,576 | $0.0420 | $0.1200 | ⚠️ | 129,453,827,160 |
 
 ## Top 5 Largest Context Windows
 
@@ -49,8 +49,8 @@
 | scaledown/extract | ScaleDown: Extract | 1,000,000 | $0.0400 | $0.0000 | ⚠️ | 500,000,000,000 |
 | scaledown/summarize | ScaleDown: Summarize | 1,000,000 | $0.0400 | $0.0000 | ⚠️ | 500,000,000,000 |
 | mistralai/mistral-nemo | Mistral: Mistral Nemo | 131,072 | $0.0290 | $0.0300 | ⚠️ | 44,431,186,441 |
-| inclusionai/ling-3.0-flash | inclusionAI: Ling 3.0 Flash | 262,144 | $0.0210 | $0.0630 | ⚠️ | 62,415,238,095 |
 | google/gemma-3-4b-it | Google: Gemma 3 4B | 131,072 | $0.0400 | $0.0500 | ⚠️ | 29,127,111,111 |
+| sao10k/l3-lunaris-8b | Sao10K: Llama 3 8B Lunaris | 8,192 | $0.0400 | $0.0500 | ⚠️ | 1,820,444,444 |
 
 ## Top 5 Models for Encoding
 

@@ -22,6 +22,5 @@ Models are considered free when both prompt and completion prices are zero. Sort
 | ~recursive/flint-latest:free | Recursive: Flint Latest (free) | 262,144 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | NVIDIA: Nemotron 3 Nano Omni (free) | 256,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 | openrouter/free | Free Models Router | 200,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
-| scaledown/toolcall-fast:free | ScaleDown: Toolcall Fast (free) | 100,000 | $0.0000 | $0.0000 | - | ⚠️ | ∞ |
 
 > **Moderated**: ✅ means the top provider reports content moderation, which usually lowers the chance that raw prompts/outputs are used for training workflows. ⚠️ means the provider does not report moderation here, so treat the model as higher-risk for sensitive data.
