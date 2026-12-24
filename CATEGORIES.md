@@ -16,11 +16,11 @@
 
 | Model ID | Name | Context | Prompt ($/1M) | Completion ($/1M) | Moderated | Context per Cent |
 | --- | --- | ---: | ---: | ---: | :---: | ---: |
+| openai/gpt-6.3-astra | OpenAI: GPT-6.3 Astra | 1,050,000 | $8.0000 | $40.0000 | ✅ | 437,500,000 |
 | anthropic/claude-fable-5 | Anthropic: Claude Fable 5 | 1,000,000 | $10.0000 | $50.0000 | ✅ | 333,333,333 |
 | anthropic/claude-fable-5.1 | Anthropic: Claude Fable 5.1 | 1,000,000 | $10.0000 | $50.0000 | ✅ | 333,333,333 |
 | anthropic/claude-opus-5.5 | Anthropic: Claude Opus 5.5 | 1,000,000 | $4.0000 | $20.0000 | ✅ | 833,333,333 |
-| anthropic/claude-opus-5 | Anthropic: Claude Opus 5 | 1,000,000 | $5.0000 | $25.0000 | ✅ | 666,666,667 |
-| google/gemini-3.8-flash | Google: Gemini 3.8 Flash | 1,048,576 | $0.8250 | $4.1250 | ⚠️ | 4,236,670,707 |
+| meta/muse-wonder | Meta: Muse Wonder | 1,048,576 | $4.0000 | $20.0000 | ⚠️ | 873,813,333 |
 
 ## Top 5 Best Value Models
 
@@ -30,7 +30,7 @@
 | scaledown/summarize | ScaleDown: Summarize | 1,000,000 | $0.0400 | $0.0000 | ⚠️ | 500,000,000,000 |
 | subquadratic/subq-savant-1.5 | Subquadratic: SubQ Savant 1.5 | 4,194,304 | $0.0500 | $0.2500 | ⚠️ | 279,620,266,667 |
 | z-ai/glm-5.3-flash:batch | Z.ai: GLM 5.3 Flash (batch) | 1,048,576 | $0.0230 | $0.0680 | ⚠️ | 230,456,263,736 |
-| deepseek/deepseek-v4.1-flash-1214:batch | DeepSeek: DeepSeek V4.1 Flash 1214 (batch) | 1,048,576 | $0.0240 | $0.0880 | ⚠️ | 187,245,714,286 |
+| deepseek/deepseek-v4.1-flash-1214 | DeepSeek: DeepSeek V4.1 Flash 1214 | 1,048,576 | $0.0200 | $0.1000 | ⚠️ | 174,762,666,667 |
 
 ## Top 5 Largest Context Windows
 
