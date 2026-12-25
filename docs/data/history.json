@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T18:20:25Z",
+  "generated_at": "2026-12-25T06:20:26Z",
   "entries": [
     {
       "model_id": "deepseek/deepseek-v4-pro",
@@ -719,7 +719,7 @@
     {
       "model_id": "google/gemma-4-31b-it",
       "from_date": "2026-11-07T18:45:35Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 0.0000002,
       "completion_price": 0.0000004
     },
@@ -16553,7 +16553,7 @@
     {
       "model_id": "z-ai/glm-5.3",
       "from_date": "2026-12-21T18:20:17Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 7.74e-8,
       "completion_price": 0.000001554
     },
@@ -17162,28 +17162,28 @@
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 1.2e-8,
       "completion_price": 0.00000012
     },
     {
       "model_id": "~deepseek/deepseek-flash-latest",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 1.2e-8,
       "completion_price": 0.00000012
     },
     {
       "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 2.5e-8,
       "completion_price": 0.00000015
     },
     {
       "model_id": "minimax/minimax-m3.1-flash",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 7.5e-8,
       "completion_price": 0.0000003
     },
@@ -17204,21 +17204,21 @@
     {
       "model_id": "deepseek/deepseek-v4-pro",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 0.00000087894,
       "completion_price": 0.0000015146
     },
     {
       "model_id": "deepseek/deepseek-v4-pro-0813",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 0.00000066,
       "completion_price": 0.00000198
     },
     {
       "model_id": "~deepseek/deepseek-pro-latest",
       "from_date": "2026-12-24T18:20:25Z",
-      "to_date": null,
+      "to_date": "2026-12-25T06:20:26Z",
       "prompt_price": 0.00000066,
       "completion_price": 0.00000198
     },
@@ -17235,6 +17235,69 @@
       "to_date": null,
       "prompt_price": 0.0000023,
       "completion_price": 0.000012
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 2.7e-8,
+      "completion_price": 0.000000159
+    },
+    {
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 1.3e-8,
+      "completion_price": 0.00000021
+    },
+    {
+      "model_id": "~deepseek/deepseek-flash-latest",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 1.3e-8,
+      "completion_price": 0.00000021
+    },
+    {
+      "model_id": "google/gemma-4-31b-it",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 6.9e-8,
+      "completion_price": 0.000000115
+    },
+    {
+      "model_id": "minimax/minimax-m3.1-flash",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000015,
+      "completion_price": 0.0000006
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000089,
+      "completion_price": 0.0000015069
+    },
+    {
+      "model_id": "z-ai/glm-5.3",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000045,
+      "completion_price": 0.000002
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396
+    },
+    {
+      "model_id": "~deepseek/deepseek-pro-latest",
+      "from_date": "2026-12-25T06:20:26Z",
+      "to_date": null,
+      "prompt_price": 0.00000132,
+      "completion_price": 0.00000396
     }
   ]
 }
